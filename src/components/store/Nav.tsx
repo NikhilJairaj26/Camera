@@ -12,6 +12,7 @@ export async function Nav() {
         slug: c.slug,
         name: c.name,
         count: products.filter((p) => p.categoryId === c.id).length,
+        brands: [...new Set(products.filter((p) => p.categoryId === c.id).map((p) => p.brand.name))],
       }))}
     />
   );

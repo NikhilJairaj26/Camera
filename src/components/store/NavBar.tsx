@@ -4,10 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import { cn } from "@/lib/cn";
-import { MediaPlaceholder } from "@/components/ui/MediaPlaceholder";
+import { FrameCorners } from "@/components/ui/FrameCorners";
 import { getLenis } from "@/components/motion/SmoothScroll";
 
-export type NavCategory = { slug: string; name: string; count: number };
+export type NavCategory = { slug: string; name: string; count: number; brands: string[] };
 
 const SHOOT = ["Wedding", "Wildlife", "Cinema", "Travel", "Astro", "Street"];
 const LINKS = [
@@ -158,19 +158,26 @@ export function NavBar({ categories }: { categories: NavCategory[] }) {
         className="absolute inset-x-0 top-16 border-b border-rule bg-ink"
       >
         <div className="container-grid grid grid-cols-12 gap-6 py-10">
-          <ul className="col-span-9 grid grid-cols-4 gap-x-6 gap-y-8">
-            {categories.map((c) => (
-              <li key={c.slug}>
-                <Link href={`/shop/${c.slug}`} className="group block">
-                  <MediaPlaceholder
-                    kind="RENDER"
-                    label={c.name}
-                    className="aspect-[3/2] transition-colors duration-150 group-hover:bg-graphite-2"
-                  />
-                  <span className="mt-3 flex items-baseline justify-between gap-2">
-                    <span className="text-[0.9375rem] font-medium">{c.name}</span>
-                    <span className="font-mono text-[0.6875rem] text-steel tabular-nums">{c.count}</span>
-                  </span>
+          <ul className="col-span-9 grid grid-cols-4 border-t border-l border-rule">
+            {categories.map((c, i) => (
+              <li key={c.slug} className="border-r border-b border-rule">
+                <Link href={`/shop/${c.slug}`} className="group block h-full">
+                  <FrameCorners
+                    className="flex h-full min-h-40 flex-col p-5 transition-colors duration-150 group-hover:bg-graphite group-focus-visible:bg-graphite"
+                    cornerClassName="m-2 opacity-0 transition-opacity duration-150 group-hover:opacity-100 group-focus-visible:opacity-100"
+                    size={10}
+                  >
+                    <span className="flex items-baseline justify-between font-mono text-[0.6875rem] text-steel tabular-nums">
+                      <span>{String(i + 1).padStart(2, "0")}</span>
+                      <span>{c.count} items</span>
+                    </span>
+                    <span className="mt-auto pt-8 font-display text-2xl leading-tight font-medium tracking-[-0.02em]">
+                      {c.name}
+                    </span>
+                    <span className="mt-2 line-clamp-1 font-mono text-[0.6875rem] tracking-[0.04em] text-steel">
+                      {c.brands.join(" / ")}
+                    </span>
+                  </FrameCorners>
                 </Link>
               </li>
             ))}
