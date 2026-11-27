@@ -1,6 +1,7 @@
 import { ApertureTransition } from "@/components/motion/ApertureTransition";
 import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { ViewfinderHUD } from "@/components/motion/ViewfinderHUD";
+import { CompareTray } from "@/components/store/CompareTray";
 import { Footer } from "@/components/store/Footer";
 import { Nav } from "@/components/store/Nav";
 import { WhatsAppButton } from "@/components/store/WhatsAppButton";
@@ -20,6 +21,7 @@ export default async function StoreLayout({ children }: LayoutProps<"/">) {
       <Nav />
       <main id="main">{children}</main>
       <Footer />
+      <CompareTray />
       <WhatsAppButton number={settings.whatsapp} />
       <ViewfinderHUD />
       <ApertureTransition />

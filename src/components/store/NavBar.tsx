@@ -6,6 +6,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { cn } from "@/lib/cn";
 import { FrameCorners } from "@/components/ui/FrameCorners";
 import { getLenis } from "@/components/motion/SmoothScroll";
+import { useShop } from "@/lib/store/shop";
 
 export type NavCategory = { slug: string; name: string; count: number; brands: string[] };
 
@@ -21,6 +22,8 @@ const linkCls =
 
 export function NavBar({ categories }: { categories: NavCategory[] }) {
   const pathname = usePathname();
+  const cartCount = useShop((s) => s.cart.reduce((n, l) => n + l.qty, 0));
+  const compareCount = useShop((s) => s.compare.length);
   const [solid, setSolid] = useState(false);
   const [mega, setMega] = useState(false);
   const [mobile, setMobile] = useState(false);
@@ -122,17 +125,31 @@ export function NavBar({ categories }: { categories: NavCategory[] }) {
             <Search className="size-[18px]" strokeWidth={1.5} />
           </IconLink>
           <IconLink
-            href="/compare"
-            label="Compare"
-            className="hidden font-mono text-[0.75rem] tracking-[0.08em] uppercase sm:inline-flex"
+            href={
+              compareCount
+                ? `/compare?ids=${useShop
+                    .getState()
+                    .compare.map((c) => c.slug)
+                    .join(",")}`
+                : "/compare"
+            }
+            label={`Compare, ${compareCount} selected`}
+            className="hidden font-mono text-[0.75rem] tracking-[0.08em] uppercase tabular-nums sm:inline-flex"
           >
-            Compare
+            Compare {compareCount > 0 && <span className="ml-1.5 text-bone">{compareCount}</span>}
           </IconLink>
           <IconLink href="/account" label="Account">
             <User className="size-[18px]" strokeWidth={1.5} />
           </IconLink>
-          <IconLink href="/cart" label="Cart">
-            <ShoppingBag className="size-[18px]" strokeWidth={1.5} />
+          <IconLink href="/cart" label={`Cart, ${cartCount} items`}>
+            <span data-cart-icon className="relative inline-flex">
+              <ShoppingBag className="size-[18px]" strokeWidth={1.5} />
+              {cartCount > 0 && (
+                <span className="absolute -top-1.5 -right-2 inline-flex min-w-4 items-center justify-center rounded-full bg-signal px-1 font-mono text-[0.625rem] leading-4 text-bone tabular-nums">
+                  {cartCount}
+                </span>
+              )}
+            </span>
           </IconLink>
           <button
             type="button"

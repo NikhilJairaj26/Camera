@@ -4,6 +4,7 @@ import { useEffect } from "react";
 import { gsap, ScrollTrigger } from "@/lib/gsap";
 import { prefersReducedMotion } from "@/lib/motion";
 import { useAdmin } from "@/lib/store/admin";
+import { useShop } from "@/lib/store/shop";
 import { useUi } from "@/lib/store/ui";
 
 let lenis: Lenis | null = null;
@@ -15,6 +16,7 @@ export function SmoothScroll() {
   useEffect(() => {
     useUi.persist.rehydrate();
     useAdmin.persist.rehydrate();
+    useShop.persist.rehydrate();
     // admin edits in another tab show up here live
     const onStorage = (e: StorageEvent) => {
       if (e.key === "aperture-admin") useAdmin.persist.rehydrate();

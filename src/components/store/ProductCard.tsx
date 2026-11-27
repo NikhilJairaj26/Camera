@@ -12,10 +12,13 @@ export function ProductCard({
   product,
   now,
   className,
+  actions,
 }: {
   product: ProductListing;
   now: number;
   className?: string;
+  /** Controls above the stretched link (compare, quick view). */
+  actions?: React.ReactNode;
 }) {
   const v = product.variants[0];
   const stock = product.variants.reduce((n, x) => n + x.stock, 0);
@@ -71,6 +74,9 @@ export function ProductCard({
 
         {v && (
           <PriceBlock price={v.price} now={now} priceOnRequest={product.priceOnRequest} className="mt-auto" />
+        )}
+        {actions && (
+          <div className="relative z-10 flex items-center gap-4 border-t border-rule pt-3">{actions}</div>
         )}
       </div>
       {/* keyboard focus ring for the stretched link */}

@@ -18,9 +18,9 @@ Rule: one milestone per Claude Code session. Each ends with: `npm run build` pas
 - [x] Home sections driven by `HomeSection` data (order/enabled)
 
 ## M3 Shop + Product
-- [ ] `/shop`, `/shop/[category]` with URL-synced filters, sort, grid/list, quick view, compare tray
-- [ ] `/product/[slug]` full spec (SPEC.md), ProductViewer (R3F, lazy) with fallback gallery + ZoomRing, SpecCallouts, sparkline, variants, PIN mock, EMI, shutter add-to-cart
-- [ ] Product JSON-LD
+- [x] `/shop`, `/shop/[category]` with URL-synced filters, sort, grid/list, quick view, compare tray
+- [x] `/product/[slug]` full spec (SPEC.md), ProductViewer (R3F, lazy) with fallback gallery + ZoomRing, SpecCallouts, sparkline, variants, PIN mock, EMI, shutter add-to-cart
+- [x] Product JSON-LD
 
 ## M4 Tools
 - [ ] Compare, Kit Builder, Mount Finder, Search overlay (Cmd/Ctrl+K)
@@ -49,3 +49,4 @@ Rule: one milestone per Claude Code session. Each ends with: `npm run build` pas
 ## Log
 <!-- YYYY-MM-DD â€” Mx â€” what was done / what's next (3 lines max) -->
 - 2026-11-28 — M2 — HeroSequence (procedural exploded-camera line drawing marked TEMP; auto-switches to Blender frames via src/mock/hero-manifest.json), ProductSchematic line drawings instead of photo placeholders, all 8 home sections driven by HomeSection data with live admin overrides.
+- 2026-11-28 — M3 — Shop with URL-synced filters/sort/grid-list, quick view (native dialog), compare tray; product page with ZoomRing gallery, sparkline, PIN/EMI, shutter add-to-cart, paper Precision Lab callouts, compat "goes great with", JSON-LD. ProductViewer (R3F) built but dormant until a .glb exists.

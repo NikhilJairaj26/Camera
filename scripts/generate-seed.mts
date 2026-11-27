@@ -1498,6 +1498,22 @@ const tradeIns: S.TradeIn[] = [
   status: status as S.TradeIn["status"],
 }));
 
+const qa: S.QA[] = (
+  [
+    ["cameras", "Is this the Indian warranty unit?", "Yes. Every body we sell is the authorised India unit with the manufacturer's warranty card and GST invoice. No grey imports."],
+    ["cameras", "Can I try it at the store before buying?", "Yes. Bring your own card and lenses, we keep demo bodies charged at the counter in Kochi."],
+    ["cameras", "Do you take my old camera in exchange?", "Yes. Use the trade-in estimate online, then we confirm the final value on the bench in 15 minutes."],
+    ["lenses", "Will this lens work on my body?", "Use the mount filter or the Mount Finder. Adapted combinations are listed with the adapter and how well autofocus works."],
+    ["lenses", "Do you check for decentring?", "We test every lens we open on a chart before it leaves. Sealed boxes are tested on request at no charge."],
+    ["lighting", "Which trigger do I need?", "Godox X-series triggers are camera-specific. Tell us your body and we will pack the right one."],
+    ["support", "What is the maximum load in practice?", "Rate it at half the listed load for sharp long exposures, especially with telephoto lenses."],
+    ["audio", "Does it work with my phone?", "Most of these ship with a USB-C or Lightning cable. Ask us and we will confirm for your model."],
+    ["storage-power", "Is it genuine?", "Bought from the distributor only. Counterfeit cards and batteries are common online; ours carry the warranty."],
+    ["bags", "Will my kit fit?", "List your body and lenses on WhatsApp and we will tell you, or bring them in and try the bag."],
+    ["drones-gimbals", "Do I need to register this drone?", "Drones over 250 g need Digital Sky registration and a UIN. We help with the paperwork at purchase."],
+  ] as const
+).map(([categoryId, q, a]) => ({ categoryId, q, a }));
+
 const credits: S.Credit[] = [
   {
     asset: "Space Grotesk",
@@ -1535,6 +1551,7 @@ const files: Record<string, [z.ZodType, unknown[] | object]> = {
   "home-sections": [S.HomeSection, homeSections],
   "shoot-types": [S.ShootPage, shootTypes],
   "shot-on": [S.ShotOn, shotOn],
+  qa: [S.QA, qa],
   orders: [S.Order, orders],
   quotes: [S.Quote, quotes],
   rentals: [S.Rental, rentals],

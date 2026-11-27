@@ -1,0 +1,57 @@
+[
+  {
+    "categoryId": "cameras",
+    "q": "Is this the Indian warranty unit?",
+    "a": "Yes. Every body we sell is the authorised India unit with the manufacturer's warranty card and GST invoice. No grey imports."
+  },
+  {
+    "categoryId": "cameras",
+    "q": "Can I try it at the store before buying?",
+    "a": "Yes. Bring your own card and lenses, we keep demo bodies charged at the counter in Kochi."
+  },
+  {
+    "categoryId": "cameras",
+    "q": "Do you take my old camera in exchange?",
+    "a": "Yes. Use the trade-in estimate online, then we confirm the final value on the bench in 15 minutes."
+  },
+  {
+    "categoryId": "lenses",
+    "q": "Will this lens work on my body?",
+    "a": "Use the mount filter or the Mount Finder. Adapted combinations are listed with the adapter and how well autofocus works."
+  },
+  {
+    "categoryId": "lenses",
+    "q": "Do you check for decentring?",
+    "a": "We test every lens we open on a chart before it leaves. Sealed boxes are tested on request at no charge."
+  },
+  {
+    "categoryId": "lighting",
+    "q": "Which trigger do I need?",
+    "a": "Godox X-series triggers are camera-specific. Tell us your body and we will pack the right one."
+  },
+  {
+    "categoryId": "support",
+    "q": "What is the maximum load in practice?",
+    "a": "Rate it at half the listed load for sharp long exposures, especially with telephoto lenses."
+  },
+  {
+    "categoryId": "audio",
+    "q": "Does it work with my phone?",
+    "a": "Most of these ship with a USB-C or Lightning cable. Ask us and we will confirm for your model."
+  },
+  {
+    "categoryId": "storage-power",
+    "q": "Is it genuine?",
+    "a": "Bought from the distributor only. Counterfeit cards and batteries are common online; ours carry the warranty."
+  },
+  {
+    "categoryId": "bags",
+    "q": "Will my kit fit?",
+    "a": "List your body and lenses on WhatsApp and we will tell you, or bring them in and try the bag."
+  },
+  {
+    "categoryId": "drones-gimbals",
+    "q": "Do I need to register this drone?",
+    "a": "Drones over 250 g need Digital Sky registration and a UIN. We help with the paperwork at purchase."
+  }
+]

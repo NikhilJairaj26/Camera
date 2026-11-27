@@ -13,6 +13,7 @@ import orders from "@/mock/orders.json";
 import priceHistory from "@/mock/price-history.json";
 import prices from "@/mock/prices.json";
 import products from "@/mock/products.json";
+import qa from "@/mock/qa.json";
 import quotes from "@/mock/quotes.json";
 import rentals from "@/mock/rentals.json";
 import settings from "@/mock/settings.json";
@@ -63,6 +64,7 @@ export async function getDb() {
         priceHistory: priceHistory as unknown as T.PriceHistory[],
         prices: prices as unknown as T.Price[],
         products: products as unknown as T.Product[],
+        qa: qa as unknown as T.QA[],
         quotes: quotes as unknown as T.Quote[],
         rentals: rentals as unknown as T.Rental[],
         settings: settings as unknown as T.SiteSettings,

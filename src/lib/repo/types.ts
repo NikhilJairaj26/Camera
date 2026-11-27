@@ -13,6 +13,7 @@ import type {
   PriceHistory,
   Product,
   ProductListing,
+  QA,
   Quote,
   Rental,
   Sensor,
@@ -68,6 +69,7 @@ export interface ContentRepo {
   listCredits(): Promise<Credit[]>;
   listShootTypes(): Promise<ShootPage[]>;
   listShotOn(): Promise<ShotOn[]>;
+  listQA(categoryId: string): Promise<QA[]>;
   /** Hero image-sequence manifest, or null while the TEMP procedural sequence is used. */
   getHeroManifest(): Promise<{ frames: number; pattern: string; sizes: number[]; formats: string[] } | null>;
 }

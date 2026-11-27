@@ -210,6 +210,8 @@ export const ShotOn = z.object({
   image: MediaRef.optional(),
 });
 
+export const QA = z.object({ categoryId: id, q: z.string(), a: z.string() });
+
 export const Credit = z.object({
   asset: z.string(),
   author: z.string(),
@@ -242,6 +244,7 @@ export type User = z.infer<typeof User>;
 export type Credit = z.infer<typeof Credit>;
 export type ShootPage = z.infer<typeof ShootPage>;
 export type ShotOn = z.infer<typeof ShotOn>;
+export type QA = z.infer<typeof QA>;
 
 /** Storefront read model: product joined with its variants, prices and brand. */
 export type ProductListing = Product & {

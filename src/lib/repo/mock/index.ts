@@ -1,6 +1,7 @@
 import type { ProductListing } from "@/lib/data/schemas";
 import type { ProductQuery, Repo } from "../types";
 import heroManifest from "@/mock/hero-manifest.json";
+import { filterProducts } from "@/lib/catalog";
 import { getDb } from "./db";
 
 type Db = Awaited<ReturnType<typeof getDb>>;
@@ -16,30 +17,9 @@ function join(db: Db, p: Db["products"][number]): ProductListing {
   };
 }
 
-const basePrice = (p: ProductListing) => p.variants[0]?.price.price ?? 0;
-
 export function queryProducts(db: Db, q: ProductQuery = {}): ProductListing[] {
-  let list = db.products.filter((p) => p.status === "published").map((p) => join(db, p));
-  if (q.ids) list = q.ids.map((id) => list.find((p) => p.id === id)).filter((p) => p !== undefined);
-  if (q.category) list = list.filter((p) => p.categoryId === q.category);
-  if (q.brand?.length) list = list.filter((p) => q.brand!.includes(p.brand.slug));
-  if (q.mount?.length) list = list.filter((p) => p.mountId && q.mount!.includes(p.mountId));
-  if (q.sensor?.length) list = list.filter((p) => p.sensor && q.sensor!.includes(p.sensor));
-  if (q.condition) list = list.filter((p) => p.condition === q.condition);
-  if (q.inStock) list = list.filter((p) => p.variants.some((v) => v.stock > 0));
-  if (q.featured) list = list.filter((p) => p.featured);
-  if (q.isNew) list = list.filter((p) => p.isNew);
-  if (q.rentable) list = list.filter((p) => p.rentable);
-  if (q.minPrice != null) list = list.filter((p) => basePrice(p) >= q.minPrice!);
-  if (q.maxPrice != null) list = list.filter((p) => basePrice(p) <= q.maxPrice!);
-  const sorts: Record<NonNullable<ProductQuery["sort"]>, (a: ProductListing, b: ProductListing) => number> = {
-    featured: (a, b) => Number(b.featured) - Number(a.featured),
-    "price-asc": (a, b) => basePrice(a) - basePrice(b),
-    "price-desc": (a, b) => basePrice(b) - basePrice(a),
-    newest: (a, b) => b.createdAt.localeCompare(a.createdAt),
-  };
-  if (q.sort) list = [...list].sort(sorts[q.sort]);
-  return q.limit ? list.slice(0, q.limit) : list;
+  const published = db.products.filter((p) => p.status === "published").map((p) => join(db, p));
+  return filterProducts(published, q);
 }
 
 const readOnly = (): never => {
@@ -78,6 +58,7 @@ export const mockRepo: Repo = {
     listCredits: async () => (await getDb()).credits,
     listShootTypes: async () => (await getDb()).shootTypes,
     listShotOn: async () => (await getDb()).shotOn,
+    listQA: async (categoryId) => (await getDb()).qa.filter((x) => x.categoryId === categoryId),
     getHeroManifest: async () => heroManifest as Awaited<ReturnType<Repo["content"]["getHeroManifest"]>>,
   },
   commerce: {
