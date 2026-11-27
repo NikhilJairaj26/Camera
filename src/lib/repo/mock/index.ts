@@ -1,5 +1,6 @@
 import type { ProductListing } from "@/lib/data/schemas";
 import type { ProductQuery, Repo } from "../types";
+import heroManifest from "@/mock/hero-manifest.json";
 import { getDb } from "./db";
 
 type Db = Awaited<ReturnType<typeof getDb>>;
@@ -75,6 +76,9 @@ export const mockRepo: Repo = {
     getJournalPost: async (slug) => (await getDb()).journal.find((j) => j.slug === slug) ?? null,
     listHomeSections: async () => [...(await getDb()).homeSections].sort((a, b) => a.order - b.order),
     listCredits: async () => (await getDb()).credits,
+    listShootTypes: async () => (await getDb()).shootTypes,
+    listShotOn: async () => (await getDb()).shotOn,
+    getHeroManifest: async () => heroManifest as Awaited<ReturnType<Repo["content"]["getHeroManifest"]>>,
   },
   commerce: {
     listOrders: async () => (await getDb()).orders,

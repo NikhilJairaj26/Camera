@@ -1,0 +1,91 @@
+"use client";
+// Phase 1 "database writes": admin edits persist in localStorage and are merged over server seed data
+// by storefront client islands (prices, stock, home sections, hero copy). Phase 2 replaces with real writes.
+import { create } from "zustand";
+import { persist } from "zustand/middleware";
+import type {
+  Brand,
+  Category,
+  HomeSection,
+  JournalPost,
+  Kit,
+  MountCompat,
+  Price,
+  PriceHistory,
+  Product,
+  SiteSettings,
+  SpecTemplate,
+  User,
+} from "@/lib/data/schemas";
+
+export type PricePatch = Partial<Pick<Price, "price" | "mrp" | "verifiedAt" | "source" | "locked">>;
+export type Status = Record<string, string>; // inbox item id -> status
+
+type AdminState = {
+  authed: boolean;
+  prices: Record<string, PricePatch>;
+  history: PriceHistory[]; // appended by admin edits
+  stock: Record<string, number>;
+  products: Record<string, Partial<Product>>;
+  newProducts: Product[];
+  homeSections: HomeSection[] | null;
+  settings: Partial<SiteSettings>;
+  kits: Kit[] | null;
+  journal: JournalPost[] | null;
+  categories: Category[] | null;
+  brands: Brand[] | null;
+  mountCompat: MountCompat[] | null;
+  specTemplates: SpecTemplate[] | null;
+  users: User[] | null;
+  status: Status;
+  media: { id: string; url: string; alt: string; type: string; name: string }[];
+  set: (fn: (s: AdminState) => Partial<AdminState>) => void;
+  setPrice: (variantId: string, patch: PricePatch, source?: Price["source"]) => void;
+  reset: () => void;
+};
+
+const initial = {
+  authed: false,
+  prices: {},
+  history: [],
+  stock: {},
+  products: {},
+  newProducts: [],
+  homeSections: null,
+  settings: {},
+  kits: null,
+  journal: null,
+  categories: null,
+  brands: null,
+  mountCompat: null,
+  specTemplates: null,
+  users: null,
+  status: {},
+  media: [],
+} satisfies Partial<AdminState>;
+
+export const useAdmin = create<AdminState>()(
+  persist(
+    (set) => ({
+      ...initial,
+      set: (fn) => set(fn),
+      setPrice: (variantId, patch, source = "manual") =>
+        set((s) => {
+          const at = new Date().toISOString();
+          return {
+            prices: {
+              ...s.prices,
+              [variantId]: { ...s.prices[variantId], ...patch, verifiedAt: at, source },
+            },
+            history:
+              patch.price != null ? [...s.history, { variantId, price: patch.price, at, source }] : s.history,
+          };
+        }),
+      reset: () => set({ ...initial, authed: true }),
+    }),
+    { name: "aperture-admin", skipHydration: true },
+  ),
+);
+
+/** Merge an admin price patch over a server price. */
+export const mergePrice = (p: Price, patch?: PricePatch): Price => (patch ? { ...p, ...patch } : p);

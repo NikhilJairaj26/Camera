@@ -1,32 +1,59 @@
-import Link from "next/link";
-import { Button } from "@/components/ui/Button";
-import { FrameCorners } from "@/components/ui/FrameCorners";
+import { HeroSequence, type HeroCopy } from "@/components/motion/HeroSequence";
+import { HomeSections } from "@/components/store/home/HomeSections";
+import {
+  Brands,
+  Featured,
+  KitTeaser,
+  NewArrivals,
+  ShootBy,
+  ShotOn,
+  Trust,
+} from "@/components/store/home/Sections";
+import { repo } from "@/lib/repo";
 
-// Holding page until M2 builds the hero sequence and home sections.
-export default function Home() {
+export default async function Home() {
+  const [sections, products, kits, shootTypes, brands, shotOn, settings, manifest, now] = await Promise.all([
+    repo.content.listHomeSections(),
+    repo.catalog.listProducts(),
+    repo.content.listKits(),
+    repo.content.listShootTypes(),
+    repo.catalog.listBrands(),
+    repo.content.listShotOn(),
+    repo.settings.getSettings(),
+    repo.content.getHeroManifest(),
+    repo.settings.now(),
+  ]);
+  const cfg = (t: string) => sections.find((s) => s.type === t)?.config ?? {};
+  const fresh = products.filter((p) => p.condition === "new");
+  const kit = kits.find((k) => k.slug === cfg("kitTeaser").kitSlug) ?? kits[0];
+
   return (
-    <section className="container-grid grid min-h-[88dvh] grid-cols-12 content-end gap-x-6 gap-y-10 pt-32 pb-24">
-      <p className="col-span-12 font-mono text-[0.75rem] tracking-[0.08em] text-steel uppercase md:col-span-3">
-        Kochi <span className="mx-2 text-rule">/</span> Est. 2026
-      </p>
-      <h1 className="col-span-12 text-hero font-semibold tracking-[-0.04em] md:col-span-9">
-        Camera gear, chosen by people who shoot.
-      </h1>
-      <FrameCorners className="col-span-12 p-6 md:col-span-5 md:col-start-4" size={12}>
-        <p className="font-mono text-[0.75rem] tracking-[0.08em] text-amber uppercase">
-          Build M1 / Foundation
-        </p>
-        <p className="mt-3 max-w-md text-bone/80">
-          The hero sequence and home sections arrive in M2. The design system and motion primitives are on the{" "}
-          <Link href="/styleguide" className="underline underline-offset-4 hover:text-bone">
-            styleguide
-          </Link>
-          .
-        </p>
-        <Button href="/styleguide" className="mt-6">
-          Open styleguide
-        </Button>
-      </FrameCorners>
-    </section>
+    <HomeSections
+      sections={sections}
+      nodes={{
+        hero: <HeroSequence copy={cfg("hero") as HeroCopy} manifest={manifest} />,
+        shootBy: <ShootBy shootTypes={shootTypes} kits={kits} products={products} />,
+        featured: (
+          <Featured
+            products={fresh.filter((p) => p.featured).slice(0, 8)}
+            now={now}
+            title={String(cfg("featured").title ?? "Featured")}
+          />
+        ),
+        newArrivals: (
+          <NewArrivals
+            products={[...fresh]
+              .sort((a, b) => Number(b.isNew) - Number(a.isNew) || b.createdAt.localeCompare(a.createdAt))
+              .slice(0, 10)}
+            now={now}
+            title={String(cfg("newArrivals").title ?? "New arrivals")}
+          />
+        ),
+        brands: <Brands brands={brands} products={products} />,
+        shotOn: <ShotOn items={shotOn} products={products} />,
+        kitTeaser: kit && <KitTeaser kit={kit} products={products} now={now} />,
+        trust: <Trust settings={settings} />,
+      }}
+    />
   );
 }

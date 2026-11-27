@@ -4,9 +4,9 @@ import type { ProductListing } from "@/lib/data/schemas";
 import { cn } from "@/lib/cn";
 import { sensorLabel } from "@/lib/format";
 import { FrameCorners } from "@/components/ui/FrameCorners";
-import { MediaPlaceholder } from "@/components/ui/MediaPlaceholder";
 import { PriceBlock } from "@/components/ui/PriceBlock";
 import { Tag } from "@/components/ui/Tag";
+import { ProductSchematic } from "./ProductSchematic";
 
 export function ProductCard({
   product,
@@ -37,7 +37,7 @@ export function ProductCard({
             className="aspect-[4/3] w-full object-cover"
           />
         ) : (
-          <MediaPlaceholder label={product.name} />
+          <ProductSchematic product={{ ...product, mountName: product.mount?.name }} />
         )}
       </FrameCorners>
 

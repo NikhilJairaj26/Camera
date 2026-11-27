@@ -4,7 +4,11 @@
     "type": "hero",
     "enabled": true,
     "order": 0,
-    "config": {}
+    "config": {
+      "eyebrow": "Kochi / Authorised dealer since 2009",
+      "headline": "Camera gear, chosen by people who shoot.",
+      "sub": "Bodies, glass, light and support from a team that shoots paid work every week. Every price checked against the distributor, every invoice with GST."
+    }
   },
   {
     "id": "h-shootBy",
@@ -18,14 +22,18 @@
     "type": "featured",
     "enabled": true,
     "order": 2,
-    "config": {}
+    "config": {
+      "title": "On the counter this week"
+    }
   },
   {
     "id": "h-newArrivals",
     "type": "newArrivals",
     "enabled": true,
     "order": 3,
-    "config": {}
+    "config": {
+      "title": "Just unboxed"
+    }
   },
   {
     "id": "h-brands",
@@ -46,7 +54,9 @@
     "type": "kitTeaser",
     "enabled": true,
     "order": 6,
-    "config": {}
+    "config": {
+      "kitSlug": "wedding-second-to-none"
+    }
   },
   {
     "id": "h-trust",

@@ -1,10 +1,12 @@
+"use client";
 import type { Price } from "@/lib/data/schemas";
 import { cn } from "@/lib/cn";
+import { mergePrice, useAdmin } from "@/lib/store/admin";
 import { PRICE_HIDDEN_DAYS, PRICE_STALE_DAYS, ageDays, formatAgo, formatINR } from "@/lib/format";
 
 /** Price + MRP + savings + "updated X ago". `now` comes from repo.settings.now() so render stays deterministic. */
 export function PriceBlock({
-  price,
+  price: base,
   now,
   priceOnRequest,
   size = "sm",
@@ -16,6 +18,8 @@ export function PriceBlock({
   size?: "sm" | "lg";
   className?: string;
 }) {
+  const patch = useAdmin((s) => s.prices[base.variantId]);
+  const price = mergePrice(base, patch);
   const big = size === "lg";
   const age = ageDays(price.verifiedAt, now);
   const stale = age > PRICE_STALE_DAYS;

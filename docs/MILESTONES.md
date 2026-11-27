@@ -13,9 +13,9 @@ Rule: one milestone per Claude Code session. Each ends with: `npm run build` pas
 - [x] Playwright config + first smoke test
 
 ## M2 Home
-- [ ] HeroSequence with placeholder sequence (generate a temporary sequence from a CC model render OR a simple procedural canvas fallback clearly marked TEMP) + poster; swap-ready for `public/renders/hero/`
-- [ ] Shop by what you shoot, Featured, New arrivals FilmStrip, Brands rail, Shot-on gallery, Kit teaser, Trust strip
-- [ ] Home sections driven by `HomeSection` data (order/enabled)
+- [x] HeroSequence with placeholder sequence (generate a temporary sequence from a CC model render OR a simple procedural canvas fallback clearly marked TEMP) + poster; swap-ready for `public/renders/hero/`
+- [x] Shop by what you shoot, Featured, New arrivals FilmStrip, Brands rail, Shot-on gallery, Kit teaser, Trust strip
+- [x] Home sections driven by `HomeSection` data (order/enabled)
 
 ## M3 Shop + Product
 - [ ] `/shop`, `/shop/[category]` with URL-synced filters, sort, grid/list, quick view, compare tray
@@ -48,3 +48,4 @@ Rule: one milestone per Claude Code session. Each ends with: `npm run build` pas
 
 ## Log
 <!-- YYYY-MM-DD â€” Mx â€” what was done / what's next (3 lines max) -->
+- 2026-11-28 — M2 — HeroSequence (procedural exploded-camera line drawing marked TEMP; auto-switches to Blender frames via src/mock/hero-manifest.json), ProductSchematic line drawings instead of photo placeholders, all 8 home sections driven by HomeSection data with live admin overrides.

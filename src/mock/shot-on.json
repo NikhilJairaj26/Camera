@@ -1,0 +1,80 @@
+[
+  {
+    "id": "s-1",
+    "title": "Kingfisher, Thattekad",
+    "cameraId": "p-canon-eos-r5",
+    "lensId": "p-canon-rf-100-500mm-f4-5-7-1-l-is-usm",
+    "exif": {
+      "f": "f/7.1",
+      "shutter": "1/3200",
+      "iso": "800",
+      "focal": "500mm"
+    },
+    "photographer": "Akhil Raj"
+  },
+  {
+    "id": "s-2",
+    "title": "Reception, Bolgatty",
+    "cameraId": "p-sony-a7-iv",
+    "lensId": "p-sony-fe-24-70mm-f2-8-gm-ii",
+    "exif": {
+      "f": "f/2.8",
+      "shutter": "1/160",
+      "iso": "3200",
+      "focal": "35mm"
+    },
+    "photographer": "Meera Thomas"
+  },
+  {
+    "id": "s-3",
+    "title": "Milky Way, Munnar",
+    "cameraId": "p-nikon-z6-iii",
+    "lensId": "p-nikon-z-24-120mm-f-4-s",
+    "exif": {
+      "f": "f/4",
+      "shutter": "20s",
+      "iso": "6400",
+      "focal": "24mm"
+    },
+    "photographer": "Vishnu Pillai"
+  },
+  {
+    "id": "s-4",
+    "title": "Chinese nets, Fort Kochi",
+    "cameraId": "p-fujifilm-x-t5",
+    "lensId": "p-fujifilm-xf-33mm-f1-4-r-lm-wr",
+    "exif": {
+      "f": "f/5.6",
+      "shutter": "1/1000",
+      "iso": "125",
+      "focal": "33mm"
+    },
+    "photographer": "Anjali Nair"
+  },
+  {
+    "id": "s-5",
+    "title": "Theyyam, Kannur",
+    "cameraId": "p-sony-fx3",
+    "lensId": "p-sigma-24-70mm-f2-8-dg-dn-art-e",
+    "exif": {
+      "f": "f/2.8",
+      "shutter": "1/50",
+      "iso": "12800",
+      "focal": "50mm"
+    },
+    "photographer": "Joel Mathew"
+  },
+  {
+    "id": "s-6",
+    "title": "Mattancherry lanes",
+    "cameraId": "p-canon-eos-r8",
+    "lensId": "p-canon-rf-50mm-f1-8-stm",
+    "exif": {
+      "f": "f/8",
+      "shutter": "1/500",
+      "iso": "200",
+      "focal": "50mm"
+    },
+    "photographer": "Fathima Rasheed"
+  }
+]

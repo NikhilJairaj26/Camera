@@ -16,6 +16,8 @@ import type {
   Quote,
   Rental,
   Sensor,
+  ShootPage,
+  ShotOn,
   SiteSettings,
   SpecTemplate,
   TradeIn,
@@ -64,6 +66,10 @@ export interface ContentRepo {
   getJournalPost(slug: string): Promise<JournalPost | null>;
   listHomeSections(): Promise<HomeSection[]>;
   listCredits(): Promise<Credit[]>;
+  listShootTypes(): Promise<ShootPage[]>;
+  listShotOn(): Promise<ShotOn[]>;
+  /** Hero image-sequence manifest, or null while the TEMP procedural sequence is used. */
+  getHeroManifest(): Promise<{ frames: number; pattern: string; sizes: number[]; formats: string[] } | null>;
 }
 
 export interface CommerceRepo {

@@ -16,6 +16,8 @@ import products from "@/mock/products.json";
 import quotes from "@/mock/quotes.json";
 import rentals from "@/mock/rentals.json";
 import settings from "@/mock/settings.json";
+import shootTypes from "@/mock/shoot-types.json";
+import shotOn from "@/mock/shot-on.json";
 import specTemplates from "@/mock/spec-templates.json";
 import tradeIns from "@/mock/trade-ins.json";
 import users from "@/mock/users.json";
@@ -64,6 +66,8 @@ export async function getDb() {
         quotes: quotes as unknown as T.Quote[],
         rentals: rentals as unknown as T.Rental[],
         settings: settings as unknown as T.SiteSettings,
+        shootTypes: shootTypes as unknown as T.ShootPage[],
+        shotOn: shotOn as unknown as T.ShotOn[],
         specTemplates: specTemplates as unknown as T.SpecTemplate[],
         tradeIns: tradeIns as unknown as T.TradeIn[],
         users: users as unknown as T.User[],

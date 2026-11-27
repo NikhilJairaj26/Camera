@@ -23,10 +23,26 @@ for (const file of files) {
   const name = `frame_${String(i).padStart(4, "0")}`;
   const src = sharp(path.join(inputDir, file));
   await Promise.all([
-    src.clone().resize({ width: 1920 }).avif({ quality: 50, effort: 4 }).toFile(path.join(outDir, `${name}.avif`)),
-    src.clone().resize({ width: 1920 }).webp({ quality: 70 }).toFile(path.join(outDir, `${name}.webp`)),
-    src.clone().resize({ width: 960 }).avif({ quality: 50, effort: 4 }).toFile(path.join(mobileDir, `${name}.avif`)),
-    src.clone().resize({ width: 960 }).webp({ quality: 70 }).toFile(path.join(mobileDir, `${name}.webp`)),
+    src
+      .clone()
+      .resize({ width: 1920 })
+      .avif({ quality: 50, effort: 4 })
+      .toFile(path.join(outDir, `${name}.avif`)),
+    src
+      .clone()
+      .resize({ width: 1920 })
+      .webp({ quality: 70 })
+      .toFile(path.join(outDir, `${name}.webp`)),
+    src
+      .clone()
+      .resize({ width: 960 })
+      .avif({ quality: 50, effort: 4 })
+      .toFile(path.join(mobileDir, `${name}.avif`)),
+    src
+      .clone()
+      .resize({ width: 960 })
+      .webp({ quality: 70 })
+      .toFile(path.join(mobileDir, `${name}.webp`)),
   ]);
   if (i === 1) {
     await src.clone().resize({ width: 1920 }).avif({ quality: 40 }).toFile(path.join(outDir, "poster.avif"));
@@ -34,8 +50,12 @@ for (const file of files) {
   if (i % 20 === 0) console.log(`converted ${i}/${files.length}`);
 }
 
-await writeFile(
-  path.join(outDir, "manifest.json"),
-  JSON.stringify({ frames: files.length, pattern: "frame_{n4}", sizes: [1920, 960], formats: ["avif", "webp"] }, null, 2)
+const manifest = JSON.stringify(
+  { frames: files.length, pattern: "frame_{n4}", sizes: [1920, 960], formats: ["avif", "webp"] },
+  null,
+  2,
 );
+await writeFile(path.join(outDir, "manifest.json"), manifest);
+// The storefront reads this copy through the repo; HeroSequence switches from the TEMP drawing to frames.
+await writeFile("src/mock/hero-manifest.json", `${manifest}\n`);
 console.log(`Done: ${files.length} frames -> ${outDir}`);

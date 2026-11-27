@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "wedding",
+    "name": "Wedding",
+    "line": "Twelve hours, no second takes.",
+    "intro": "Two bodies, fast glass and a flash that keeps up with a reception hall. What we pack for Kerala weddings, from the muhurtham to the last dance."
+  },
+  {
+    "slug": "wildlife",
+    "name": "Wildlife",
+    "line": "Reach, and autofocus that holds.",
+    "intro": "Long glass you can hand-hold from a jeep, bodies that lock onto a kingfisher at 30 metres, cards fast enough to keep the buffer clear."
+  },
+  {
+    "slug": "cinema",
+    "name": "Cinema",
+    "line": "One person, a whole crew.",
+    "intro": "Log profiles, clean audio, stabilisation and light that fits in a car boot. Kits for short docs, brand films and music videos."
+  },
+  {
+    "slug": "travel",
+    "name": "Travel",
+    "line": "Under two kilos, all day.",
+    "intro": "Small bodies, one versatile zoom or a fast prime, a tripod that clears airline limits. Gear you actually take out of the hotel."
+  },
+  {
+    "slug": "astro",
+    "name": "Astro",
+    "line": "Clean at ISO 6400.",
+    "intro": "Sensors that stay quiet in the dark, wide fast glass, tripods that do not creep. The Milky Way over Munnar is closer than you think."
+  },
+  {
+    "slug": "street",
+    "name": "Street",
+    "line": "Small, quiet, invisible.",
+    "intro": "Compact bodies and short primes you can zone-focus. Fort Kochi, Mattancherry, the fish market at dawn."
+  }
+]

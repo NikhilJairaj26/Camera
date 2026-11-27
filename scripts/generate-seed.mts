@@ -1244,7 +1244,128 @@ const homeSections: S.HomeSection[] = (
   type,
   enabled: true,
   order: i,
-  config: {},
+  config:
+    (
+      {
+        hero: {
+          eyebrow: "Kochi / Authorised dealer since 2009",
+          headline: "Camera gear, chosen by people who shoot.",
+          sub: "Bodies, glass, light and support from a team that shoots paid work every week. Every price checked against the distributor, every invoice with GST.",
+        },
+        featured: { title: "On the counter this week" },
+        newArrivals: { title: "Just unboxed" },
+        kitTeaser: { kitSlug: "wedding-second-to-none" },
+      } as Record<string, Record<string, unknown>>
+    )[type] ?? {},
+}));
+
+const shootTypes: S.ShootPage[] = [
+  [
+    "wedding",
+    "Wedding",
+    "Twelve hours, no second takes.",
+    "Two bodies, fast glass and a flash that keeps up with a reception hall. What we pack for Kerala weddings, from the muhurtham to the last dance.",
+  ],
+  [
+    "wildlife",
+    "Wildlife",
+    "Reach, and autofocus that holds.",
+    "Long glass you can hand-hold from a jeep, bodies that lock onto a kingfisher at 30 metres, cards fast enough to keep the buffer clear.",
+  ],
+  [
+    "cinema",
+    "Cinema",
+    "One person, a whole crew.",
+    "Log profiles, clean audio, stabilisation and light that fits in a car boot. Kits for short docs, brand films and music videos.",
+  ],
+  [
+    "travel",
+    "Travel",
+    "Under two kilos, all day.",
+    "Small bodies, one versatile zoom or a fast prime, a tripod that clears airline limits. Gear you actually take out of the hotel.",
+  ],
+  [
+    "astro",
+    "Astro",
+    "Clean at ISO 6400.",
+    "Sensors that stay quiet in the dark, wide fast glass, tripods that do not creep. The Milky Way over Munnar is closer than you think.",
+  ],
+  [
+    "street",
+    "Street",
+    "Small, quiet, invisible.",
+    "Compact bodies and short primes you can zone-focus. Fort Kochi, Mattancherry, the fish market at dawn.",
+  ],
+].map(([slug, name, line, intro]) => ({ slug: slug as S.ShootType, name, line, intro }));
+
+const shotOn: S.ShotOn[] = [
+  [
+    "Kingfisher, Thattekad",
+    "canon-eos-r5",
+    "canon-rf-100-500mm-f4-5-7-1-l-is-usm",
+    "f/7.1",
+    "1/3200",
+    "800",
+    "500mm",
+    "Akhil Raj",
+  ],
+  [
+    "Reception, Bolgatty",
+    "sony-a7-iv",
+    "sony-fe-24-70mm-f2-8-gm-ii",
+    "f/2.8",
+    "1/160",
+    "3200",
+    "35mm",
+    "Meera Thomas",
+  ],
+  [
+    "Milky Way, Munnar",
+    "nikon-z6-iii",
+    "nikon-z-24-120mm-f-4-s",
+    "f/4",
+    "20s",
+    "6400",
+    "24mm",
+    "Vishnu Pillai",
+  ],
+  [
+    "Chinese nets, Fort Kochi",
+    "fujifilm-x-t5",
+    "fujifilm-xf-33mm-f1-4-r-lm-wr",
+    "f/5.6",
+    "1/1000",
+    "125",
+    "33mm",
+    "Anjali Nair",
+  ],
+  [
+    "Theyyam, Kannur",
+    "sony-fx3",
+    "sigma-24-70mm-f2-8-dg-dn-art-e",
+    "f/2.8",
+    "1/50",
+    "12800",
+    "50mm",
+    "Joel Mathew",
+  ],
+  [
+    "Mattancherry lanes",
+    "canon-eos-r8",
+    "canon-rf-50mm-f1-8-stm",
+    "f/8",
+    "1/500",
+    "200",
+    "50mm",
+    "Fathima Rasheed",
+  ],
+].map(([title, cam, lens, f, shutter, iso, focal, by], i) => ({
+  id: `s-${i + 1}`,
+  title,
+  cameraId: pid(cam),
+  lensId: pid(lens),
+  exif: { f, shutter, iso, focal },
+  photographer: by,
 }));
 
 const settings: S.SiteSettings = {
@@ -1412,6 +1533,8 @@ const files: Record<string, [z.ZodType, unknown[] | object]> = {
   kits: [S.Kit, kits],
   journal: [S.JournalPost, journal],
   "home-sections": [S.HomeSection, homeSections],
+  "shoot-types": [S.ShootPage, shootTypes],
+  "shot-on": [S.ShotOn, shotOn],
   orders: [S.Order, orders],
   quotes: [S.Quote, quotes],
   rentals: [S.Rental, rentals],

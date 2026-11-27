@@ -199,6 +199,17 @@ export const User = z.object({
   role: z.enum(["owner", "staff", "editor"]),
 });
 
+export const ShootPage = z.object({ slug: ShootType, name: z.string(), line: z.string(), intro: z.string() });
+export const ShotOn = z.object({
+  id,
+  title: z.string(),
+  cameraId: id,
+  lensId: id,
+  exif: z.object({ f: z.string(), shutter: z.string(), iso: z.string(), focal: z.string() }),
+  photographer: z.string(),
+  image: MediaRef.optional(),
+});
+
 export const Credit = z.object({
   asset: z.string(),
   author: z.string(),
@@ -229,6 +240,8 @@ export type HomeSection = z.infer<typeof HomeSection>;
 export type SiteSettings = z.infer<typeof SiteSettings>;
 export type User = z.infer<typeof User>;
 export type Credit = z.infer<typeof Credit>;
+export type ShootPage = z.infer<typeof ShootPage>;
+export type ShotOn = z.infer<typeof ShotOn>;
 
 /** Storefront read model: product joined with its variants, prices and brand. */
 export type ProductListing = Product & {

@@ -32,3 +32,9 @@ export const sensorLabel: Record<string, string> = {
   "medium-format": "Medium format",
   "1-inch": "1-inch",
 };
+
+/** Monthly EMI (reducing balance). */
+export function emi(amount: number, months: number, annualRate: number) {
+  const r = annualRate / 12 / 100;
+  return Math.ceil((amount * r * (1 + r) ** months) / ((1 + r) ** months - 1));
+}
