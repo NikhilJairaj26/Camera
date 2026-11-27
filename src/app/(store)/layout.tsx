@@ -4,11 +4,41 @@ import { ViewfinderHUD } from "@/components/motion/ViewfinderHUD";
 import { CompareTray } from "@/components/store/CompareTray";
 import { Footer } from "@/components/store/Footer";
 import { Nav } from "@/components/store/Nav";
+import { SearchOverlay, type SearchDoc } from "@/components/store/SearchOverlay";
 import { WhatsAppButton } from "@/components/store/WhatsAppButton";
 import { repo } from "@/lib/repo";
 
 export default async function StoreLayout({ children }: LayoutProps<"/">) {
-  const settings = await repo.settings.getSettings();
+  const [settings, products, brands, journal, categories] = await Promise.all([
+    repo.settings.getSettings(),
+    repo.catalog.listProducts(),
+    repo.catalog.listBrands(),
+    repo.content.listJournal(),
+    repo.catalog.listCategories(),
+  ]);
+  const docs: SearchDoc[] = [
+    ...products.map((p) => ({
+      kind: "Product" as const,
+      title: p.name,
+      sub: `${categories.find((c) => c.id === p.categoryId)?.name ?? ""} / ${p.pitch}`,
+      href: `/product/${p.slug}`,
+      keywords: [p.brand.name, p.mount?.name, p.sensor, ...Object.values(p.specs).map(String)].join(" "),
+    })),
+    ...brands.map((b) => ({
+      kind: "Brand" as const,
+      title: b.name,
+      sub: b.authorised ? "Authorised dealer" : "In stock",
+      href: `/brands/${b.slug}`,
+      keywords: "",
+    })),
+    ...journal.map((j) => ({
+      kind: "Journal" as const,
+      title: j.title,
+      sub: j.excerpt,
+      href: `/journal/${j.slug}`,
+      keywords: "",
+    })),
+  ];
   return (
     <>
       <a
@@ -22,6 +52,7 @@ export default async function StoreLayout({ children }: LayoutProps<"/">) {
       <main id="main">{children}</main>
       <Footer />
       <CompareTray />
+      <SearchOverlay docs={docs} />
       <WhatsAppButton number={settings.whatsapp} />
       <ViewfinderHUD />
       <ApertureTransition />

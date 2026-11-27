@@ -23,7 +23,7 @@ Rule: one milestone per Claude Code session. Each ends with: `npm run build` pas
 - [x] Product JSON-LD
 
 ## M4 Tools
-- [ ] Compare, Kit Builder, Mount Finder, Search overlay (Cmd/Ctrl+K)
+- [x] Compare, Kit Builder, Mount Finder, Search overlay (Cmd/Ctrl+K)
 
 ## M5 Commerce screens
 - [ ] Cart drawer + page, Checkout (mock payment + confirmation), Account (mock login), Rentals, Used, Trade-in flow
@@ -50,3 +50,4 @@ Rule: one milestone per Claude Code session. Each ends with: `npm run build` pas
 <!-- YYYY-MM-DD â€” Mx â€” what was done / what's next (3 lines max) -->
 - 2026-11-28 — M2 — HeroSequence (procedural exploded-camera line drawing marked TEMP; auto-switches to Blender frames via src/mock/hero-manifest.json), ProductSchematic line drawings instead of photo placeholders, all 8 home sections driven by HomeSection data with live admin overrides.
 - 2026-11-28 — M3 — Shop with URL-synced filters/sort/grid-list, quick view (native dialog), compare tray; product page with ZoomRing gallery, sparkline, PIN/EMI, shutter add-to-cart, paper Precision Lab callouts, compat "goes great with", JSON-LD. ProductViewer (R3F) built but dormant until a .glb exists.
+- 2026-11-28 — M4 — Compare (paper, grouped rows, highlight differences, sticky header, share link), Kit Builder (mount-filtered lenses with adapter notes, PriceFlip total, motion layout stack, quote/cart/save), Mount Finder, Cmd/Ctrl+K Fuse search with recents.

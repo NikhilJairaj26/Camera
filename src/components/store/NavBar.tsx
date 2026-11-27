@@ -7,6 +7,7 @@ import { cn } from "@/lib/cn";
 import { FrameCorners } from "@/components/ui/FrameCorners";
 import { getLenis } from "@/components/motion/SmoothScroll";
 import { useShop } from "@/lib/store/shop";
+import { useUi } from "@/lib/store/ui";
 
 export type NavCategory = { slug: string; name: string; count: number; brands: string[] };
 
@@ -24,6 +25,7 @@ export function NavBar({ categories }: { categories: NavCategory[] }) {
   const pathname = usePathname();
   const cartCount = useShop((s) => s.cart.reduce((n, l) => n + l.qty, 0));
   const compareCount = useShop((s) => s.compare.length);
+  const openSearch = useUi((s) => s.setSearch);
   const [solid, setSolid] = useState(false);
   const [mega, setMega] = useState(false);
   const [mobile, setMobile] = useState(false);
@@ -121,9 +123,15 @@ export function NavBar({ categories }: { categories: NavCategory[] }) {
         </ul>
 
         <div className="ml-auto flex items-center gap-1">
-          <IconLink href="/search" label="Search">
+          <button
+            type="button"
+            onClick={() => openSearch(true)}
+            aria-label="Search (Ctrl K)"
+            aria-keyshortcuts="Control+K Meta+K"
+            className="inline-flex min-h-11 min-w-11 items-center justify-center px-2 text-bone/80 transition-colors duration-150 hover:text-bone"
+          >
             <Search className="size-[18px]" strokeWidth={1.5} />
-          </IconLink>
+          </button>
           <IconLink
             href={
               compareCount
@@ -220,6 +228,12 @@ export function NavBar({ categories }: { categories: NavCategory[] }) {
               className="mt-8 inline-block font-mono text-[0.75rem] tracking-[0.08em] uppercase underline-offset-4 hover:underline"
             >
               All gear -&gt;
+            </Link>
+            <Link
+              href="/mount-finder"
+              className="mt-3 block font-mono text-[0.75rem] tracking-[0.08em] text-steel uppercase underline-offset-4 hover:text-bone hover:underline"
+            >
+              Mount finder -&gt;
             </Link>
           </div>
         </div>
