@@ -26,7 +26,7 @@ Rule: one milestone per Claude Code session. Each ends with: `npm run build` pas
 - [x] Compare, Kit Builder, Mount Finder, Search overlay (Cmd/Ctrl+K)
 
 ## M5 Commerce screens
-- [ ] Cart drawer + page, Checkout (mock payment + confirmation), Account (mock login), Rentals, Used, Trade-in flow
+- [x] Cart drawer + page, Checkout (mock payment + confirmation), Account (mock login), Rentals, Used, Trade-in flow
 
 ## M6 Content
 - [ ] Journal list + article, About, Contact/Service, Shoot pages, Brands, Out-of-focus 404
@@ -51,3 +51,5 @@ Rule: one milestone per Claude Code session. Each ends with: `npm run build` pas
 - 2026-11-28 — M2 — HeroSequence (procedural exploded-camera line drawing marked TEMP; auto-switches to Blender frames via src/mock/hero-manifest.json), ProductSchematic line drawings instead of photo placeholders, all 8 home sections driven by HomeSection data with live admin overrides.
 - 2026-11-28 — M3 — Shop with URL-synced filters/sort/grid-list, quick view (native dialog), compare tray; product page with ZoomRing gallery, sparkline, PIN/EMI, shutter add-to-cart, paper Precision Lab callouts, compat "goes great with", JSON-LD. ProductViewer (R3F) built but dormant until a .glb exists.
 - 2026-11-28 — M4 — Compare (paper, grouped rows, highlight differences, sticky header, share link), Kit Builder (mount-filtered lenses with adapter notes, PriceFlip total, motion layout stack, quote/cart/save), Mount Finder, Cmd/Ctrl+K Fuse search with recents.
+- 2026-11-28 — M5 — Cart drawer + page (coupon DEMO5, GST breakdown), checkout (RHF + zod, Indian states, PIN, pickup, mock Razorpay, confirmation), mock account (password demo), rentals + booking, used, trade-in estimate. Storefront submissions land in the admin store for the M7 inbox.
+  Next: M6 content pages, M7 admin CMS, M8 polish + DEMO_SCRIPT.

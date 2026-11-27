@@ -149,7 +149,12 @@ export function NavBar({ categories }: { categories: NavCategory[] }) {
           <IconLink href="/account" label="Account">
             <User className="size-[18px]" strokeWidth={1.5} />
           </IconLink>
-          <IconLink href="/cart" label={`Cart, ${cartCount} items`}>
+          <button
+            type="button"
+            onClick={() => useShop.getState().set({ cartOpen: true })}
+            aria-label={`Cart, ${cartCount} items`}
+            className="inline-flex min-h-11 min-w-11 items-center justify-center px-2 text-bone/80 transition-colors duration-150 hover:text-bone"
+          >
             <span data-cart-icon className="relative inline-flex">
               <ShoppingBag className="size-[18px]" strokeWidth={1.5} />
               {cartCount > 0 && (
@@ -158,7 +163,7 @@ export function NavBar({ categories }: { categories: NavCategory[] }) {
                 </span>
               )}
             </span>
-          </IconLink>
+          </button>
           <button
             type="button"
             className="inline-flex size-11 items-center justify-center lg:hidden"

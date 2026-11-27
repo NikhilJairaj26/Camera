@@ -28,7 +28,7 @@ test("product page: add to cart updates the cart badge, JSON-LD present", async 
   await page.getByRole("radio", { name: /Kit with FE 28-70mm/ }).check({ force: true });
   await page.getByRole("button", { name: "Add to cart" }).click();
   await expect(page.getByRole("status").filter({ hasText: "Added" })).toBeVisible();
-  await expect(page.getByRole("link", { name: "Cart, 1 items" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Cart, 1 items" })).toBeVisible();
 });
 
 test("zoom ring steps gallery frames from the keyboard", async ({ page }) => {

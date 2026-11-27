@@ -10,6 +10,10 @@ import type {
   JournalPost,
   Kit,
   MountCompat,
+  Order,
+  Quote,
+  Rental,
+  TradeIn,
   Price,
   PriceHistory,
   Product,
@@ -38,6 +42,8 @@ type AdminState = {
   specTemplates: SpecTemplate[] | null;
   users: User[] | null;
   status: Status;
+  /** Inbox items created on the storefront during the demo (checkout, quote, rental, trade-in). */
+  added: { orders: Order[]; quotes: Quote[]; rentals: Rental[]; tradeIns: TradeIn[] };
   media: { id: string; url: string; alt: string; type: string; name: string }[];
   set: (fn: (s: AdminState) => Partial<AdminState>) => void;
   setPrice: (variantId: string, patch: PricePatch, source?: Price["source"]) => void;
@@ -61,6 +67,7 @@ const initial = {
   specTemplates: null,
   users: null,
   status: {},
+  added: { orders: [], quotes: [], rentals: [], tradeIns: [] },
   media: [],
 } satisfies Partial<AdminState>;
 
