@@ -32,12 +32,12 @@ Rule: one milestone per Claude Code session. Each ends with: `npm run build` pas
 - [x] Journal list + article, About, Contact/Service, Shoot pages, Brands, Out-of-focus 404
 
 ## M7 Admin UI (mock-persisted)
-- [ ] `npx shadcn@latest init` with components alias `@/components/admin/ui` (scope shadcn styles to `/admin` so storefront stays custom)
-- [ ] Admin shell + mock login; Dashboard
-- [ ] Products list + editor with live preview, Media, Spec templates, Taxonomy + mount matrix
-- [ ] Prices & stock grid, bulk %, CSV import diff + export, history
-- [ ] Home builder, Kits, Inbox modules, Journal editor (Tiptap), Settings, Users, Analytics
-- [ ] "Reset demo data" button; storefront reflects admin edits live
+- [x] `npx shadcn@latest init` with components alias `@/components/admin/ui` (scope shadcn styles to `/admin` so storefront stays custom)
+- [x] Admin shell + mock login; Dashboard
+- [x] Products list + editor with live preview, Media, Spec templates, Taxonomy + mount matrix
+- [x] Prices & stock grid, bulk %, CSV import diff + export, history
+- [x] Home builder, Kits, Inbox modules, Journal editor (Tiptap), Settings, Users, Analytics
+- [x] "Reset demo data" button; storefront reflects admin edits live
 
 ## M8 Polish + demo deploy
 - [ ] Reduced motion pass, mobile pass, keyboard pass
@@ -48,9 +48,10 @@ Rule: one milestone per Claude Code session. Each ends with: `npm run build` pas
 
 ## Log
 <!-- YYYY-MM-DD â€” Mx â€” what was done / what's next (3 lines max) -->
-- 2026-11-28 — M2 — HeroSequence (procedural exploded-camera line drawing marked TEMP; auto-switches to Blender frames via src/mock/hero-manifest.json), ProductSchematic line drawings instead of photo placeholders, all 8 home sections driven by HomeSection data with live admin overrides.
-- 2026-11-28 — M3 — Shop with URL-synced filters/sort/grid-list, quick view (native dialog), compare tray; product page with ZoomRing gallery, sparkline, PIN/EMI, shutter add-to-cart, paper Precision Lab callouts, compat "goes great with", JSON-LD. ProductViewer (R3F) built but dormant until a .glb exists.
-- 2026-11-28 — M4 — Compare (paper, grouped rows, highlight differences, sticky header, share link), Kit Builder (mount-filtered lenses with adapter notes, PriceFlip total, motion layout stack, quote/cart/save), Mount Finder, Cmd/Ctrl+K Fuse search with recents.
-- 2026-11-28 — M5 — Cart drawer + page (coupon DEMO5, GST breakdown), checkout (RHF + zod, Indian states, PIN, pickup, mock Razorpay, confirmation), mock account (password demo), rentals + booking, used, trade-in estimate. Storefront submissions land in the admin store for the M7 inbox.
+- 2026-11-28 â€” M2 â€” HeroSequence (procedural exploded-camera line drawing marked TEMP; auto-switches to Blender frames via src/mock/hero-manifest.json), ProductSchematic line drawings instead of photo placeholders, all 8 home sections driven by HomeSection data with live admin overrides.
+- 2026-11-28 â€” M3 â€” Shop with URL-synced filters/sort/grid-list, quick view (native dialog), compare tray; product page with ZoomRing gallery, sparkline, PIN/EMI, shutter add-to-cart, paper Precision Lab callouts, compat "goes great with", JSON-LD. ProductViewer (R3F) built but dormant until a .glb exists.
+- 2026-11-28 â€” M4 â€” Compare (paper, grouped rows, highlight differences, sticky header, share link), Kit Builder (mount-filtered lenses with adapter notes, PriceFlip total, motion layout stack, quote/cart/save), Mount Finder, Cmd/Ctrl+K Fuse search with recents.
+- 2026-11-28 â€” M5 â€” Cart drawer + page (coupon DEMO5, GST breakdown), checkout (RHF + zod, Indian states, PIN, pickup, mock Razorpay, confirmation), mock account (password demo), rentals + booking, used, trade-in estimate. Storefront submissions land in the admin store for the M7 inbox.
   Next: M6 content pages, M7 admin CMS, M8 polish + DEMO_SCRIPT.
-- 2026-11-28 — M6 — Journal (real article copy, typographic covers, Tiptap renderer), About with credits, Contact/quote/service form (prefilled from product/kit), shoot pages, brands, out-of-focus 404. Smoke test strict again (no 404s anywhere).
+- 2026-11-28 â€” M6 â€” Journal (real article copy, typographic covers, Tiptap renderer), About with credits, Contact/quote/service form (prefilled from product/kit), shoot pages, brands, out-of-focus 404. Smoke test strict again (no 404s anywhere).
+- 2026-11-28 â€” M7 â€” Admin CMS on shadcn (tokens scoped to .admin): login (demo), dashboard, products + editor with live preview, prices grid (keyboard, bulk %, CSV diff with >15% flag, export, history, mark verified), media, spec templates, taxonomy + mount matrix, home builder, kits, inbox with quote-to-order, Tiptap journal, settings, users with View-as roles, analytics, Reset demo data. Price/stock/home edits show live on the storefront (e2e tested).

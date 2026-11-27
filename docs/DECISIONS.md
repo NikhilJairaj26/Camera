@@ -19,9 +19,13 @@ Append new decisions at the bottom: `YYYY-MM-DD â€” decision â€” reason`.
 
 ## Log
 - 2026-11-27 â€” Plan locked, kit generated, Vercel project created.
-- 2026-11-28 — Mock repo reads inside `'use cache'` + `cacheLife('hours')` and shifts all seed timestamps so the seed anchor = now — Next 16 Cache Components forbids `Date.now()` in prerender; demo prices never go stale.
-- 2026-11-28 — Relative stamps take `now` from `repo.settings.now()` (server-computed) — deterministic render, no hydration mismatch.
-- 2026-11-28 — Price stamp is steel when fresh, amber after 7 days, price hidden after 30 — SPEC "amber after 7 days" wins over the generic token note.
-- 2026-11-28 — ApertureTransition intercepts same-origin `<a>` clicks globally (capture phase) instead of a custom Link — every `next/link` gets the iris for free; opt out with `data-no-transition`.
-- 2026-11-28 — Seed includes 14 brands, not 6 — the ASSETS catalogue needs Sigma, Tamron, Godox, DJI etc.; DATA_MODEL "6 brands" was a rough count.
-- 2026-11-28 — Sentence case for headings/buttons (not Title Case) — shop-owner voice per DESIGN_TOKENS.
+- 2026-11-28 â€” Mock repo reads inside `'use cache'` + `cacheLife('hours')` and shifts all seed timestamps so the seed anchor = now â€” Next 16 Cache Components forbids `Date.now()` in prerender; demo prices never go stale.
+- 2026-11-28 â€” Relative stamps take `now` from `repo.settings.now()` (server-computed) â€” deterministic render, no hydration mismatch.
+- 2026-11-28 â€” Price stamp is steel when fresh, amber after 7 days, price hidden after 30 â€” SPEC "amber after 7 days" wins over the generic token note.
+- 2026-11-28 â€” ApertureTransition intercepts same-origin `<a>` clicks globally (capture phase) instead of a custom Link â€” every `next/link` gets the iris for free; opt out with `data-no-transition`.
+- 2026-11-28 â€” Seed includes 14 brands, not 6 â€” the ASSETS catalogue needs Sigma, Tamron, Godox, DJI etc.; DATA_MODEL "6 brands" was a rough count.
+- 2026-11-28 â€” Sentence case for headings/buttons (not Title Case) â€” shop-owner voice per DESIGN_TOKENS.
+- 2026-11-28 â€” No stock-photo stand-ins: products use hand-built SVG line drawings (ProductSchematic), journal uses typographic covers, "Shot on" is EXIF-led â€” image fetching was not permitted and the owner wants no visible placeholder boxes.
+- 2026-11-28 â€” shadcn tokens live under `.admin` in globals.css instead of a separate stylesheet â€” one Tailwind entry, storefront untouched.
+- 2026-11-28 â€” Storefront submissions (orders, quotes, rentals, trade-ins) write to the persisted admin store so the CMS inbox shows them during the demo.
+- 2026-11-28 â€” Admin "View as" role switch demonstrates permissions (staff: no price edits; editor: journal only) without real auth.
