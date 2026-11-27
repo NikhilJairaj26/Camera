@@ -193,7 +193,10 @@ export function ShotOn({ items, products }: { items: ShotOnT[]; products: Produc
                 >
                   <p className={`${label} flex justify-between text-steel`}>
                     <span>{s.title}</span>
-                    <span className="text-signal">REC</span>
+                    <span className="flex items-center gap-1.5 text-bone">
+                      <span aria-hidden className="size-1.5 rounded-full bg-signal" />
+                      REC
+                    </span>
                   </p>
                   <p className="mt-auto font-mono text-[clamp(3rem,6vw,4.5rem)] leading-none font-medium tracking-[-0.04em] tabular-nums">
                     {s.exif.shutter}

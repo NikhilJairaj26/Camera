@@ -6,17 +6,14 @@ import { CatalogProvider, type VariantInfo } from "@/components/store/CatalogPro
 import { CompareTray } from "@/components/store/CompareTray";
 import { Footer } from "@/components/store/Footer";
 import { Nav } from "@/components/store/Nav";
-import { SearchOverlay, type SearchDoc } from "@/components/store/SearchOverlay";
+import { SearchOverlay } from "@/components/store/SearchOverlay";
 import { WhatsAppButton } from "@/components/store/WhatsAppButton";
 import { repo } from "@/lib/repo";
 
 export default async function StoreLayout({ children }: LayoutProps<"/">) {
-  const [settings, products, brands, journal, categories, now] = await Promise.all([
+  const [settings, products, now] = await Promise.all([
     repo.settings.getSettings(),
     repo.catalog.listProducts(),
-    repo.catalog.listBrands(),
-    repo.content.listJournal(),
-    repo.catalog.listCategories(),
     repo.settings.now(),
   ]);
   const variants: Record<string, VariantInfo> = Object.fromEntries(
@@ -36,29 +33,6 @@ export default async function StoreLayout({ children }: LayoutProps<"/">) {
       ]),
     ),
   );
-  const docs: SearchDoc[] = [
-    ...products.map((p) => ({
-      kind: "Product" as const,
-      title: p.name,
-      sub: `${categories.find((c) => c.id === p.categoryId)?.name ?? ""} / ${p.pitch}`,
-      href: `/product/${p.slug}`,
-      keywords: [p.brand.name, p.mount?.name, p.sensor, ...Object.values(p.specs).map(String)].join(" "),
-    })),
-    ...brands.map((b) => ({
-      kind: "Brand" as const,
-      title: b.name,
-      sub: b.authorised ? "Authorised dealer" : "In stock",
-      href: `/brands/${b.slug}`,
-      keywords: "",
-    })),
-    ...journal.map((j) => ({
-      kind: "Journal" as const,
-      title: j.title,
-      sub: j.excerpt,
-      href: `/journal/${j.slug}`,
-      keywords: "",
-    })),
-  ];
   return (
     <CatalogProvider value={{ variants, settings, now }}>
       <a
@@ -72,7 +46,7 @@ export default async function StoreLayout({ children }: LayoutProps<"/">) {
       <main id="main">{children}</main>
       <Footer />
       <CompareTray />
-      <SearchOverlay docs={docs} />
+      <SearchOverlay />
       <WhatsAppButton number={settings.whatsapp} />
       <ViewfinderHUD />
       <CartDrawer />

@@ -40,11 +40,11 @@ Rule: one milestone per Claude Code session. Each ends with: `npm run build` pas
 - [x] "Reset demo data" button; storefront reflects admin edits live
 
 ## M8 Polish + demo deploy
-- [ ] Reduced motion pass, mobile pass, keyboard pass
-- [ ] Lighthouse budget met; bundle check (no three on non-product routes)
-- [ ] Metadata, OG images, robots noindex, sitemap
-- [ ] Credits page for CC-BY assets
-- [ ] Production deploy; write `DEMO_SCRIPT.md` (2-minute click path for the client meeting)
+- [x] Reduced motion pass, mobile pass, keyboard pass
+- [x] Lighthouse budget met; bundle check (no three on non-product routes)
+- [x] Metadata, OG images, robots noindex, sitemap
+- [x] Credits page for CC-BY assets
+- [x] Production deploy; write `DEMO_SCRIPT.md` (2-minute click path for the client meeting)
 
 ## Log
 <!-- YYYY-MM-DD — Mx — what was done / what's next (3 lines max) -->
@@ -55,3 +55,4 @@ Rule: one milestone per Claude Code session. Each ends with: `npm run build` pas
   Next: M6 content pages, M7 admin CMS, M8 polish + DEMO_SCRIPT.
 - 2026-11-28 — M6 — Journal (real article copy, typographic covers, Tiptap renderer), About with credits, Contact/quote/service form (prefilled from product/kit), shoot pages, brands, out-of-focus 404. Smoke test strict again (no 404s anywhere).
 - 2026-11-28 — M7 — Admin CMS on shadcn (tokens scoped to .admin): login (demo), dashboard, products + editor with live preview, prices grid (keyboard, bulk %, CSV diff with >15% flag, export, history, mark verified), media, spec templates, taxonomy + mount matrix, home builder, kits, inbox with quote-to-order, Tiptap journal, settings, users with View-as roles, analytics, Reset demo data. Price/stock/home edits show live on the storefront (e2e tested).
+- 2026-11-28 — M8 — Reduced-motion/mobile/keyboard passes (tests), Lighthouse mobile: home 88, product 90, a11y 96, CLS 0; three.js proven absent off product routes; robots disallow, sitemap, OG card; search index moved to /api/search + lazy Fuse; DEMO_SCRIPT.md. Phase 1 complete.

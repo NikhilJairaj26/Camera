@@ -1,8 +1,8 @@
 "use client";
-import Fuse from "fuse.js";
+import type Fuse from "fuse.js";
 import { Search } from "lucide-react";
 import { useRouter } from "next/navigation";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/cn";
 import { useUi } from "@/lib/store/ui";
 
@@ -15,7 +15,7 @@ export type SearchDoc = {
 };
 
 /** Cmd/Ctrl+K search across products, brands and journal (Fuse.js), with recent searches. */
-export function SearchOverlay({ docs }: { docs: SearchDoc[] }) {
+export function SearchOverlay() {
   const open = useUi((s) => s.searchOpen);
   const setOpen = useUi((s) => s.setSearch);
   const recent = useUi((s) => s.recent);
@@ -24,16 +24,28 @@ export function SearchOverlay({ docs }: { docs: SearchDoc[] }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [q, setQ] = useState("");
   const [active, setActive] = useState(0);
-  const fuse = useMemo(
-    () =>
-      new Fuse(docs, {
-        keys: [{ name: "title", weight: 3 }, "sub", "keywords"],
-        threshold: 0.35,
-        ignoreLocation: true,
-      }),
-    [docs],
-  );
-  const results = q.trim() ? fuse.search(q.trim(), { limit: 8 }).map((r) => r.item) : [];
+  const [fuse, setFuse] = useState<Fuse<SearchDoc> | null>(null);
+
+  // index + Fuse load on first open only (keeps them out of every page's initial JS/HTML)
+  useEffect(() => {
+    if (!open || fuse) return;
+    let live = true;
+    Promise.all([import("fuse.js"), fetch("/api/search").then((r) => r.json() as Promise<SearchDoc[]>)]).then(
+      ([{ default: F }, docs]) =>
+        live &&
+        setFuse(
+          new F(docs, {
+            keys: [{ name: "title", weight: 3 }, "sub", "keywords"],
+            threshold: 0.35,
+            ignoreLocation: true,
+          }),
+        ),
+    );
+    return () => {
+      live = false;
+    };
+  }, [open, fuse]);
+  const results = q.trim() && fuse ? fuse.search(q.trim(), { limit: 8 }).map((r) => r.item) : [];
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {

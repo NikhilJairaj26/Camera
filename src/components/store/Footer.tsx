@@ -29,7 +29,7 @@ export async function Footer() {
               <a
                 key={p}
                 href={`tel:${p.replace(/\s/g, "")}`}
-                className="block font-mono text-[0.8125rem] tabular-nums hover:text-bone"
+                className="block py-1 font-mono text-[0.8125rem] tabular-nums hover:text-bone"
               >
                 {p}
               </a>

@@ -173,6 +173,11 @@
     letter-spacing: 0.08em;
     text-transform: uppercase;
   }
+  /* AA on light surfaces: the accent darkens for small text on paper */
+  .paper .text-signal,
+  .admin .text-destructive {
+    color: #b3301f;
+  }
   .paper {
     background: var(--paper);
     color: var(--paper-ink);
