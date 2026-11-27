@@ -1,0 +1,50 @@
+# Milestones — Phase 1 (clickable UI prototype)
+
+Rule: one milestone per Claude Code session. Each ends with: `npm run build` passes, Playwright smoke + screenshots (1440 + 390), self-review vs DESIGN_TOKENS anti-AI checklist, `web-design-guidelines` audit, commit + push (auto-deploys to Vercel), log entry below.
+
+## M1 Foundation
+- [ ] Verify scaffold, add path aliases, Prettier + tailwind plugin
+- [ ] Tokens in `globals.css` + `@theme`; fonts via next/font
+- [ ] Zod schemas + types (`src/lib/data`), repository interfaces + mock impl (`src/lib/repo`)
+- [ ] Seed JSON (`src/mock`) per DATA_MODEL incl. price history; scripts/generate-seed.ts if helpful
+- [ ] Layout shell: Nav (mega menu), Footer, WhatsApp button, SmoothScroll (Lenis+GSAP), ApertureTransition, ViewfinderHUD, FocusPull, PriceFlip primitives
+- [ ] Storefront UI primitives: Button, Tag, PriceBlock, ProductCard, SectionHeader, FrameCorners
+- [ ] `/styleguide` route showing all primitives (noindex)
+- [ ] Playwright config + first smoke test
+
+## M2 Home
+- [ ] HeroSequence with placeholder sequence (generate a temporary sequence from a CC model render OR a simple procedural canvas fallback clearly marked TEMP) + poster; swap-ready for `public/renders/hero/`
+- [ ] Shop by what you shoot, Featured, New arrivals FilmStrip, Brands rail, Shot-on gallery, Kit teaser, Trust strip
+- [ ] Home sections driven by `HomeSection` data (order/enabled)
+
+## M3 Shop + Product
+- [ ] `/shop`, `/shop/[category]` with URL-synced filters, sort, grid/list, quick view, compare tray
+- [ ] `/product/[slug]` full spec (SPEC.md), ProductViewer (R3F, lazy) with fallback gallery + ZoomRing, SpecCallouts, sparkline, variants, PIN mock, EMI, shutter add-to-cart
+- [ ] Product JSON-LD
+
+## M4 Tools
+- [ ] Compare, Kit Builder, Mount Finder, Search overlay (Cmd/Ctrl+K)
+
+## M5 Commerce screens
+- [ ] Cart drawer + page, Checkout (mock payment + confirmation), Account (mock login), Rentals, Used, Trade-in flow
+
+## M6 Content
+- [ ] Journal list + article, About, Contact/Service, Shoot pages, Brands, Out-of-focus 404
+
+## M7 Admin UI (mock-persisted)
+- [ ] `npx shadcn@latest init` with components alias `@/components/admin/ui` (scope shadcn styles to `/admin` so storefront stays custom)
+- [ ] Admin shell + mock login; Dashboard
+- [ ] Products list + editor with live preview, Media, Spec templates, Taxonomy + mount matrix
+- [ ] Prices & stock grid, bulk %, CSV import diff + export, history
+- [ ] Home builder, Kits, Inbox modules, Journal editor (Tiptap), Settings, Users, Analytics
+- [ ] "Reset demo data" button; storefront reflects admin edits live
+
+## M8 Polish + demo deploy
+- [ ] Reduced motion pass, mobile pass, keyboard pass
+- [ ] Lighthouse budget met; bundle check (no three on non-product routes)
+- [ ] Metadata, OG images, robots noindex, sitemap
+- [ ] Credits page for CC-BY assets
+- [ ] Production deploy; write `DEMO_SCRIPT.md` (2-minute click path for the client meeting)
+
+## Log
+<!-- YYYY-MM-DD — Mx — what was done / what's next (3 lines max) -->
