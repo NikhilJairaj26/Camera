@@ -27,6 +27,8 @@ export type Status = Record<string, string>; // inbox item id -> status
 
 type AdminState = {
   authed: boolean;
+  /** "View as" role for the permissions demo: staff cannot edit prices, editors only see the journal. */
+  role: User["role"];
   prices: Record<string, PricePatch>;
   history: PriceHistory[]; // appended by admin edits
   stock: Record<string, number>;
@@ -52,6 +54,7 @@ type AdminState = {
 
 const initial = {
   authed: false,
+  role: "owner" as User["role"],
   prices: {},
   history: [],
   stock: {},

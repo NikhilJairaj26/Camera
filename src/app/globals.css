@@ -41,6 +41,70 @@
   --text-hero--line-height: 0.9;
 }
 
+/* shadcn tokens: values only exist under .admin, so storefront is unaffected */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--foreground);
+  --color-popover: var(--card);
+  --color-popover-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--foreground);
+  --color-muted: var(--secondary);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--secondary);
+  --color-accent-foreground: var(--foreground);
+  --color-destructive: var(--signal);
+  --color-border: var(--border);
+  --color-input: var(--border);
+  --color-ring: var(--ring);
+}
+
+.admin {
+  --background: var(--paper);
+  --foreground: var(--paper-ink);
+  --card: #fbfaf6;
+  --primary: var(--paper-ink);
+  --primary-foreground: var(--paper);
+  --secondary: #e7e3d9;
+  --muted-foreground: #66635c;
+  --border: var(--paper-rule);
+  --ring: var(--paper-ink);
+  background: var(--background);
+  color: var(--foreground);
+  color-scheme: light;
+  font-family: var(--font-inter), ui-sans-serif, sans-serif;
+}
+.admin *,
+.admin ::before,
+.admin ::after {
+  border-color: var(--border);
+}
+.prose-admin p,
+.prose-admin ul,
+.prose-admin blockquote {
+  margin-block: 0.6em;
+}
+.prose-admin h2 {
+  margin-block: 1em 0.4em;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+.prose-admin ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.prose-admin blockquote {
+  border-left: 2px solid var(--signal);
+  padding-left: 1rem;
+}
+.admin :focus-visible {
+  outline-color: var(--paper-ink);
+}
+
 @theme {
   --ease-lens: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-shutter: cubic-bezier(0.7, 0, 0.3, 1);
