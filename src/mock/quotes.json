@@ -1,0 +1,146 @@
+[
+  {
+    "id": "q-1",
+    "customer": {
+      "name": "Vishnu Pillai",
+      "email": "vishnu.pillai@example.com",
+      "phone": "+91 9100031676",
+      "city": "Bengaluru"
+    },
+    "items": [
+      {
+        "variantId": "v-dji-mini-4-pro",
+        "qty": 2,
+        "price": 87990
+      }
+    ],
+    "message": "Need two bodies for a wedding team, can you do a combined price?",
+    "status": "new",
+    "createdAt": "2026-11-27T09:00:00.000Z"
+  },
+  {
+    "id": "q-2",
+    "customer": {
+      "name": "Meera Thomas",
+      "email": "meera.thomas@example.com",
+      "phone": "+91 9100039595",
+      "city": "Bengaluru"
+    },
+    "items": [
+      {
+        "variantId": "v-canon-rf-24-105mm-f4-l-is-usm",
+        "qty": 2,
+        "price": 104995
+      },
+      {
+        "variantId": "v-aputure-amaran-200x-s",
+        "qty": 1,
+        "price": 25990
+      }
+    ],
+    "message": "Is the kit available with the 24-70 GM II instead?",
+    "status": "new",
+    "createdAt": "2026-11-24T09:00:00.000Z"
+  },
+  {
+    "id": "q-3",
+    "customer": {
+      "name": "Joel Mathew",
+      "email": "joel.mathew@example.com",
+      "phone": "+91 9100047514",
+      "city": "Kozhikode"
+    },
+    "items": [
+      {
+        "variantId": "v-nikon-z8",
+        "qty": 1,
+        "price": 343995
+      },
+      {
+        "variantId": "v-sony-a7c-ii",
+        "qty": 1,
+        "price": 209990
+      }
+    ],
+    "message": "College photography club, ordering 5 units.",
+    "status": "replied",
+    "createdAt": "2026-11-21T09:00:00.000Z"
+  },
+  {
+    "id": "q-4",
+    "customer": {
+      "name": "Aisha Koya",
+      "email": "aisha.koya@example.com",
+      "phone": "+91 9100055433",
+      "city": "Bengaluru"
+    },
+    "items": [
+      {
+        "variantId": "v-sony-fe-24-70mm-f2-8-gm-ii",
+        "qty": 1,
+        "price": 204990
+      },
+      {
+        "variantId": "v-sony-cfexpress-type-a-160gb",
+        "qty": 1,
+        "price": 34990
+      }
+    ],
+    "message": "Looking for a full cinema kit, open to suggestions.",
+    "status": "replied",
+    "createdAt": "2026-11-18T09:00:00.000Z"
+  },
+  {
+    "id": "q-5",
+    "customer": {
+      "name": "Sreejith K",
+      "email": "sreejith.k@example.com",
+      "phone": "+91 9100063352",
+      "city": "Thrissur"
+    },
+    "items": [
+      {
+        "variantId": "v-peak-design-travel-tripod-carbon",
+        "qty": 1,
+        "price": 59990
+      },
+      {
+        "variantId": "v-rode-videomic-go-ii",
+        "qty": 1,
+        "price": 8999
+      }
+    ],
+    "message": "Can you match the price for exchange of my old body?",
+    "status": "won",
+    "createdAt": "2026-11-15T09:00:00.000Z"
+  },
+  {
+    "id": "q-6",
+    "customer": {
+      "name": "Neha George",
+      "email": "neha.george@example.com",
+      "phone": "+91 9100071271",
+      "city": "Kottayam"
+    },
+    "items": [
+      {
+        "variantId": "v-godox-v1",
+        "qty": 1,
+        "price": 22500
+      },
+      {
+        "variantId": "v-godox-v1",
+        "qty": 1,
+        "price": 22500
+      },
+      {
+        "variantId": "v-canon-eos-r5",
+        "qty": 1,
+        "price": 339995
+      }
+    ],
+    "message": "Need GST invoice in company name, delivery to Bengaluru.",
+    "status": "lost",
+    "createdAt": "2026-11-12T09:00:00.000Z"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "sony",
+    "slug": "sony",
+    "name": "Sony",
+    "authorised": true
+  },
+  {
+    "id": "canon",
+    "slug": "canon",
+    "name": "Canon",
+    "authorised": true
+  },
+  {
+    "id": "nikon",
+    "slug": "nikon",
+    "name": "Nikon",
+    "authorised": true
+  },
+  {
+    "id": "fujifilm",
+    "slug": "fujifilm",
+    "name": "Fujifilm",
+    "authorised": true
+  },
+  {
+    "id": "sigma",
+    "slug": "sigma",
+    "name": "Sigma",
+    "authorised": true
+  },
+  {
+    "id": "tamron",
+    "slug": "tamron",
+    "name": "Tamron",
+    "authorised": true
+  },
+  {
+    "id": "godox",
+    "slug": "godox",
+    "name": "Godox",
+    "authorised": true
+  },
+  {
+    "id": "aputure",
+    "slug": "aputure",
+    "name": "Aputure",
+    "authorised": false
+  },
+  {
+    "id": "manfrotto",
+    "slug": "manfrotto",
+    "name": "Manfrotto",
+    "authorised": true
+  },
+  {
+    "id": "peak-design",
+    "slug": "peak-design",
+    "name": "Peak Design",
+    "authorised": false
+  },
+  {
+    "id": "dji",
+    "slug": "dji",
+    "name": "DJI",
+    "authorised": true
+  },
+  {
+    "id": "rode",
+    "slug": "rode",
+    "name": "Rode",
+    "authorised": true
+  },
+  {
+    "id": "sandisk",
+    "slug": "sandisk",
+    "name": "SanDisk",
+    "authorised": true
+  },
+  {
+    "id": "lowepro",
+    "slug": "lowepro",
+    "name": "Lowepro",
+    "authorised": false
+  }
+]

@@ -1,0 +1,263 @@
+"use client";
+import { Menu, Search, ShoppingBag, User, X } from "lucide-react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useEffect, useId, useRef, useState } from "react";
+import { cn } from "@/lib/cn";
+import { MediaPlaceholder } from "@/components/ui/MediaPlaceholder";
+import { getLenis } from "@/components/motion/SmoothScroll";
+
+export type NavCategory = { slug: string; name: string; count: number };
+
+const SHOOT = ["Wedding", "Wildlife", "Cinema", "Travel", "Astro", "Street"];
+const LINKS = [
+  { href: "/kit-builder", label: "Kit Builder" },
+  { href: "/rentals", label: "Rentals" },
+  { href: "/used", label: "Used" },
+  { href: "/journal", label: "Journal" },
+];
+const linkCls =
+  "font-mono text-[0.75rem] tracking-[0.08em] uppercase text-bone/80 hover:text-bone transition-colors duration-150";
+
+export function NavBar({ categories }: { categories: NavCategory[] }) {
+  const pathname = usePathname();
+  const [solid, setSolid] = useState(false);
+  const [mega, setMega] = useState(false);
+  const [mobile, setMobile] = useState(false);
+  const megaId = useId();
+  const shopBtn = useRef<HTMLButtonElement>(null);
+  const hoverTimer = useRef<number>(undefined);
+
+  useEffect(() => {
+    const onScroll = () => setSolid(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  // close menus whenever the route changes (adjust state during render, no effect needed)
+  const [lastPath, setLastPath] = useState(pathname);
+  if (lastPath !== pathname) {
+    setLastPath(pathname);
+    setMega(false);
+    setMobile(false);
+  }
+
+  useEffect(() => {
+    if (!mega && !mobile) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      setMega(false);
+      setMobile(false);
+      shopBtn.current?.focus();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [mega, mobile]);
+
+  useEffect(() => {
+    const l = getLenis();
+    if (mobile) l?.stop();
+    else l?.start();
+    document.documentElement.style.overflow = mobile ? "hidden" : "";
+  }, [mobile]);
+
+  const hover = (open: boolean) => {
+    window.clearTimeout(hoverTimer.current);
+    hoverTimer.current = window.setTimeout(() => setMega(open), open ? 80 : 160);
+  };
+
+  return (
+    <header
+      className={cn(
+        "fixed inset-x-0 top-0 z-40 border-b transition-colors duration-[280ms]",
+        solid || mega || mobile ? "border-rule bg-ink" : "border-transparent bg-transparent",
+      )}
+      onMouseLeave={() => hover(false)}
+    >
+      <nav aria-label="Primary" className="container-grid flex h-16 items-center gap-8">
+        <Link
+          href="/"
+          translate="no"
+          className="font-display text-[1.125rem] font-semibold tracking-[-0.03em] whitespace-nowrap"
+        >
+          Aperture &amp; Co.
+        </Link>
+
+        <ul className="hidden items-center gap-7 lg:flex">
+          <li onMouseEnter={() => hover(true)}>
+            <button
+              ref={shopBtn}
+              type="button"
+              aria-expanded={mega}
+              aria-controls={megaId}
+              onClick={() => setMega((m) => !m)}
+              className={cn(linkCls, "flex min-h-11 items-center", mega && "text-bone")}
+            >
+              Shop
+              <span
+                aria-hidden
+                className={cn("ml-1.5 inline-block transition-transform duration-150", mega && "rotate-45")}
+              >
+                +
+              </span>
+            </button>
+          </li>
+          <li>
+            <Link href="/shoot/wedding" className={linkCls}>
+              Shoot
+            </Link>
+          </li>
+          {LINKS.map((l) => (
+            <li key={l.href}>
+              <Link href={l.href} className={linkCls}>
+                {l.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+
+        <div className="ml-auto flex items-center gap-1">
+          <IconLink href="/search" label="Search">
+            <Search className="size-[18px]" strokeWidth={1.5} />
+          </IconLink>
+          <IconLink
+            href="/compare"
+            label="Compare"
+            className="hidden font-mono text-[0.75rem] tracking-[0.08em] uppercase sm:inline-flex"
+          >
+            Compare
+          </IconLink>
+          <IconLink href="/account" label="Account">
+            <User className="size-[18px]" strokeWidth={1.5} />
+          </IconLink>
+          <IconLink href="/cart" label="Cart">
+            <ShoppingBag className="size-[18px]" strokeWidth={1.5} />
+          </IconLink>
+          <button
+            type="button"
+            className="inline-flex size-11 items-center justify-center lg:hidden"
+            aria-expanded={mobile}
+            aria-label={mobile ? "Close menu" : "Open menu"}
+            onClick={() => setMobile((m) => !m)}
+          >
+            {mobile ? (
+              <X className="size-5" strokeWidth={1.5} />
+            ) : (
+              <Menu className="size-5" strokeWidth={1.5} />
+            )}
+          </button>
+        </div>
+      </nav>
+
+      {/* Mega menu */}
+      <div
+        id={megaId}
+        hidden={!mega}
+        onMouseEnter={() => hover(true)}
+        className="absolute inset-x-0 top-16 border-b border-rule bg-ink"
+      >
+        <div className="container-grid grid grid-cols-12 gap-6 py-10">
+          <ul className="col-span-9 grid grid-cols-4 gap-x-6 gap-y-8">
+            {categories.map((c) => (
+              <li key={c.slug}>
+                <Link href={`/shop/${c.slug}`} className="group block">
+                  <MediaPlaceholder
+                    kind="RENDER"
+                    label={c.name}
+                    className="aspect-[3/2] transition-colors duration-150 group-hover:bg-graphite-2"
+                  />
+                  <span className="mt-3 flex items-baseline justify-between gap-2">
+                    <span className="text-[0.9375rem] font-medium">{c.name}</span>
+                    <span className="font-mono text-[0.6875rem] text-steel tabular-nums">{c.count}</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <div className="col-span-3 border-l border-rule pl-6">
+            <p className="font-mono text-[0.6875rem] tracking-[0.08em] text-steel uppercase">
+              Shop by what you shoot
+            </p>
+            <ul className="mt-4 space-y-1">
+              {SHOOT.map((s) => (
+                <li key={s}>
+                  <Link
+                    href={`/shoot/${s.toLowerCase()}`}
+                    className="font-display text-2xl font-medium tracking-[-0.02em] text-bone/80 hover:text-bone"
+                  >
+                    {s}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <Link
+              href="/shop"
+              className="mt-8 inline-block font-mono text-[0.75rem] tracking-[0.08em] uppercase underline-offset-4 hover:underline"
+            >
+              All gear -&gt;
+            </Link>
+          </div>
+        </div>
+      </div>
+
+      {/* Mobile menu */}
+      <div
+        hidden={!mobile}
+        className="fixed inset-x-0 top-16 bottom-0 overflow-y-auto overscroll-contain bg-ink lg:hidden"
+        data-lenis-prevent
+      >
+        <div className="container-grid py-8">
+          <p className="font-mono text-[0.6875rem] tracking-[0.08em] text-steel uppercase">Shop</p>
+          <ul className="mt-3 border-t border-rule">
+            {categories.map((c) => (
+              <li key={c.slug} className="border-b border-rule">
+                <Link
+                  href={`/shop/${c.slug}`}
+                  className="flex min-h-12 items-center justify-between font-display text-xl font-medium"
+                >
+                  {c.name}
+                  <span className="font-mono text-[0.6875rem] text-steel">{c.count}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <ul className="mt-8 grid grid-cols-2 gap-x-6">
+            {[{ href: "/shoot/wedding", label: "Shoot" }, ...LINKS].map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} className={cn(linkCls, "flex min-h-11 items-center")}>
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </header>
+  );
+}
+
+function IconLink({
+  href,
+  label,
+  children,
+  className,
+}: {
+  href: string;
+  label: string;
+  children: React.ReactNode;
+  className?: string;
+}) {
+  return (
+    <Link
+      href={href}
+      aria-label={label}
+      className={cn(
+        "inline-flex min-h-11 min-w-11 items-center justify-center px-2 text-bone/80 transition-colors duration-150 hover:text-bone",
+        className,
+      )}
+    >
+      {children}
+    </Link>
+  );
+}

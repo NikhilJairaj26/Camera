@@ -1,0 +1,324 @@
+[
+  {
+    "id": "v-sony-a7-iv",
+    "productId": "p-sony-a7-iv",
+    "sku": "SON-0001",
+    "label": "Body only",
+    "stock": 7
+  },
+  {
+    "id": "v-sony-a7-iv-kit",
+    "productId": "p-sony-a7-iv",
+    "sku": "SON-0001-K",
+    "label": "Kit with FE 28-70mm",
+    "stock": 2
+  },
+  {
+    "id": "v-sony-a7c-ii",
+    "productId": "p-sony-a7c-ii",
+    "sku": "SON-0002",
+    "label": "Standard",
+    "stock": 2
+  },
+  {
+    "id": "v-sony-fx3",
+    "productId": "p-sony-fx3",
+    "sku": "SON-0003",
+    "label": "Standard",
+    "stock": 12
+  },
+  {
+    "id": "v-canon-eos-r6-mark-ii",
+    "productId": "p-canon-eos-r6-mark-ii",
+    "sku": "CAN-0004",
+    "label": "Body only",
+    "stock": 5
+  },
+  {
+    "id": "v-canon-eos-r6-mark-ii-kit",
+    "productId": "p-canon-eos-r6-mark-ii",
+    "sku": "CAN-0004-K",
+    "label": "Kit with RF 24-105mm F4-7.1",
+    "stock": 4
+  },
+  {
+    "id": "v-canon-eos-r8",
+    "productId": "p-canon-eos-r8",
+    "sku": "CAN-0005",
+    "label": "Standard",
+    "stock": 7
+  },
+  {
+    "id": "v-canon-eos-r5",
+    "productId": "p-canon-eos-r5",
+    "sku": "CAN-0006",
+    "label": "Standard",
+    "stock": 1
+  },
+  {
+    "id": "v-nikon-z6-iii",
+    "productId": "p-nikon-z6-iii",
+    "sku": "NIK-0007",
+    "label": "Standard",
+    "stock": 0
+  },
+  {
+    "id": "v-nikon-zf",
+    "productId": "p-nikon-zf",
+    "sku": "NIK-0008",
+    "label": "Standard",
+    "stock": 13
+  },
+  {
+    "id": "v-nikon-z8",
+    "productId": "p-nikon-z8",
+    "sku": "NIK-0009",
+    "label": "Standard",
+    "stock": 10
+  },
+  {
+    "id": "v-fujifilm-x-t5",
+    "productId": "p-fujifilm-x-t5",
+    "sku": "FUJ-0010",
+    "label": "Body only",
+    "stock": 1
+  },
+  {
+    "id": "v-fujifilm-x-t5-kit",
+    "productId": "p-fujifilm-x-t5",
+    "sku": "FUJ-0010-K",
+    "label": "Kit with XF 18-55mm",
+    "stock": 3
+  },
+  {
+    "id": "v-fujifilm-x-s20",
+    "productId": "p-fujifilm-x-s20",
+    "sku": "FUJ-0011",
+    "label": "Standard",
+    "stock": 11
+  },
+  {
+    "id": "v-fujifilm-x100vi",
+    "productId": "p-fujifilm-x100vi",
+    "sku": "FUJ-0012",
+    "label": "Standard",
+    "stock": 4
+  },
+  {
+    "id": "v-sony-fe-24-70mm-f2-8-gm-ii",
+    "productId": "p-sony-fe-24-70mm-f2-8-gm-ii",
+    "sku": "SON-0013",
+    "label": "Standard",
+    "stock": 3
+  },
+  {
+    "id": "v-sony-fe-85mm-f1-8",
+    "productId": "p-sony-fe-85mm-f1-8",
+    "sku": "SON-0014",
+    "label": "Standard",
+    "stock": 1
+  },
+  {
+    "id": "v-sigma-24-70mm-f2-8-dg-dn-art-e",
+    "productId": "p-sigma-24-70mm-f2-8-dg-dn-art-e",
+    "sku": "SIG-0015",
+    "label": "Standard",
+    "stock": 10
+  },
+  {
+    "id": "v-canon-rf-24-105mm-f4-l-is-usm",
+    "productId": "p-canon-rf-24-105mm-f4-l-is-usm",
+    "sku": "CAN-0016",
+    "label": "Standard",
+    "stock": 12
+  },
+  {
+    "id": "v-canon-rf-50mm-f1-8-stm",
+    "productId": "p-canon-rf-50mm-f1-8-stm",
+    "sku": "CAN-0017",
+    "label": "Standard",
+    "stock": 7
+  },
+  {
+    "id": "v-canon-rf-100-500mm-f4-5-7-1-l-is-usm",
+    "productId": "p-canon-rf-100-500mm-f4-5-7-1-l-is-usm",
+    "sku": "CAN-0018",
+    "label": "Standard",
+    "stock": 0
+  },
+  {
+    "id": "v-nikon-z-24-120mm-f-4-s",
+    "productId": "p-nikon-z-24-120mm-f-4-s",
+    "sku": "NIK-0019",
+    "label": "Standard",
+    "stock": 3
+  },
+  {
+    "id": "v-nikon-z-50mm-f-1-8-s",
+    "productId": "p-nikon-z-50mm-f-1-8-s",
+    "sku": "NIK-0020",
+    "label": "Standard",
+    "stock": 7
+  },
+  {
+    "id": "v-fujifilm-xf-33mm-f1-4-r-lm-wr",
+    "productId": "p-fujifilm-xf-33mm-f1-4-r-lm-wr",
+    "sku": "FUJ-0021",
+    "label": "Standard",
+    "stock": 10
+  },
+  {
+    "id": "v-tamron-28-75mm-f2-8-di-iii-vxd-g2-e",
+    "productId": "p-tamron-28-75mm-f2-8-di-iii-vxd-g2-e",
+    "sku": "TAM-0022",
+    "label": "Standard",
+    "stock": 1
+  },
+  {
+    "id": "v-godox-ad200-pro-ii",
+    "productId": "p-godox-ad200-pro-ii",
+    "sku": "GOD-0023",
+    "label": "Standard",
+    "stock": 7
+  },
+  {
+    "id": "v-godox-v1",
+    "productId": "p-godox-v1",
+    "sku": "GOD-0024",
+    "label": "Standard",
+    "stock": 9
+  },
+  {
+    "id": "v-aputure-amaran-200x-s",
+    "productId": "p-aputure-amaran-200x-s",
+    "sku": "APU-0025",
+    "label": "Standard",
+    "stock": 3
+  },
+  {
+    "id": "v-godox-sl60w-ii",
+    "productId": "p-godox-sl60w-ii",
+    "sku": "GOD-0026",
+    "label": "Standard",
+    "stock": 1
+  },
+  {
+    "id": "v-manfrotto-befree-advanced",
+    "productId": "p-manfrotto-befree-advanced",
+    "sku": "MAN-0027",
+    "label": "Standard",
+    "stock": 12
+  },
+  {
+    "id": "v-peak-design-travel-tripod-carbon",
+    "productId": "p-peak-design-travel-tripod-carbon",
+    "sku": "PEA-0028",
+    "label": "Standard",
+    "stock": 7
+  },
+  {
+    "id": "v-rode-videomic-go-ii",
+    "productId": "p-rode-videomic-go-ii",
+    "sku": "ROD-0029",
+    "label": "Standard",
+    "stock": 0
+  },
+  {
+    "id": "v-rode-wireless-go-ii",
+    "productId": "p-rode-wireless-go-ii",
+    "sku": "ROD-0030",
+    "label": "Standard",
+    "stock": 1
+  },
+  {
+    "id": "v-dji-mic-2",
+    "productId": "p-dji-mic-2",
+    "sku": "DJI-0031",
+    "label": "Standard",
+    "stock": 8
+  },
+  {
+    "id": "v-sandisk-extreme-pro-sdxc-128gb",
+    "productId": "p-sandisk-extreme-pro-sdxc-128gb",
+    "sku": "SAN-0032",
+    "label": "Standard",
+    "stock": 10
+  },
+  {
+    "id": "v-sony-cfexpress-type-a-160gb",
+    "productId": "p-sony-cfexpress-type-a-160gb",
+    "sku": "SON-0033",
+    "label": "Standard",
+    "stock": 8
+  },
+  {
+    "id": "v-sony-np-fz100",
+    "productId": "p-sony-np-fz100",
+    "sku": "SON-0034",
+    "label": "Standard",
+    "stock": 1
+  },
+  {
+    "id": "v-peak-design-everyday-backpack-20l",
+    "productId": "p-peak-design-everyday-backpack-20l",
+    "sku": "PEA-0035",
+    "label": "Standard",
+    "stock": 5
+  },
+  {
+    "id": "v-lowepro-protactic-450-aw-ii",
+    "productId": "p-lowepro-protactic-450-aw-ii",
+    "sku": "LOW-0036",
+    "label": "Standard",
+    "stock": 9
+  },
+  {
+    "id": "v-dji-mini-4-pro",
+    "productId": "p-dji-mini-4-pro",
+    "sku": "DJI-0037",
+    "label": "Standard",
+    "stock": 14
+  },
+  {
+    "id": "v-dji-air-3s",
+    "productId": "p-dji-air-3s",
+    "sku": "DJI-0038",
+    "label": "Standard",
+    "stock": 1
+  },
+  {
+    "id": "v-dji-rs-4",
+    "productId": "p-dji-rs-4",
+    "sku": "DJI-0039",
+    "label": "Standard",
+    "stock": 8
+  },
+  {
+    "id": "v-sony-a7-iv-used-a",
+    "productId": "p-sony-a7-iv-used-a",
+    "sku": "USED-001",
+    "label": "As inspected",
+    "stock": 1
+  },
+  {
+    "id": "v-canon-eos-r5-used-b",
+    "productId": "p-canon-eos-r5-used-b",
+    "sku": "USED-002",
+    "label": "As inspected",
+    "stock": 1
+  },
+  {
+    "id": "v-fujifilm-x-t5-used-a",
+    "productId": "p-fujifilm-x-t5-used-a",
+    "sku": "USED-003",
+    "label": "As inspected",
+    "stock": 1
+  },
+  {
+    "id": "v-sony-fe-85mm-f1-8-used-c",
+    "productId": "p-sony-fe-85mm-f1-8-used-c",
+    "sku": "USED-004",
+    "label": "As inspected",
+    "stock": 1
+  }
+]

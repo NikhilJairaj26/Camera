@@ -1,0 +1,41 @@
+{
+  "storeName": "Aperture & Co.",
+  "tagline": "Camera gear, chosen by people who shoot.",
+  "address": "14/220 Chittoor Road, Ernakulam, Kochi, Kerala 682035",
+  "phones": [
+    "+91 484 400 0000",
+    "+91 90000 00000"
+  ],
+  "whatsapp": "919000000000",
+  "hours": [
+    {
+      "days": "Mon - Sat",
+      "time": "10:00 - 20:00"
+    },
+    {
+      "days": "Sun",
+      "time": "11:00 - 17:00"
+    }
+  ],
+  "mapUrl": "https://maps.google.com/?q=Ernakulam+Kochi",
+  "gstPercent": 18,
+  "delivery": {
+    "freeAbove": 5000,
+    "fee": 149,
+    "days": "1-2 days in Kerala, 3-5 days elsewhere"
+  },
+  "emi": {
+    "minAmount": 10000,
+    "months": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "annualRate": 14
+  },
+  "legal": {
+    "gstin": "32AAAAA0000A1Z5",
+    "entity": "Aperture & Co. (demo)"
+  }
+}

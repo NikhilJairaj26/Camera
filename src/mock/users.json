@@ -1,0 +1,20 @@
+[
+  {
+    "id": "u-1",
+    "name": "Store Owner",
+    "email": "owner@example.com",
+    "role": "owner"
+  },
+  {
+    "id": "u-2",
+    "name": "Counter Staff",
+    "email": "staff@example.com",
+    "role": "staff"
+  },
+  {
+    "id": "u-3",
+    "name": "Content Editor",
+    "email": "editor@example.com",
+    "role": "editor"
+  }
+]

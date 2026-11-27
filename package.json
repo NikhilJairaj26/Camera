@@ -9,7 +9,9 @@
     "lint": "eslint",
     "test:e2e": "playwright test",
     "frames": "node scripts/convert-frames.mjs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "seed": "node scripts/generate-seed.mts"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

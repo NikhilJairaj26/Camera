@@ -1,0 +1,88 @@
+[
+  {
+    "id": "k-1",
+    "slug": "wedding-second-to-none",
+    "name": "Wedding, second-to-none",
+    "shootType": "wedding",
+    "budget": "pro",
+    "productIds": [
+      "p-sony-a7-iv",
+      "p-sony-fe-24-70mm-f2-8-gm-ii",
+      "p-sony-fe-85mm-f1-8",
+      "p-godox-ad200-pro-ii",
+      "p-sony-np-fz100",
+      "p-peak-design-everyday-backpack-20l"
+    ],
+    "note": "Two lenses cover the ceremony and portraits; the AD200 handles the reception hall."
+  },
+  {
+    "id": "k-2",
+    "slug": "backwaters-to-bandipur",
+    "name": "Backwaters to Bandipur",
+    "shootType": "wildlife",
+    "budget": "flagship",
+    "productIds": [
+      "p-canon-eos-r5",
+      "p-canon-rf-100-500mm-f4-5-7-1-l-is-usm",
+      "p-sandisk-extreme-pro-sdxc-128gb",
+      "p-lowepro-protactic-450-aw-ii"
+    ],
+    "note": "45MP leaves room to crop; the 100-500 is hand-holdable from a jeep."
+  },
+  {
+    "id": "k-3",
+    "slug": "one-person-film-crew",
+    "name": "One-person film crew",
+    "shootType": "cinema",
+    "budget": "pro",
+    "productIds": [
+      "p-sony-fx3",
+      "p-sigma-24-70mm-f2-8-dg-dn-art-e",
+      "p-dji-rs-4",
+      "p-rode-wireless-go-ii",
+      "p-aputure-amaran-200x-s",
+      "p-sony-cfexpress-type-a-160gb"
+    ],
+    "note": "Everything for a short doc or brand film that fits in one car boot."
+  },
+  {
+    "id": "k-4",
+    "slug": "carry-on-traveller",
+    "name": "Carry-on traveller",
+    "shootType": "travel",
+    "budget": "starter",
+    "productIds": [
+      "p-fujifilm-x-s20",
+      "p-fujifilm-xf-33mm-f1-4-r-lm-wr",
+      "p-manfrotto-befree-advanced",
+      "p-peak-design-everyday-backpack-20l"
+    ],
+    "note": "Under 2 kg of camera, a tripod that clears airline limits."
+  },
+  {
+    "id": "k-5",
+    "slug": "milky-way-over-munnar",
+    "name": "Milky Way over Munnar",
+    "shootType": "astro",
+    "budget": "pro",
+    "productIds": [
+      "p-nikon-z6-iii",
+      "p-nikon-z-24-120mm-f-4-s",
+      "p-peak-design-travel-tripod-carbon"
+    ],
+    "note": "Clean high ISO, a bright EVF for framing in the dark, and a tripod that packs small."
+  },
+  {
+    "id": "k-6",
+    "slug": "fort-kochi-street",
+    "name": "Fort Kochi street",
+    "shootType": "street",
+    "budget": "starter",
+    "productIds": [
+      "p-canon-eos-r8",
+      "p-canon-rf-50mm-f1-8-stm",
+      "p-sandisk-extreme-pro-sdxc-128gb"
+    ],
+    "note": "Small, quiet, a 50mm you can zone focus. Under 1.5 lakh all in."
+  }
+]

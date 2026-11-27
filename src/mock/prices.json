@@ -1,0 +1,363 @@
+[
+  {
+    "variantId": "v-sony-a7-iv",
+    "price": 214990,
+    "mrp": 242490,
+    "cost": 184891,
+    "verifiedAt": "2026-11-27T09:00:00.000Z",
+    "source": "csv"
+  },
+  {
+    "variantId": "v-sony-a7-iv-kit",
+    "price": 234990,
+    "mrp": 258499,
+    "cost": 202091,
+    "verifiedAt": "2026-11-27T21:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-sony-a7c-ii",
+    "price": 209990,
+    "mrp": 229990,
+    "cost": 180591,
+    "verifiedAt": "2026-11-27T21:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-sony-fx3",
+    "price": 379990,
+    "mrp": 399990,
+    "cost": 326791,
+    "verifiedAt": "2026-11-28T06:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-canon-eos-r6-mark-ii",
+    "price": 215995,
+    "mrp": 243995,
+    "cost": 185756,
+    "verifiedAt": "2026-11-25T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-canon-eos-r6-mark-ii-kit",
+    "price": 249995,
+    "mrp": 274999,
+    "cost": 214996,
+    "verifiedAt": "2026-11-20T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-canon-eos-r8",
+    "price": 119995,
+    "mrp": 134995,
+    "cost": 103196,
+    "verifiedAt": "2026-11-16T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-canon-eos-r5",
+    "price": 339995,
+    "mrp": 375995,
+    "cost": 292396,
+    "verifiedAt": "2026-11-28T06:00:00.000Z",
+    "source": "csv"
+  },
+  {
+    "variantId": "v-nikon-z6-iii",
+    "price": 247990,
+    "mrp": 264990,
+    "cost": 213271,
+    "verifiedAt": "2026-11-24T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-nikon-zf",
+    "price": 174990,
+    "mrp": 189990,
+    "cost": 150491,
+    "verifiedAt": "2026-10-25T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-nikon-z8",
+    "price": 343995,
+    "mrp": 369995,
+    "cost": 295836,
+    "verifiedAt": "2026-11-28T03:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-fujifilm-x-t5",
+    "price": 169999,
+    "mrp": 179999,
+    "cost": 146199,
+    "verifiedAt": "2026-11-27T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-fujifilm-x-t5-kit",
+    "price": 199999,
+    "mrp": 219999,
+    "cost": 171999,
+    "verifiedAt": "2026-11-28T08:00:00.000Z",
+    "source": "csv"
+  },
+  {
+    "variantId": "v-fujifilm-x-s20",
+    "price": 124999,
+    "mrp": 134999,
+    "cost": 107499,
+    "verifiedAt": "2026-11-28T03:00:00.000Z",
+    "source": "csv"
+  },
+  {
+    "variantId": "v-fujifilm-x100vi",
+    "price": 159999,
+    "cost": 137599,
+    "verifiedAt": "2026-11-27T21:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-sony-fe-24-70mm-f2-8-gm-ii",
+    "price": 204990,
+    "mrp": 229990,
+    "cost": 176291,
+    "verifiedAt": "2026-11-27T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-sony-fe-85mm-f1-8",
+    "price": 52990,
+    "mrp": 59990,
+    "cost": 45571,
+    "verifiedAt": "2026-11-16T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-sigma-24-70mm-f2-8-dg-dn-art-e",
+    "price": 104999,
+    "mrp": 114999,
+    "cost": 90299,
+    "verifiedAt": "2026-11-27T18:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-canon-rf-24-105mm-f4-l-is-usm",
+    "price": 104995,
+    "mrp": 117995,
+    "cost": 90296,
+    "verifiedAt": "2026-11-24T09:00:00.000Z",
+    "source": "csv"
+  },
+  {
+    "variantId": "v-canon-rf-50mm-f1-8-stm",
+    "price": 19995,
+    "mrp": 22995,
+    "cost": 17196,
+    "verifiedAt": "2026-11-28T06:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-canon-rf-100-500mm-f4-5-7-1-l-is-usm",
+    "price": 265995,
+    "mrp": 289995,
+    "cost": 228756,
+    "verifiedAt": "2026-11-27T22:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-nikon-z-24-120mm-f-4-s",
+    "price": 104995,
+    "mrp": 112995,
+    "cost": 90296,
+    "verifiedAt": "2026-11-24T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-nikon-z-50mm-f-1-8-s",
+    "price": 54995,
+    "mrp": 59995,
+    "cost": 47296,
+    "verifiedAt": "2026-11-27T14:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-fujifilm-xf-33mm-f1-4-r-lm-wr",
+    "price": 69999,
+    "mrp": 74999,
+    "cost": 60199,
+    "verifiedAt": "2026-11-28T03:00:00.000Z",
+    "source": "csv"
+  },
+  {
+    "variantId": "v-tamron-28-75mm-f2-8-di-iii-vxd-g2-e",
+    "price": 84999,
+    "mrp": 92999,
+    "cost": 73099,
+    "verifiedAt": "2026-11-27T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-godox-ad200-pro-ii",
+    "price": 37500,
+    "mrp": 41990,
+    "cost": 32250,
+    "verifiedAt": "2026-11-16T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-godox-v1",
+    "price": 22500,
+    "mrp": 24990,
+    "cost": 19350,
+    "verifiedAt": "2026-11-27T17:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-aputure-amaran-200x-s",
+    "price": 25990,
+    "mrp": 28990,
+    "cost": 22351,
+    "verifiedAt": "2026-11-27T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-godox-sl60w-ii",
+    "price": 13990,
+    "mrp": 15990,
+    "cost": 12031,
+    "verifiedAt": "2026-11-28T06:00:00.000Z",
+    "source": "csv"
+  },
+  {
+    "variantId": "v-manfrotto-befree-advanced",
+    "price": 17990,
+    "mrp": 19990,
+    "cost": 15471,
+    "verifiedAt": "2026-11-28T00:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-peak-design-travel-tripod-carbon",
+    "price": 59990,
+    "cost": 51591,
+    "verifiedAt": "2026-11-24T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-rode-videomic-go-ii",
+    "price": 8999,
+    "mrp": 10499,
+    "cost": 7739,
+    "verifiedAt": "2026-11-27T21:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-rode-wireless-go-ii",
+    "price": 24999,
+    "mrp": 27999,
+    "cost": 21499,
+    "verifiedAt": "2026-11-27T18:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-dji-mic-2",
+    "price": 29990,
+    "mrp": 32990,
+    "cost": 25791,
+    "verifiedAt": "2026-11-27T09:00:00.000Z",
+    "source": "csv"
+  },
+  {
+    "variantId": "v-sandisk-extreme-pro-sdxc-128gb",
+    "price": 3299,
+    "mrp": 4499,
+    "cost": 2837,
+    "verifiedAt": "2026-11-18T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-sony-cfexpress-type-a-160gb",
+    "price": 34990,
+    "mrp": 38990,
+    "cost": 30091,
+    "verifiedAt": "2026-11-28T05:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-sony-np-fz100",
+    "price": 8490,
+    "mrp": 9490,
+    "cost": 7301,
+    "verifiedAt": "2026-11-25T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-peak-design-everyday-backpack-20l",
+    "price": 26990,
+    "cost": 23211,
+    "verifiedAt": "2026-11-28T05:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-lowepro-protactic-450-aw-ii",
+    "price": 18990,
+    "mrp": 21990,
+    "cost": 16331,
+    "verifiedAt": "2026-11-27T23:00:00.000Z",
+    "source": "csv"
+  },
+  {
+    "variantId": "v-dji-mini-4-pro",
+    "price": 87990,
+    "mrp": 96990,
+    "cost": 75671,
+    "verifiedAt": "2026-11-26T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-dji-air-3s",
+    "price": 114990,
+    "mrp": 124990,
+    "cost": 98891,
+    "verifiedAt": "2026-11-28T05:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-dji-rs-4",
+    "price": 56990,
+    "mrp": 61990,
+    "cost": 49011,
+    "verifiedAt": "2026-11-28T07:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-sony-a7-iv-used-a",
+    "price": 168000,
+    "cost": 144480,
+    "verifiedAt": "2026-11-28T07:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-canon-eos-r5-used-b",
+    "price": 239000,
+    "cost": 205540,
+    "verifiedAt": "2026-11-19T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-fujifilm-x-t5-used-a",
+    "price": 134000,
+    "cost": 115240,
+    "verifiedAt": "2026-10-25T09:00:00.000Z",
+    "source": "manual"
+  },
+  {
+    "variantId": "v-sony-fe-85mm-f1-8-used-c",
+    "price": 34000,
+    "cost": 29240,
+    "verifiedAt": "2026-11-27T18:00:00.000Z",
+    "source": "csv"
+  }
+]

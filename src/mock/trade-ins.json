@@ -1,0 +1,53 @@
+[
+  {
+    "id": "t-1",
+    "customer": {
+      "name": "Rahul Varghese",
+      "email": "rahul.varghese@example.com",
+      "phone": "+91 9100015838",
+      "city": "Kochi"
+    },
+    "item": "Canon EOS 80D with 18-135mm",
+    "condition": "good",
+    "photos": [],
+    "estimate": [
+      32000,
+      38000
+    ],
+    "status": "offered"
+  },
+  {
+    "id": "t-2",
+    "customer": {
+      "name": "Fathima Rasheed",
+      "email": "fathima.rasheed@example.com",
+      "phone": "+91 9100023757",
+      "city": "Thrissur"
+    },
+    "item": "Sony A6400 body",
+    "condition": "like-new",
+    "photos": [],
+    "estimate": [
+      48000,
+      54000
+    ],
+    "status": "new"
+  },
+  {
+    "id": "t-3",
+    "customer": {
+      "name": "Vishnu Pillai",
+      "email": "vishnu.pillai@example.com",
+      "phone": "+91 9100031676",
+      "city": "Kozhikode"
+    },
+    "item": "Nikon D750 body, 61k shutter",
+    "condition": "fair",
+    "photos": [],
+    "estimate": [
+      42000,
+      48000
+    ],
+    "status": "inspecting"
+  }
+]

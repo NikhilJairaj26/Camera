@@ -1,0 +1,28 @@
+[
+  {
+    "lensMountId": "sony-e",
+    "bodyMountId": "sony-e",
+    "af": "full"
+  },
+  {
+    "lensMountId": "canon-rf",
+    "bodyMountId": "canon-rf",
+    "af": "full"
+  },
+  {
+    "lensMountId": "nikon-z",
+    "bodyMountId": "nikon-z",
+    "af": "full"
+  },
+  {
+    "lensMountId": "fuji-x",
+    "bodyMountId": "fuji-x",
+    "af": "full"
+  },
+  {
+    "lensMountId": "sony-e",
+    "bodyMountId": "nikon-z",
+    "adapter": "Megadap ETZ21 Pro",
+    "af": "limited"
+  }
+]

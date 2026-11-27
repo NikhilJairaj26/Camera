@@ -1,0 +1,20 @@
+[
+  {
+    "asset": "Space Grotesk",
+    "author": "Florian Karsten",
+    "url": "https://fonts.google.com/specimen/Space+Grotesk",
+    "license": "OFL 1.1"
+  },
+  {
+    "asset": "Inter",
+    "author": "Rasmus Andersson",
+    "url": "https://fonts.google.com/specimen/Inter",
+    "license": "OFL 1.1"
+  },
+  {
+    "asset": "JetBrains Mono",
+    "author": "JetBrains",
+    "url": "https://fonts.google.com/specimen/JetBrains+Mono",
+    "license": "OFL 1.1"
+  }
+]

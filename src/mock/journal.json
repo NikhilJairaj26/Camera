@@ -1,0 +1,234 @@
+[
+  {
+    "id": "j-1",
+    "slug": "full-frame-or-aps-c-what-you-actually-gain",
+    "title": "Full frame or APS-C: what you actually gain",
+    "excerpt": "The honest answer is a stop of light and shallower depth of field. Here is when that matters and when it does not.",
+    "cover": {
+      "id": "m-journal-1",
+      "url": "",
+      "alt": "Cover image for Full frame or APS-C: what you actually gain"
+    },
+    "body": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "The honest answer is a stop of light and shallower depth of field. Here is when that matters and when it does not."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Full article copy to be written with the store team."
+            }
+          ]
+        }
+      ]
+    },
+    "productIds": [
+      "p-sony-a7-iv",
+      "p-fujifilm-x-t5"
+    ],
+    "publishedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "j-2",
+    "slug": "the-wedding-kit-we-would-buy-with-our-own-money",
+    "title": "The wedding kit we would buy with our own money",
+    "excerpt": "Two bodies, three lenses, one flash. Every item chosen after a decade of Kerala weddings.",
+    "cover": {
+      "id": "m-journal-2",
+      "url": "",
+      "alt": "Cover image for The wedding kit we would buy with our own money"
+    },
+    "body": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Two bodies, three lenses, one flash. Every item chosen after a decade of Kerala weddings."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Full article copy to be written with the store team."
+            }
+          ]
+        }
+      ]
+    },
+    "productIds": [
+      "p-sony-a7-iv",
+      "p-sony-fe-24-70mm-f2-8-gm-ii",
+      "p-godox-ad200-pro-ii"
+    ],
+    "publishedAt": "2026-11-14T09:00:00.000Z"
+  },
+  {
+    "id": "j-3",
+    "slug": "renting-before-buying-the-100-500-test",
+    "title": "Renting before buying: the 100-500 test",
+    "excerpt": "Three days in Thattekad with a rented RF 100-500 told us more than any review.",
+    "cover": {
+      "id": "m-journal-3",
+      "url": "",
+      "alt": "Cover image for Renting before buying: the 100-500 test"
+    },
+    "body": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Three days in Thattekad with a rented RF 100-500 told us more than any review."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Full article copy to be written with the store team."
+            }
+          ]
+        }
+      ]
+    },
+    "productIds": [
+      "p-canon-rf-100-500mm-f4-5-7-1-l-is-usm",
+      "p-canon-eos-r5"
+    ],
+    "publishedAt": "2026-11-03T09:00:00.000Z"
+  },
+  {
+    "id": "j-4",
+    "slug": "monsoon-care-for-cameras-and-lenses",
+    "title": "Monsoon care for cameras and lenses",
+    "excerpt": "Humidity kills more lenses than drops. Silica, dry cabinets and the one habit that saves your glass.",
+    "cover": {
+      "id": "m-journal-4",
+      "url": "",
+      "alt": "Cover image for Monsoon care for cameras and lenses"
+    },
+    "body": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Humidity kills more lenses than drops. Silica, dry cabinets and the one habit that saves your glass."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Full article copy to be written with the store team."
+            }
+          ]
+        }
+      ]
+    },
+    "productIds": [],
+    "publishedAt": "2026-10-23T09:00:00.000Z"
+  },
+  {
+    "id": "j-5",
+    "slug": "nikon-zf-three-months-in",
+    "title": "Nikon Zf, three months in",
+    "excerpt": "Dials are not nostalgia. They change how fast you can work when the light moves.",
+    "cover": {
+      "id": "m-journal-5",
+      "url": "",
+      "alt": "Cover image for Nikon Zf, three months in"
+    },
+    "body": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Dials are not nostalgia. They change how fast you can work when the light moves."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Full article copy to be written with the store team."
+            }
+          ]
+        }
+      ]
+    },
+    "productIds": [
+      "p-nikon-zf",
+      "p-nikon-z-50mm-f-1-8-s"
+    ],
+    "publishedAt": "2026-10-12T09:00:00.000Z"
+  },
+  {
+    "id": "j-6",
+    "slug": "audio-for-video-without-the-jargon",
+    "title": "Audio for video, without the jargon",
+    "excerpt": "Why a 9,000 rupee microphone improves your film more than a lens upgrade.",
+    "cover": {
+      "id": "m-journal-6",
+      "url": "",
+      "alt": "Cover image for Audio for video, without the jargon"
+    },
+    "body": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Why a 9,000 rupee microphone improves your film more than a lens upgrade."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Full article copy to be written with the store team."
+            }
+          ]
+        }
+      ]
+    },
+    "productIds": [
+      "p-rode-videomic-go-ii",
+      "p-dji-mic-2"
+    ],
+    "publishedAt": "2026-10-01T09:00:00.000Z"
+  }
+]

@@ -19,3 +19,9 @@ Append new decisions at the bottom: `YYYY-MM-DD â€” decision â€” reason`.
 
 ## Log
 - 2026-11-27 â€” Plan locked, kit generated, Vercel project created.
+- 2026-11-28 — Mock repo reads inside `'use cache'` + `cacheLife('hours')` and shifts all seed timestamps so the seed anchor = now — Next 16 Cache Components forbids `Date.now()` in prerender; demo prices never go stale.
+- 2026-11-28 — Relative stamps take `now` from `repo.settings.now()` (server-computed) — deterministic render, no hydration mismatch.
+- 2026-11-28 — Price stamp is steel when fresh, amber after 7 days, price hidden after 30 — SPEC "amber after 7 days" wins over the generic token note.
+- 2026-11-28 — ApertureTransition intercepts same-origin `<a>` clicks globally (capture phase) instead of a custom Link — every `next/link` gets the iris for free; opt out with `data-no-transition`.
+- 2026-11-28 — Seed includes 14 brands, not 6 — the ASSETS catalogue needs Sigma, Tamron, Godox, DJI etc.; DATA_MODEL "6 brands" was a rough count.
+- 2026-11-28 — Sentence case for headings/buttons (not Title Case) — shop-owner voice per DESIGN_TOKENS.

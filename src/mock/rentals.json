@@ -1,0 +1,58 @@
+[
+  {
+    "id": "r-1",
+    "productId": "p-sony-fx3",
+    "from": "2026-11-22T09:00:00.000Z",
+    "to": "2026-11-25T09:00:00.000Z",
+    "customer": {
+      "name": "Aisha Koya",
+      "email": "aisha.koya@example.com",
+      "phone": "+91 9100055433",
+      "city": "Bengaluru"
+    },
+    "deposit": 100000,
+    "status": "requested"
+  },
+  {
+    "id": "r-2",
+    "productId": "p-canon-eos-r5",
+    "from": "2026-11-26T09:00:00.000Z",
+    "to": "2026-11-29T09:00:00.000Z",
+    "customer": {
+      "name": "Sreejith K",
+      "email": "sreejith.k@example.com",
+      "phone": "+91 9100063352",
+      "city": "Thiruvananthapuram"
+    },
+    "deposit": 120000,
+    "status": "confirmed"
+  },
+  {
+    "id": "r-3",
+    "productId": "p-canon-rf-100-500mm-f4-5-7-1-l-is-usm",
+    "from": "2026-11-30T09:00:00.000Z",
+    "to": "2026-12-03T09:00:00.000Z",
+    "customer": {
+      "name": "Neha George",
+      "email": "neha.george@example.com",
+      "phone": "+91 9100071271",
+      "city": "Kochi"
+    },
+    "deposit": 90000,
+    "status": "out"
+  },
+  {
+    "id": "r-4",
+    "productId": "p-dji-rs-4",
+    "from": "2026-12-04T09:00:00.000Z",
+    "to": "2026-12-07T09:00:00.000Z",
+    "customer": {
+      "name": "Akhil Raj",
+      "email": "akhil.raj@example.com",
+      "phone": "+91 9100079190",
+      "city": "Kochi"
+    },
+    "deposit": 40000,
+    "status": "returned"
+  }
+]

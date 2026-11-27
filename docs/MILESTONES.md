@@ -3,14 +3,14 @@
 Rule: one milestone per Claude Code session. Each ends with: `npm run build` passes, Playwright smoke + screenshots (1440 + 390), self-review vs DESIGN_TOKENS anti-AI checklist, `web-design-guidelines` audit, commit + push (auto-deploys to Vercel), log entry below.
 
 ## M1 Foundation
-- [ ] Verify scaffold, add path aliases, Prettier + tailwind plugin
-- [ ] Tokens in `globals.css` + `@theme`; fonts via next/font
-- [ ] Zod schemas + types (`src/lib/data`), repository interfaces + mock impl (`src/lib/repo`)
-- [ ] Seed JSON (`src/mock`) per DATA_MODEL incl. price history; scripts/generate-seed.ts if helpful
-- [ ] Layout shell: Nav (mega menu), Footer, WhatsApp button, SmoothScroll (Lenis+GSAP), ApertureTransition, ViewfinderHUD, FocusPull, PriceFlip primitives
-- [ ] Storefront UI primitives: Button, Tag, PriceBlock, ProductCard, SectionHeader, FrameCorners
-- [ ] `/styleguide` route showing all primitives (noindex)
-- [ ] Playwright config + first smoke test
+- [x] Verify scaffold, add path aliases, Prettier + tailwind plugin
+- [x] Tokens in `globals.css` + `@theme`; fonts via next/font
+- [x] Zod schemas + types (`src/lib/data`), repository interfaces + mock impl (`src/lib/repo`)
+- [x] Seed JSON (`src/mock`) per DATA_MODEL incl. price history; scripts/generate-seed.ts if helpful
+- [x] Layout shell: Nav (mega menu), Footer, WhatsApp button, SmoothScroll (Lenis+GSAP), ApertureTransition, ViewfinderHUD, FocusPull, PriceFlip primitives
+- [x] Storefront UI primitives: Button, Tag, PriceBlock, ProductCard, SectionHeader, FrameCorners
+- [x] `/styleguide` route showing all primitives (noindex)
+- [x] Playwright config + first smoke test
 
 ## M2 Home
 - [ ] HeroSequence with placeholder sequence (generate a temporary sequence from a CC model render OR a simple procedural canvas fallback clearly marked TEMP) + poster; swap-ready for `public/renders/hero/`

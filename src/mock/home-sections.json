@@ -1,0 +1,58 @@
+[
+  {
+    "id": "h-hero",
+    "type": "hero",
+    "enabled": true,
+    "order": 0,
+    "config": {}
+  },
+  {
+    "id": "h-shootBy",
+    "type": "shootBy",
+    "enabled": true,
+    "order": 1,
+    "config": {}
+  },
+  {
+    "id": "h-featured",
+    "type": "featured",
+    "enabled": true,
+    "order": 2,
+    "config": {}
+  },
+  {
+    "id": "h-newArrivals",
+    "type": "newArrivals",
+    "enabled": true,
+    "order": 3,
+    "config": {}
+  },
+  {
+    "id": "h-brands",
+    "type": "brands",
+    "enabled": true,
+    "order": 4,
+    "config": {}
+  },
+  {
+    "id": "h-shotOn",
+    "type": "shotOn",
+    "enabled": true,
+    "order": 5,
+    "config": {}
+  },
+  {
+    "id": "h-kitTeaser",
+    "type": "kitTeaser",
+    "enabled": true,
+    "order": 6,
+    "config": {}
+  },
+  {
+    "id": "h-trust",
+    "type": "trust",
+    "enabled": true,
+    "order": 7,
+    "config": {}
+  }
+]

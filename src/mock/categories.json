@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cameras",
+    "slug": "cameras",
+    "name": "Cameras",
+    "specTemplateId": "tpl-camera"
+  },
+  {
+    "id": "lenses",
+    "slug": "lenses",
+    "name": "Lenses",
+    "specTemplateId": "tpl-lens"
+  },
+  {
+    "id": "lighting",
+    "slug": "lighting",
+    "name": "Lighting",
+    "specTemplateId": "tpl-lighting"
+  },
+  {
+    "id": "support",
+    "slug": "support",
+    "name": "Tripods & Support",
+    "specTemplateId": "tpl-support"
+  },
+  {
+    "id": "audio",
+    "slug": "audio",
+    "name": "Audio",
+    "specTemplateId": "tpl-audio"
+  },
+  {
+    "id": "storage-power",
+    "slug": "storage-power",
+    "name": "Storage & Power",
+    "specTemplateId": "tpl-storage"
+  },
+  {
+    "id": "bags",
+    "slug": "bags",
+    "name": "Bags",
+    "specTemplateId": "tpl-bag"
+  },
+  {
+    "id": "drones-gimbals",
+    "slug": "drones-gimbals",
+    "name": "Drones & Gimbals",
+    "specTemplateId": "tpl-aerial"
+  }
+]

@@ -1,0 +1,1822 @@
+[
+  {
+    "id": "p-sony-a7-iv",
+    "slug": "sony-a7-iv",
+    "name": "Sony A7 IV",
+    "brandId": "sony",
+    "categoryId": "cameras",
+    "mountId": "sony-e",
+    "sensor": "full-frame",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "33MP, 10-bit 4K60 and eye-AF that holds a moving bride through a dark church aisle.",
+    "description": "33MP, 10-bit 4K60 and eye-AF that holds a moving bride through a dark church aisle.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "sensor": "Full frame",
+      "megapixels": 33,
+      "ibis": true,
+      "af": "759-point phase detect, real-time eye tracking",
+      "burst": 10,
+      "video": "4K 60p 10-bit 4:2:2, S-Cinetone",
+      "viewfinder": "3.69M-dot OLED",
+      "cardSlots": "CFexpress A / SD + SD",
+      "battery": "NP-FZ100",
+      "weatherSealed": true,
+      "weight": 658
+    },
+    "inTheBox": [
+      "Body",
+      "NP-FZ100 battery",
+      "BC-QZ1 charger",
+      "Shoulder strap",
+      "Body cap",
+      "USB-C cable"
+    ],
+    "accentColor": "#C9A46A",
+    "showOnHome": true,
+    "featured": true,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-sony-fe-24-70mm-f2-8-gm-ii",
+      "p-sony-fe-85mm-f1-8",
+      "p-sandisk-extreme-pro-sdxc-128gb",
+      "p-peak-design-everyday-backpack-20l"
+    ],
+    "createdAt": "2025-11-05T09:00:00.000Z",
+    "updatedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "p-sony-a7c-ii",
+    "slug": "sony-a7c-ii",
+    "name": "Sony A7C II",
+    "brandId": "sony",
+    "categoryId": "cameras",
+    "mountId": "sony-e",
+    "sensor": "full-frame",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "The A7 IV sensor in a body that fits a jacket pocket with a pancake lens on.",
+    "description": "The A7 IV sensor in a body that fits a jacket pocket with a pancake lens on.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "sensor": "Full frame",
+      "megapixels": 33,
+      "ibis": true,
+      "af": "AI subject recognition, 759 points",
+      "burst": 10,
+      "video": "4K 60p 10-bit (S35 crop)",
+      "viewfinder": "2.36M-dot OLED",
+      "cardSlots": "SD UHS-II",
+      "battery": "NP-FZ100",
+      "weatherSealed": true,
+      "weight": 514
+    },
+    "inTheBox": [
+      "Body",
+      "NP-FZ100 battery",
+      "Shoulder strap",
+      "Body cap",
+      "USB-C cable"
+    ],
+    "showOnHome": true,
+    "featured": false,
+    "isNew": true,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-sony-fe-24-70mm-f2-8-gm-ii",
+      "p-sony-fe-85mm-f1-8",
+      "p-sandisk-extreme-pro-sdxc-128gb",
+      "p-peak-design-everyday-backpack-20l"
+    ],
+    "createdAt": "2026-06-06T09:00:00.000Z",
+    "updatedAt": "2026-11-22T09:00:00.000Z"
+  },
+  {
+    "id": "p-sony-fx3",
+    "slug": "sony-fx3",
+    "name": "Sony FX3",
+    "brandId": "sony",
+    "categoryId": "cameras",
+    "mountId": "sony-e",
+    "sensor": "full-frame",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "Cinema Line colour, a fan that never lets it overheat, and XLR audio on the top handle.",
+    "description": "Cinema Line colour, a fan that never lets it overheat, and XLR audio on the top handle.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "sensor": "Full frame",
+      "megapixels": 12,
+      "ibis": true,
+      "af": "Fast Hybrid AF, 627 points",
+      "burst": 10,
+      "video": "4K 120p 10-bit, 16-bit RAW out, S-Log3",
+      "viewfinder": "None (3-inch LCD)",
+      "cardSlots": "CFexpress A / SD x2",
+      "battery": "NP-FZ100",
+      "weatherSealed": true,
+      "weight": 715
+    },
+    "inTheBox": [
+      "Body",
+      "XLR top handle",
+      "NP-FZ100 battery",
+      "Charger",
+      "Cable protector"
+    ],
+    "accentColor": "#9AA3AD",
+    "showOnHome": true,
+    "featured": true,
+    "isNew": false,
+    "rentable": {
+      "perDay": 3500,
+      "deposit": 100000
+    },
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-sony-fe-24-70mm-f2-8-gm-ii",
+      "p-sony-fe-85mm-f1-8",
+      "p-sandisk-extreme-pro-sdxc-128gb",
+      "p-peak-design-everyday-backpack-20l"
+    ],
+    "createdAt": "2026-07-09T09:00:00.000Z",
+    "updatedAt": "2026-11-28T09:00:00.000Z"
+  },
+  {
+    "id": "p-canon-eos-r6-mark-ii",
+    "slug": "canon-eos-r6-mark-ii",
+    "name": "Canon EOS R6 Mark II",
+    "brandId": "canon",
+    "categoryId": "cameras",
+    "mountId": "canon-rf",
+    "sensor": "full-frame",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "24MP that stays clean at ISO 12800, 40fps electronic and Canon colour straight out of camera.",
+    "description": "24MP that stays clean at ISO 12800, 40fps electronic and Canon colour straight out of camera.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "sensor": "Full frame",
+      "megapixels": 24.2,
+      "ibis": true,
+      "af": "Dual Pixel CMOS AF II, animal + vehicle",
+      "burst": 40,
+      "video": "4K 60p oversampled from 6K, C-Log3",
+      "viewfinder": "3.69M-dot OLED",
+      "cardSlots": "SD UHS-II x2",
+      "battery": "LP-E6NH",
+      "weatherSealed": true,
+      "weight": 670
+    },
+    "inTheBox": [
+      "Body",
+      "LP-E6NH battery",
+      "LC-E6E charger",
+      "Strap",
+      "Body cap"
+    ],
+    "showOnHome": true,
+    "featured": true,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-canon-rf-24-105mm-f4-l-is-usm",
+      "p-canon-rf-50mm-f1-8-stm",
+      "p-sandisk-extreme-pro-sdxc-128gb",
+      "p-peak-design-everyday-backpack-20l"
+    ],
+    "createdAt": "2026-04-14T09:00:00.000Z",
+    "updatedAt": "2026-11-11T09:00:00.000Z"
+  },
+  {
+    "id": "p-canon-eos-r8",
+    "slug": "canon-eos-r8",
+    "name": "Canon EOS R8",
+    "brandId": "canon",
+    "categoryId": "cameras",
+    "mountId": "canon-rf",
+    "sensor": "full-frame",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "The cheapest way into full frame that does not feel cheap: R6 II sensor, 461 grams.",
+    "description": "The cheapest way into full frame that does not feel cheap: R6 II sensor, 461 grams.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "sensor": "Full frame",
+      "megapixels": 24.2,
+      "ibis": false,
+      "af": "Dual Pixel CMOS AF II",
+      "burst": 40,
+      "video": "4K 60p uncropped, C-Log3",
+      "viewfinder": "2.36M-dot OLED",
+      "cardSlots": "SD UHS-II",
+      "battery": "LP-E17",
+      "weatherSealed": false,
+      "weight": 461
+    },
+    "inTheBox": [
+      "Body",
+      "LP-E17 battery",
+      "Charger",
+      "Strap"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-canon-rf-24-105mm-f4-l-is-usm",
+      "p-canon-rf-50mm-f1-8-stm",
+      "p-sandisk-extreme-pro-sdxc-128gb",
+      "p-peak-design-everyday-backpack-20l"
+    ],
+    "createdAt": "2026-05-06T09:00:00.000Z",
+    "updatedAt": "2026-11-12T09:00:00.000Z"
+  },
+  {
+    "id": "p-canon-eos-r5",
+    "slug": "canon-eos-r5",
+    "name": "Canon EOS R5",
+    "brandId": "canon",
+    "categoryId": "cameras",
+    "mountId": "canon-rf",
+    "sensor": "full-frame",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "45MP for crops you can print large. Our wildlife regulars swear by its bird detection.",
+    "description": "45MP for crops you can print large. Our wildlife regulars swear by its bird detection.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "sensor": "Full frame",
+      "megapixels": 45,
+      "ibis": true,
+      "af": "Dual Pixel CMOS AF II, animal eye detect",
+      "burst": 20,
+      "video": "8K 30p RAW, 4K 120p",
+      "viewfinder": "5.76M-dot OLED",
+      "cardSlots": "CFexpress B + SD",
+      "battery": "LP-E6NH",
+      "weatherSealed": true,
+      "weight": 738
+    },
+    "inTheBox": [
+      "Body",
+      "LP-E6NH battery",
+      "Charger",
+      "Strap",
+      "Body cap"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "rentable": {
+      "perDay": 3000,
+      "deposit": 120000
+    },
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-canon-rf-24-105mm-f4-l-is-usm",
+      "p-canon-rf-50mm-f1-8-stm",
+      "p-sandisk-extreme-pro-sdxc-128gb",
+      "p-peak-design-everyday-backpack-20l"
+    ],
+    "createdAt": "2026-09-10T09:00:00.000Z",
+    "updatedAt": "2026-11-09T09:00:00.000Z"
+  },
+  {
+    "id": "p-nikon-z6-iii",
+    "slug": "nikon-z6-iii",
+    "name": "Nikon Z6 III",
+    "brandId": "nikon",
+    "categoryId": "cameras",
+    "mountId": "nikon-z",
+    "sensor": "full-frame",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "Partially stacked sensor, the brightest EVF in its class, and 6K RAW internally.",
+    "description": "Partially stacked sensor, the brightest EVF in its class, and 6K RAW internally.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "sensor": "Full frame",
+      "megapixels": 24.5,
+      "ibis": true,
+      "af": "273-point hybrid, 3D tracking",
+      "burst": 20,
+      "video": "6K 60p N-RAW, 4K 120p",
+      "viewfinder": "5.76M-dot, 4000 nits",
+      "cardSlots": "CFexpress B + SD",
+      "battery": "EN-EL15c",
+      "weatherSealed": true,
+      "weight": 760
+    },
+    "inTheBox": [
+      "Body",
+      "EN-EL15c battery",
+      "Strap",
+      "Body cap",
+      "USB-C cable"
+    ],
+    "showOnHome": true,
+    "featured": true,
+    "isNew": true,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-nikon-z-24-120mm-f-4-s",
+      "p-nikon-z-50mm-f-1-8-s",
+      "p-sandisk-extreme-pro-sdxc-128gb",
+      "p-peak-design-everyday-backpack-20l"
+    ],
+    "createdAt": "2025-12-29T09:00:00.000Z",
+    "updatedAt": "2026-11-19T09:00:00.000Z"
+  },
+  {
+    "id": "p-nikon-zf",
+    "slug": "nikon-zf",
+    "name": "Nikon Zf",
+    "brandId": "nikon",
+    "categoryId": "cameras",
+    "mountId": "nikon-z",
+    "sensor": "full-frame",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "FM2 dials on top, Z8 autofocus inside. A monochrome mode that is not a gimmick.",
+    "description": "FM2 dials on top, Z8 autofocus inside. A monochrome mode that is not a gimmick.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "sensor": "Full frame",
+      "megapixels": 24.5,
+      "ibis": true,
+      "af": "Subject detection from Z8",
+      "burst": 14,
+      "video": "4K 60p (1.5x), N-Log",
+      "viewfinder": "3.69M-dot OLED",
+      "cardSlots": "SD + microSD",
+      "battery": "EN-EL15c",
+      "weatherSealed": true,
+      "weight": 710
+    },
+    "inTheBox": [
+      "Body",
+      "EN-EL15c battery",
+      "Strap",
+      "Body cap"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-nikon-z-24-120mm-f-4-s",
+      "p-nikon-z-50mm-f-1-8-s",
+      "p-sandisk-extreme-pro-sdxc-128gb",
+      "p-peak-design-everyday-backpack-20l"
+    ],
+    "createdAt": "2026-04-30T09:00:00.000Z",
+    "updatedAt": "2026-11-21T09:00:00.000Z"
+  },
+  {
+    "id": "p-nikon-z8",
+    "slug": "nikon-z8",
+    "name": "Nikon Z8",
+    "brandId": "nikon",
+    "categoryId": "cameras",
+    "mountId": "nikon-z",
+    "sensor": "full-frame",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "Z9 performance without the grip. No mechanical shutter, no blackout, no compromise.",
+    "description": "Z9 performance without the grip. No mechanical shutter, no blackout, no compromise.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "sensor": "Full frame",
+      "megapixels": 45.7,
+      "ibis": true,
+      "af": "493-point 3D tracking, bird/airplane modes",
+      "burst": 120,
+      "video": "8K 60p N-RAW, 4K 120p",
+      "viewfinder": "3.69M-dot, zero blackout",
+      "cardSlots": "CFexpress B + SD",
+      "battery": "EN-EL15c",
+      "weatherSealed": true,
+      "weight": 910
+    },
+    "inTheBox": [
+      "Body",
+      "EN-EL15c battery",
+      "MH-25a charger",
+      "Strap",
+      "Body cap"
+    ],
+    "accentColor": "#B8B2A6",
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-nikon-z-24-120mm-f-4-s",
+      "p-nikon-z-50mm-f-1-8-s",
+      "p-sandisk-extreme-pro-sdxc-128gb",
+      "p-peak-design-everyday-backpack-20l"
+    ],
+    "createdAt": "2026-09-23T09:00:00.000Z",
+    "updatedAt": "2026-11-22T09:00:00.000Z"
+  },
+  {
+    "id": "p-fujifilm-x-t5",
+    "slug": "fujifilm-x-t5",
+    "name": "Fujifilm X-T5",
+    "brandId": "fujifilm",
+    "categoryId": "cameras",
+    "mountId": "fuji-x",
+    "sensor": "aps-c",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "40MP APS-C with shutter, ISO and exposure-comp dials you can set before switching on.",
+    "description": "40MP APS-C with shutter, ISO and exposure-comp dials you can set before switching on.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "sensor": "APS-C",
+      "megapixels": 40.2,
+      "ibis": true,
+      "af": "Subject detection AF",
+      "burst": 15,
+      "video": "6.2K 30p 10-bit, F-Log2",
+      "viewfinder": "3.69M-dot OLED",
+      "cardSlots": "SD UHS-II x2",
+      "battery": "NP-W235",
+      "weatherSealed": true,
+      "weight": 557
+    },
+    "inTheBox": [
+      "Body",
+      "NP-W235 battery",
+      "Strap",
+      "Body cap",
+      "Hot shoe cover"
+    ],
+    "showOnHome": true,
+    "featured": true,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-fujifilm-xf-33mm-f1-4-r-lm-wr",
+      "p-sandisk-extreme-pro-sdxc-128gb",
+      "p-peak-design-everyday-backpack-20l"
+    ],
+    "createdAt": "2025-12-20T09:00:00.000Z",
+    "updatedAt": "2026-11-09T09:00:00.000Z"
+  },
+  {
+    "id": "p-fujifilm-x-s20",
+    "slug": "fujifilm-x-s20",
+    "name": "Fujifilm X-S20",
+    "brandId": "fujifilm",
+    "categoryId": "cameras",
+    "mountId": "fuji-x",
+    "sensor": "aps-c",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "The vlogger's Fuji: flip screen, big grip battery, film simulations in video too.",
+    "description": "The vlogger's Fuji: flip screen, big grip battery, film simulations in video too.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "sensor": "APS-C",
+      "megapixels": 26.1,
+      "ibis": true,
+      "af": "Subject detection AF",
+      "burst": 20,
+      "video": "6.2K 30p, 4K 60p 10-bit",
+      "viewfinder": "2.36M-dot OLED",
+      "cardSlots": "SD UHS-I",
+      "battery": "NP-W235",
+      "weatherSealed": false,
+      "weight": 491
+    },
+    "inTheBox": [
+      "Body",
+      "NP-W235 battery",
+      "Strap",
+      "Body cap"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-fujifilm-xf-33mm-f1-4-r-lm-wr",
+      "p-sandisk-extreme-pro-sdxc-128gb",
+      "p-peak-design-everyday-backpack-20l"
+    ],
+    "createdAt": "2026-09-29T09:00:00.000Z",
+    "updatedAt": "2026-11-14T09:00:00.000Z"
+  },
+  {
+    "id": "p-fujifilm-x100vi",
+    "slug": "fujifilm-x100vi",
+    "name": "Fujifilm X100VI",
+    "brandId": "fujifilm",
+    "categoryId": "cameras",
+    "sensor": "aps-c",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "Fixed 23mm, hybrid viewfinder, 40MP. Allocation only; ask us where you are in the queue.",
+    "description": "Fixed 23mm, hybrid viewfinder, 40MP. Allocation only; ask us where you are in the queue.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "sensor": "APS-C",
+      "megapixels": 40.2,
+      "ibis": true,
+      "af": "Subject detection AF",
+      "burst": 11,
+      "video": "6.2K 30p",
+      "viewfinder": "Hybrid OVF/EVF",
+      "cardSlots": "SD UHS-I",
+      "battery": "NP-W126S",
+      "weatherSealed": true,
+      "weight": 521
+    },
+    "inTheBox": [
+      "Camera",
+      "NP-W126S battery",
+      "Strap",
+      "Lens cap"
+    ],
+    "showOnHome": true,
+    "featured": false,
+    "isNew": true,
+    "priceOnRequest": true,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2026-08-29T09:00:00.000Z",
+    "updatedAt": "2026-11-20T09:00:00.000Z"
+  },
+  {
+    "id": "p-sony-fe-24-70mm-f2-8-gm-ii",
+    "slug": "sony-fe-24-70mm-f2-8-gm-ii",
+    "name": "Sony FE 24-70mm F2.8 GM II",
+    "brandId": "sony",
+    "categoryId": "lenses",
+    "mountId": "sony-e",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "The wedding zoom at 695 grams. Sharp wide open, focus breathing basically gone.",
+    "description": "The wedding zoom at 695 grams. Sharp wide open, focus breathing basically gone.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "focalLength": "24-70",
+      "maxAperture": "f/2.8",
+      "elements": "20 elements / 15 groups",
+      "minFocus": 0.21,
+      "stabilisation": false,
+      "filterThread": 82,
+      "weatherSealed": true,
+      "weight": 695
+    },
+    "inTheBox": [
+      "Lens",
+      "Hood",
+      "Front and rear caps",
+      "Pouch"
+    ],
+    "showOnHome": true,
+    "featured": true,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-sony-a7-iv",
+      "p-sony-a7c-ii",
+      "p-sony-fx3"
+    ],
+    "createdAt": "2026-07-26T09:00:00.000Z",
+    "updatedAt": "2026-11-27T09:00:00.000Z"
+  },
+  {
+    "id": "p-sony-fe-85mm-f1-8",
+    "slug": "sony-fe-85mm-f1-8",
+    "name": "Sony FE 85mm F1.8",
+    "brandId": "sony",
+    "categoryId": "lenses",
+    "mountId": "sony-e",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "The portrait lens we recommend first. Fast, light, honest bokeh for the price.",
+    "description": "The portrait lens we recommend first. Fast, light, honest bokeh for the price.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "focalLength": "85",
+      "maxAperture": "f/1.8",
+      "elements": "9 elements / 8 groups",
+      "minFocus": 0.8,
+      "stabilisation": false,
+      "filterThread": 67,
+      "weatherSealed": true,
+      "weight": 371
+    },
+    "inTheBox": [
+      "Lens",
+      "Hood",
+      "Caps"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-sony-a7-iv",
+      "p-sony-a7c-ii",
+      "p-sony-fx3"
+    ],
+    "createdAt": "2026-03-19T09:00:00.000Z",
+    "updatedAt": "2026-11-20T09:00:00.000Z"
+  },
+  {
+    "id": "p-sigma-24-70mm-f2-8-dg-dn-art-e",
+    "slug": "sigma-24-70mm-f2-8-dg-dn-art-e",
+    "name": "Sigma 24-70mm F2.8 DG DN Art (E)",
+    "brandId": "sigma",
+    "categoryId": "lenses",
+    "mountId": "sony-e",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "Half the price of the GM, most of the sharpness. Our pick for second shooters.",
+    "description": "Half the price of the GM, most of the sharpness. Our pick for second shooters.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "focalLength": "24-70",
+      "maxAperture": "f/2.8",
+      "elements": "19 elements / 15 groups",
+      "minFocus": 0.18,
+      "stabilisation": false,
+      "filterThread": 82,
+      "weatherSealed": true,
+      "weight": 830
+    },
+    "inTheBox": [
+      "Lens",
+      "Hood",
+      "Caps",
+      "Case"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-sony-a7-iv",
+      "p-sony-a7c-ii",
+      "p-sony-fx3"
+    ],
+    "createdAt": "2026-04-19T09:00:00.000Z",
+    "updatedAt": "2026-11-20T09:00:00.000Z"
+  },
+  {
+    "id": "p-canon-rf-24-105mm-f4-l-is-usm",
+    "slug": "canon-rf-24-105mm-f4-l-is-usm",
+    "name": "Canon RF 24-105mm F4 L IS USM",
+    "brandId": "canon",
+    "categoryId": "lenses",
+    "mountId": "canon-rf",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "The one-lens travel kit for RF shooters: stabilised, sealed, constant f/4.",
+    "description": "The one-lens travel kit for RF shooters: stabilised, sealed, constant f/4.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "focalLength": "24-105",
+      "maxAperture": "f/4",
+      "elements": "18 elements / 14 groups",
+      "minFocus": 0.45,
+      "stabilisation": true,
+      "filterThread": 77,
+      "weatherSealed": true,
+      "weight": 700
+    },
+    "inTheBox": [
+      "Lens",
+      "Hood",
+      "Caps",
+      "Pouch"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-canon-eos-r6-mark-ii",
+      "p-canon-eos-r8",
+      "p-canon-eos-r5"
+    ],
+    "createdAt": "2025-11-11T09:00:00.000Z",
+    "updatedAt": "2026-11-21T09:00:00.000Z"
+  },
+  {
+    "id": "p-canon-rf-50mm-f1-8-stm",
+    "slug": "canon-rf-50mm-f1-8-stm",
+    "name": "Canon RF 50mm F1.8 STM",
+    "brandId": "canon",
+    "categoryId": "lenses",
+    "mountId": "canon-rf",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "The best twenty thousand you will spend in photography. Pocketable and sharp.",
+    "description": "The best twenty thousand you will spend in photography. Pocketable and sharp.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "focalLength": "50",
+      "maxAperture": "f/1.8",
+      "elements": "6 elements / 5 groups",
+      "minFocus": 0.3,
+      "stabilisation": false,
+      "filterThread": 43,
+      "weatherSealed": false,
+      "weight": 160
+    },
+    "inTheBox": [
+      "Lens",
+      "Caps"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-canon-eos-r6-mark-ii",
+      "p-canon-eos-r8",
+      "p-canon-eos-r5"
+    ],
+    "createdAt": "2026-01-11T09:00:00.000Z",
+    "updatedAt": "2026-11-28T09:00:00.000Z"
+  },
+  {
+    "id": "p-canon-rf-100-500mm-f4-5-7-1-l-is-usm",
+    "slug": "canon-rf-100-500mm-f4-5-7-1-l-is-usm",
+    "name": "Canon RF 100-500mm F4.5-7.1 L IS USM",
+    "brandId": "canon",
+    "categoryId": "lenses",
+    "mountId": "canon-rf",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "Hand-holdable 500mm with 5 stops of IS. Kabini and Thattekad regulars rent this one.",
+    "description": "Hand-holdable 500mm with 5 stops of IS. Kabini and Thattekad regulars rent this one.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "focalLength": "100-500",
+      "maxAperture": "f/4.5-7.1",
+      "elements": "20 elements / 14 groups",
+      "minFocus": 0.9,
+      "stabilisation": true,
+      "filterThread": 77,
+      "weatherSealed": true,
+      "weight": 1370
+    },
+    "inTheBox": [
+      "Lens",
+      "Hood",
+      "Tripod collar",
+      "Caps",
+      "Case"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "rentable": {
+      "perDay": 2500,
+      "deposit": 90000
+    },
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-canon-eos-r6-mark-ii",
+      "p-canon-eos-r8",
+      "p-canon-eos-r5"
+    ],
+    "createdAt": "2025-10-28T09:00:00.000Z",
+    "updatedAt": "2026-11-28T09:00:00.000Z"
+  },
+  {
+    "id": "p-nikon-z-24-120mm-f-4-s",
+    "slug": "nikon-z-24-120mm-f-4-s",
+    "name": "Nikon Z 24-120mm f/4 S",
+    "brandId": "nikon",
+    "categoryId": "lenses",
+    "mountId": "nikon-z",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "S-line sharpness with 120mm at the long end. The lens that stays on a Z6 III.",
+    "description": "S-line sharpness with 120mm at the long end. The lens that stays on a Z6 III.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "focalLength": "24-120",
+      "maxAperture": "f/4",
+      "elements": "16 elements / 13 groups",
+      "minFocus": 0.35,
+      "stabilisation": false,
+      "filterThread": 77,
+      "weatherSealed": true,
+      "weight": 630
+    },
+    "inTheBox": [
+      "Lens",
+      "Hood",
+      "Caps",
+      "Pouch"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-nikon-z6-iii",
+      "p-nikon-zf",
+      "p-nikon-z8"
+    ],
+    "createdAt": "2026-04-23T09:00:00.000Z",
+    "updatedAt": "2026-11-17T09:00:00.000Z"
+  },
+  {
+    "id": "p-nikon-z-50mm-f-1-8-s",
+    "slug": "nikon-z-50mm-f-1-8-s",
+    "name": "Nikon Z 50mm f/1.8 S",
+    "brandId": "nikon",
+    "categoryId": "lenses",
+    "mountId": "nikon-z",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "Sharper corner to corner than most f/1.4 primes. Under-rated and over-delivering.",
+    "description": "Sharper corner to corner than most f/1.4 primes. Under-rated and over-delivering.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "focalLength": "50",
+      "maxAperture": "f/1.8",
+      "elements": "12 elements / 9 groups",
+      "minFocus": 0.4,
+      "stabilisation": false,
+      "filterThread": 62,
+      "weatherSealed": true,
+      "weight": 415
+    },
+    "inTheBox": [
+      "Lens",
+      "Hood",
+      "Caps",
+      "Pouch"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-nikon-z6-iii",
+      "p-nikon-zf",
+      "p-nikon-z8"
+    ],
+    "createdAt": "2026-09-09T09:00:00.000Z",
+    "updatedAt": "2026-11-09T09:00:00.000Z"
+  },
+  {
+    "id": "p-fujifilm-xf-33mm-f1-4-r-lm-wr",
+    "slug": "fujifilm-xf-33mm-f1-4-r-lm-wr",
+    "name": "Fujifilm XF 33mm F1.4 R LM WR",
+    "brandId": "fujifilm",
+    "categoryId": "lenses",
+    "mountId": "fuji-x",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "A true 50mm-equivalent with linear-motor AF that keeps up with the X-T5's 40MP.",
+    "description": "A true 50mm-equivalent with linear-motor AF that keeps up with the X-T5's 40MP.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "focalLength": "33",
+      "maxAperture": "f/1.4",
+      "elements": "15 elements / 10 groups",
+      "minFocus": 0.3,
+      "stabilisation": false,
+      "filterThread": 58,
+      "weatherSealed": true,
+      "weight": 360
+    },
+    "inTheBox": [
+      "Lens",
+      "Hood",
+      "Caps",
+      "Wrapping cloth"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-fujifilm-x-t5",
+      "p-fujifilm-x-s20"
+    ],
+    "createdAt": "2025-12-06T09:00:00.000Z",
+    "updatedAt": "2026-11-24T09:00:00.000Z"
+  },
+  {
+    "id": "p-tamron-28-75mm-f2-8-di-iii-vxd-g2-e",
+    "slug": "tamron-28-75mm-f2-8-di-iii-vxd-g2-e",
+    "name": "Tamron 28-75mm F2.8 Di III VXD G2 (E)",
+    "brandId": "tamron",
+    "categoryId": "lenses",
+    "mountId": "sony-e",
+    "condition": "new",
+    "warrantyMonths": 24,
+    "pitch": "The value f/2.8 zoom. 540 grams and close focus that does table-top food work.",
+    "description": "The value f/2.8 zoom. 540 grams and close focus that does table-top food work.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "focalLength": "28-75",
+      "maxAperture": "f/2.8",
+      "elements": "17 elements / 15 groups",
+      "minFocus": 0.18,
+      "stabilisation": false,
+      "filterThread": 67,
+      "weatherSealed": true,
+      "weight": 540
+    },
+    "inTheBox": [
+      "Lens",
+      "Hood",
+      "Caps"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-sony-a7-iv",
+      "p-sony-a7c-ii",
+      "p-sony-fx3"
+    ],
+    "createdAt": "2026-07-18T09:00:00.000Z",
+    "updatedAt": "2026-11-14T09:00:00.000Z"
+  },
+  {
+    "id": "p-godox-ad200-pro-ii",
+    "slug": "godox-ad200-pro-ii",
+    "name": "Godox AD200 Pro II",
+    "brandId": "godox",
+    "categoryId": "lighting",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "200Ws in a block you can hold with one hand. Swap heads between fresnel and bare bulb.",
+    "description": "200Ws in a block you can hold with one hand. Swap heads between fresnel and bare bulb.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "type": "Flash",
+      "power": "200 Ws, 1/256 to 1/1",
+      "colourTemp": "5600K +/- 200K",
+      "battery": "WB200P Li-ion, 500 full flashes",
+      "mount": "Godox / Profoto adapter",
+      "weight": 900
+    },
+    "inTheBox": [
+      "Flash",
+      "Fresnel head",
+      "Battery",
+      "Charger",
+      "Pouch"
+    ],
+    "showOnHome": true,
+    "featured": false,
+    "isNew": true,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2026-05-27T09:00:00.000Z",
+    "updatedAt": "2026-11-18T09:00:00.000Z"
+  },
+  {
+    "id": "p-godox-v1",
+    "slug": "godox-v1",
+    "name": "Godox V1",
+    "brandId": "godox",
+    "categoryId": "lighting",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "Round-head speedlight with a real battery. Ask for the right version for your mount.",
+    "description": "Round-head speedlight with a real battery. Ask for the right version for your mount.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "type": "Flash",
+      "power": "76 Ws, GN 92 at 200mm",
+      "colourTemp": "5600K",
+      "battery": "VB26 Li-ion, 480 flashes",
+      "mount": "Magnetic round head",
+      "weight": 530
+    },
+    "inTheBox": [
+      "Flash",
+      "VB26 battery",
+      "Charger",
+      "Stand",
+      "Pouch"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2026-03-09T09:00:00.000Z",
+    "updatedAt": "2026-11-25T09:00:00.000Z"
+  },
+  {
+    "id": "p-aputure-amaran-200x-s",
+    "slug": "aputure-amaran-200x-s",
+    "name": "Aputure Amaran 200x S",
+    "brandId": "aputure",
+    "categoryId": "lighting",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "Bi-colour COB that is quiet enough for interviews. Bowens mount takes any softbox.",
+    "description": "Bi-colour COB that is quiet enough for interviews. Bowens mount takes any softbox.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "type": "LED",
+      "power": "200 W",
+      "colourTemp": "2700K to 6500K, CRI 95+",
+      "battery": "AC or V-mount",
+      "mount": "Bowens",
+      "weight": 1400
+    },
+    "inTheBox": [
+      "Light",
+      "Reflector",
+      "Power supply",
+      "Carry bag"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2025-11-11T09:00:00.000Z",
+    "updatedAt": "2026-11-10T09:00:00.000Z"
+  },
+  {
+    "id": "p-godox-sl60w-ii",
+    "slug": "godox-sl60w-ii",
+    "name": "Godox SL60W II",
+    "brandId": "godox",
+    "categoryId": "lighting",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "The first continuous light we hand to product photographers. Simple and dependable.",
+    "description": "The first continuous light we hand to product photographers. Simple and dependable.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "type": "LED",
+      "power": "60 W",
+      "colourTemp": "5600K, CRI 96",
+      "battery": "AC",
+      "mount": "Bowens",
+      "weight": 1100
+    },
+    "inTheBox": [
+      "Light",
+      "Reflector",
+      "Remote",
+      "Power cable"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2026-05-01T09:00:00.000Z",
+    "updatedAt": "2026-11-22T09:00:00.000Z"
+  },
+  {
+    "id": "p-manfrotto-befree-advanced",
+    "slug": "manfrotto-befree-advanced",
+    "name": "Manfrotto Befree Advanced",
+    "brandId": "manfrotto",
+    "categoryId": "support",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "Lever locks, 1.5 kg, holds a full-frame body with a 24-70. Fits carry-on.",
+    "description": "Lever locks, 1.5 kg, holds a full-frame body with a 24-70. Fits carry-on.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "type": "Travel tripod, ball head",
+      "maxHeight": 150,
+      "minHeight": 40,
+      "maxLoad": 8,
+      "material": "Aluminium",
+      "weight": 1580
+    },
+    "inTheBox": [
+      "Tripod",
+      "Ball head",
+      "Bag"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2026-07-18T09:00:00.000Z",
+    "updatedAt": "2026-11-10T09:00:00.000Z"
+  },
+  {
+    "id": "p-peak-design-travel-tripod-carbon",
+    "slug": "peak-design-travel-tripod-carbon",
+    "name": "Peak Design Travel Tripod (Carbon)",
+    "brandId": "peak-design",
+    "categoryId": "support",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "Packs to the diameter of a water bottle. The tripod that actually comes on the trip.",
+    "description": "Packs to the diameter of a water bottle. The tripod that actually comes on the trip.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "type": "Travel tripod, integrated ball head",
+      "maxHeight": 152,
+      "minHeight": 14,
+      "maxLoad": 9,
+      "material": "Carbon fibre",
+      "weight": 1270
+    },
+    "inTheBox": [
+      "Tripod",
+      "Phone mount",
+      "Hex key",
+      "Bag"
+    ],
+    "showOnHome": true,
+    "featured": true,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2026-09-03T09:00:00.000Z",
+    "updatedAt": "2026-11-13T09:00:00.000Z"
+  },
+  {
+    "id": "p-rode-videomic-go-ii",
+    "slug": "rode-videomic-go-ii",
+    "name": "Rode VideoMic GO II",
+    "brandId": "rode",
+    "categoryId": "audio",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "No battery, 33 grams, and miles better than any in-camera microphone.",
+    "description": "No battery, 33 grams, and miles better than any in-camera microphone.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "type": "On-camera shotgun",
+      "pickup": "Supercardioid",
+      "range": "Wired",
+      "recording": "No",
+      "battery": "Camera powered",
+      "weight": 33
+    },
+    "inTheBox": [
+      "Microphone",
+      "Shock mount",
+      "Foam windshield",
+      "3.5mm and USB-C cables"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2026-07-14T09:00:00.000Z",
+    "updatedAt": "2026-11-14T09:00:00.000Z"
+  },
+  {
+    "id": "p-rode-wireless-go-ii",
+    "slug": "rode-wireless-go-ii",
+    "name": "Rode Wireless GO II",
+    "brandId": "rode",
+    "categoryId": "audio",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "Two transmitters, one receiver, onboard backup recording. Interviews without stress.",
+    "description": "Two transmitters, one receiver, onboard backup recording. Interviews without stress.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "type": "Dual-channel wireless",
+      "pickup": "Omnidirectional",
+      "range": "200 m line of sight",
+      "recording": "7 h onboard",
+      "battery": "7 h",
+      "weight": 32
+    },
+    "inTheBox": [
+      "2 transmitters",
+      "Receiver",
+      "Windshields",
+      "Cables",
+      "Pouch"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2026-07-26T09:00:00.000Z",
+    "updatedAt": "2026-11-28T09:00:00.000Z"
+  },
+  {
+    "id": "p-dji-mic-2",
+    "slug": "dji-mic-2",
+    "name": "DJI Mic 2",
+    "brandId": "dji",
+    "categoryId": "audio",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "32-bit float onboard, noise cancelling that works, and a case that charges everything.",
+    "description": "32-bit float onboard, noise cancelling that works, and a case that charges everything.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "type": "Dual-channel wireless",
+      "pickup": "Omnidirectional",
+      "range": "250 m",
+      "recording": "32-bit float, 14 h",
+      "battery": "6 h, 18 h with case",
+      "weight": 28
+    },
+    "inTheBox": [
+      "2 transmitters",
+      "Receiver",
+      "Charging case",
+      "Windscreens",
+      "Magnets",
+      "Cables"
+    ],
+    "showOnHome": true,
+    "featured": false,
+    "isNew": true,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2026-04-26T09:00:00.000Z",
+    "updatedAt": "2026-11-16T09:00:00.000Z"
+  },
+  {
+    "id": "p-sandisk-extreme-pro-sdxc-128gb",
+    "slug": "sandisk-extreme-pro-sdxc-128gb",
+    "name": "SanDisk Extreme PRO SDXC 128GB",
+    "brandId": "sandisk",
+    "categoryId": "storage-power",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "V30 is enough for 4K on most bodies. We buy these from the distributor, never grey.",
+    "description": "V30 is enough for 4K on most bodies. We buy these from the distributor, never grey.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "type": "SDXC UHS-I U3 V30",
+      "capacity": "128 GB",
+      "speed": "200 MB/s read, 90 MB/s write",
+      "compatibility": "Any SD camera"
+    },
+    "inTheBox": [
+      "Card",
+      "Case"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2026-06-18T09:00:00.000Z",
+    "updatedAt": "2026-11-27T09:00:00.000Z"
+  },
+  {
+    "id": "p-sony-cfexpress-type-a-160gb",
+    "slug": "sony-cfexpress-type-a-160gb",
+    "name": "Sony CFexpress Type A 160GB",
+    "brandId": "sony",
+    "categoryId": "storage-power",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "Needed for S&Q 4K120 on the FX3 and A7 IV. Tough enough to survive a bus seat.",
+    "description": "Needed for S&Q 4K120 on the FX3 and A7 IV. Tough enough to survive a bus seat.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "type": "CFexpress Type A, VPG400",
+      "capacity": "160 GB",
+      "speed": "800 MB/s read, 700 MB/s write",
+      "compatibility": "Sony A7 IV, A7S III, FX3, FX30, A1"
+    },
+    "inTheBox": [
+      "Card",
+      "Case"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2026-02-08T09:00:00.000Z",
+    "updatedAt": "2026-11-18T09:00:00.000Z"
+  },
+  {
+    "id": "p-sony-np-fz100",
+    "slug": "sony-np-fz100",
+    "name": "Sony NP-FZ100",
+    "brandId": "sony",
+    "categoryId": "storage-power",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "Genuine Sony cells only. A spare is the cheapest insurance at a twelve-hour wedding.",
+    "description": "Genuine Sony cells only. A spare is the cheapest insurance at a twelve-hour wedding.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "type": "Li-ion battery",
+      "capacity": "2280 mAh",
+      "speed": "Approx. 580 shots (A7 IV)",
+      "compatibility": "Sony A7 III/IV, A7C II, FX3, A9 series"
+    },
+    "inTheBox": [
+      "Battery",
+      "Terminal cover"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2026-05-16T09:00:00.000Z",
+    "updatedAt": "2026-11-28T09:00:00.000Z"
+  },
+  {
+    "id": "p-peak-design-everyday-backpack-20l",
+    "slug": "peak-design-everyday-backpack-20l",
+    "name": "Peak Design Everyday Backpack 20L",
+    "brandId": "peak-design",
+    "categoryId": "bags",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "Side access, origami dividers, and it still looks like a normal bag on the metro.",
+    "description": "Side access, origami dividers, and it still looks like a normal bag on the metro.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "capacity": 20,
+      "fits": "Body + 3-4 lenses",
+      "laptop": "Up to 15 inch",
+      "weatherproof": true,
+      "weight": 1990
+    },
+    "inTheBox": [
+      "Backpack",
+      "3 FlexFold dividers",
+      "Tripod strap"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2026-02-04T09:00:00.000Z",
+    "updatedAt": "2026-11-27T09:00:00.000Z"
+  },
+  {
+    "id": "p-lowepro-protactic-450-aw-ii",
+    "slug": "lowepro-protactic-450-aw-ii",
+    "name": "Lowepro ProTactic 450 AW II",
+    "brandId": "lowepro",
+    "categoryId": "bags",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "MOLLE straps, all-weather cover, room for two bodies with a 70-200 attached.",
+    "description": "MOLLE straps, all-weather cover, room for two bodies with a 70-200 attached.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "capacity": 25,
+      "fits": "2 bodies + 6-8 lenses",
+      "laptop": "Up to 15 inch",
+      "weatherproof": true,
+      "weight": 2300
+    },
+    "inTheBox": [
+      "Backpack",
+      "All Weather Cover",
+      "Accessory pouches",
+      "Dividers"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2026-02-28T09:00:00.000Z",
+    "updatedAt": "2026-11-22T09:00:00.000Z"
+  },
+  {
+    "id": "p-dji-mini-4-pro",
+    "slug": "dji-mini-4-pro",
+    "name": "DJI Mini 4 Pro",
+    "brandId": "dji",
+    "categoryId": "drones-gimbals",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "Under 249 grams with omnidirectional obstacle sensing. Register it and fly by the rules.",
+    "description": "Under 249 grams with omnidirectional obstacle sensing. Register it and fly by the rules.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "type": "Drone",
+      "camera": "1/1.3-inch, 4K 100p, true vertical",
+      "runtime": "34 min",
+      "range": "O4, 20 km (FCC)",
+      "weight": 249
+    },
+    "inTheBox": [
+      "Drone",
+      "RC-N2 controller",
+      "Battery",
+      "Propellers",
+      "Cables"
+    ],
+    "showOnHome": true,
+    "featured": true,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2025-12-23T09:00:00.000Z",
+    "updatedAt": "2026-11-17T09:00:00.000Z"
+  },
+  {
+    "id": "p-dji-air-3s",
+    "slug": "dji-air-3s",
+    "name": "DJI Air 3S",
+    "brandId": "dji",
+    "categoryId": "drones-gimbals",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "1-inch main camera plus a 70mm tele. The drone for people who already outgrew a Mini.",
+    "description": "1-inch main camera plus a 70mm tele. The drone for people who already outgrew a Mini.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "type": "Drone",
+      "camera": "1-inch 50MP wide + 70mm medium tele",
+      "runtime": "45 min",
+      "range": "O4, 20 km (FCC)",
+      "weight": 724
+    },
+    "inTheBox": [
+      "Drone",
+      "RC-N3 controller",
+      "Battery",
+      "Propellers",
+      "Cables"
+    ],
+    "showOnHome": true,
+    "featured": false,
+    "isNew": true,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2025-11-13T09:00:00.000Z",
+    "updatedAt": "2026-11-23T09:00:00.000Z"
+  },
+  {
+    "id": "p-dji-rs-4",
+    "slug": "dji-rs-4",
+    "name": "DJI RS 4",
+    "brandId": "dji",
+    "categoryId": "drones-gimbals",
+    "condition": "new",
+    "warrantyMonths": 12,
+    "pitch": "Balances an FX3 with a 24-70 in five minutes. Native vertical without extra plates.",
+    "description": "Balances an FX3 with a 24-70 in five minutes. Native vertical without extra plates.\n\nSold with a GST invoice and one-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "type": "3-axis gimbal",
+      "camera": "Payload 3 kg",
+      "runtime": "12 h",
+      "range": "Bluetooth control",
+      "weight": 1066
+    },
+    "inTheBox": [
+      "Gimbal",
+      "Quick-release plates",
+      "Grip/tripod",
+      "Cables",
+      "Case"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "rentable": {
+      "perDay": 1200,
+      "deposit": 40000
+    },
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [],
+    "createdAt": "2026-07-16T09:00:00.000Z",
+    "updatedAt": "2026-11-18T09:00:00.000Z"
+  },
+  {
+    "id": "p-sony-a7-iv-used-a",
+    "slug": "sony-a7-iv-used-a",
+    "name": "Sony A7 IV (Used, Grade A)",
+    "brandId": "sony",
+    "categoryId": "cameras",
+    "mountId": "sony-e",
+    "sensor": "full-frame",
+    "condition": "used",
+    "warrantyMonths": 6,
+    "pitch": "Barely used, original box, checked on our bench.",
+    "description": "33MP, 10-bit 4K60 and eye-AF that holds a moving bride through a dark church aisle.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "sensor": "Full frame",
+      "megapixels": 33,
+      "ibis": true,
+      "af": "759-point phase detect, real-time eye tracking",
+      "burst": 10,
+      "video": "4K 60p 10-bit 4:2:2, S-Cinetone",
+      "viewfinder": "3.69M-dot OLED",
+      "cardSlots": "CFexpress A / SD + SD",
+      "battery": "NP-FZ100",
+      "weatherSealed": true,
+      "weight": 658
+    },
+    "inTheBox": [
+      "Body",
+      "NP-FZ100 battery",
+      "BC-QZ1 charger",
+      "Shoulder strap",
+      "Body cap",
+      "USB-C cable"
+    ],
+    "accentColor": "#C9A46A",
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-sony-fe-24-70mm-f2-8-gm-ii",
+      "p-sony-fe-85mm-f1-8",
+      "p-sandisk-extreme-pro-sdxc-128gb",
+      "p-peak-design-everyday-backpack-20l"
+    ],
+    "createdAt": "2026-11-16T09:00:00.000Z",
+    "updatedAt": "2026-11-26T09:00:00.000Z",
+    "usedGrade": "A",
+    "shutterCount": 8400
+  },
+  {
+    "id": "p-canon-eos-r5-used-b",
+    "slug": "canon-eos-r5-used-b",
+    "name": "Canon EOS R5 (Used, Grade B)",
+    "brandId": "canon",
+    "categoryId": "cameras",
+    "mountId": "canon-rf",
+    "sensor": "full-frame",
+    "condition": "used",
+    "warrantyMonths": 3,
+    "pitch": "Light wear on the grip, sensor and glass spotless.",
+    "description": "45MP for crops you can print large. Our wildlife regulars swear by its bird detection.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "sensor": "Full frame",
+      "megapixels": 45,
+      "ibis": true,
+      "af": "Dual Pixel CMOS AF II, animal eye detect",
+      "burst": 20,
+      "video": "8K 30p RAW, 4K 120p",
+      "viewfinder": "5.76M-dot OLED",
+      "cardSlots": "CFexpress B + SD",
+      "battery": "LP-E6NH",
+      "weatherSealed": true,
+      "weight": 738
+    },
+    "inTheBox": [
+      "Body",
+      "LP-E6NH battery",
+      "Charger",
+      "Strap",
+      "Body cap"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-canon-rf-24-105mm-f4-l-is-usm",
+      "p-canon-rf-50mm-f1-8-stm",
+      "p-sandisk-extreme-pro-sdxc-128gb",
+      "p-peak-design-everyday-backpack-20l"
+    ],
+    "createdAt": "2026-11-17T09:00:00.000Z",
+    "updatedAt": "2026-11-27T09:00:00.000Z",
+    "usedGrade": "B",
+    "shutterCount": 41200
+  },
+  {
+    "id": "p-fujifilm-x-t5-used-a",
+    "slug": "fujifilm-x-t5-used-a",
+    "name": "Fujifilm X-T5 (Used, Grade A)",
+    "brandId": "fujifilm",
+    "categoryId": "cameras",
+    "mountId": "fuji-x",
+    "sensor": "aps-c",
+    "condition": "used",
+    "warrantyMonths": 6,
+    "pitch": "Barely used, original box, checked on our bench.",
+    "description": "40MP APS-C with shutter, ISO and exposure-comp dials you can set before switching on.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "sensor": "APS-C",
+      "megapixels": 40.2,
+      "ibis": true,
+      "af": "Subject detection AF",
+      "burst": 15,
+      "video": "6.2K 30p 10-bit, F-Log2",
+      "viewfinder": "3.69M-dot OLED",
+      "cardSlots": "SD UHS-II x2",
+      "battery": "NP-W235",
+      "weatherSealed": true,
+      "weight": 557
+    },
+    "inTheBox": [
+      "Body",
+      "NP-W235 battery",
+      "Strap",
+      "Body cap",
+      "Hot shoe cover"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-fujifilm-xf-33mm-f1-4-r-lm-wr",
+      "p-sandisk-extreme-pro-sdxc-128gb",
+      "p-peak-design-everyday-backpack-20l"
+    ],
+    "createdAt": "2026-10-22T09:00:00.000Z",
+    "updatedAt": "2026-11-25T09:00:00.000Z",
+    "usedGrade": "A",
+    "shutterCount": 3100
+  },
+  {
+    "id": "p-sony-fe-85mm-f1-8-used-c",
+    "slug": "sony-fe-85mm-f1-8-used-c",
+    "name": "Sony FE 85mm F1.8 (Used, Grade C)",
+    "brandId": "sony",
+    "categoryId": "lenses",
+    "mountId": "sony-e",
+    "condition": "used",
+    "warrantyMonths": 3,
+    "pitch": "Cosmetic marks, optically perfect. A shooter's copy.",
+    "description": "The portrait lens we recommend first. Fast, light, honest bokeh for the price.\n\nSold with a GST invoice and two-year manufacturer warranty through the authorised channel. Our service desk in Kochi handles the warranty paperwork for you.",
+    "specs": {
+      "focalLength": "85",
+      "maxAperture": "f/1.8",
+      "elements": "9 elements / 8 groups",
+      "minFocus": 0.8,
+      "stabilisation": false,
+      "filterThread": 67,
+      "weatherSealed": true,
+      "weight": 371
+    },
+    "inTheBox": [
+      "Lens",
+      "Hood",
+      "Caps"
+    ],
+    "showOnHome": false,
+    "featured": false,
+    "isNew": false,
+    "priceOnRequest": false,
+    "status": "published",
+    "media": {
+      "images": []
+    },
+    "pairings": [
+      "p-sony-a7-iv",
+      "p-sony-a7c-ii",
+      "p-sony-fx3"
+    ],
+    "createdAt": "2026-11-15T09:00:00.000Z",
+    "updatedAt": "2026-11-25T09:00:00.000Z",
+    "usedGrade": "C"
+  }
+]

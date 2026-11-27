@@ -1,0 +1,425 @@
+[
+  {
+    "id": "tpl-camera",
+    "fields": [
+      {
+        "key": "sensor",
+        "label": "Sensor",
+        "type": "select",
+        "group": "Imaging",
+        "showInCompare": true,
+        "options": [
+          "Full frame",
+          "APS-C",
+          "Micro Four Thirds",
+          "Medium format"
+        ]
+      },
+      {
+        "key": "megapixels",
+        "label": "Resolution",
+        "type": "number",
+        "group": "Imaging",
+        "showInCompare": true,
+        "unit": "MP"
+      },
+      {
+        "key": "ibis",
+        "label": "In-body stabilisation",
+        "type": "bool",
+        "group": "Imaging",
+        "showInCompare": true
+      },
+      {
+        "key": "af",
+        "label": "Autofocus",
+        "type": "text",
+        "group": "Imaging",
+        "showInCompare": true
+      },
+      {
+        "key": "burst",
+        "label": "Burst",
+        "type": "number",
+        "group": "Imaging",
+        "showInCompare": true,
+        "unit": "fps"
+      },
+      {
+        "key": "video",
+        "label": "Video",
+        "type": "text",
+        "group": "Video",
+        "showInCompare": true
+      },
+      {
+        "key": "viewfinder",
+        "label": "Viewfinder",
+        "type": "text",
+        "group": "Body",
+        "showInCompare": true
+      },
+      {
+        "key": "cardSlots",
+        "label": "Card slots",
+        "type": "text",
+        "group": "Body",
+        "showInCompare": false
+      },
+      {
+        "key": "battery",
+        "label": "Battery",
+        "type": "text",
+        "group": "Body",
+        "showInCompare": false
+      },
+      {
+        "key": "weatherSealed",
+        "label": "Weather sealed",
+        "type": "bool",
+        "group": "Body",
+        "showInCompare": true
+      },
+      {
+        "key": "weight",
+        "label": "Weight (with battery)",
+        "type": "number",
+        "group": "Body",
+        "showInCompare": true,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "tpl-lens",
+    "fields": [
+      {
+        "key": "focalLength",
+        "label": "Focal length",
+        "type": "text",
+        "group": "Optics",
+        "showInCompare": true,
+        "unit": "mm"
+      },
+      {
+        "key": "maxAperture",
+        "label": "Max aperture",
+        "type": "text",
+        "group": "Optics",
+        "showInCompare": true
+      },
+      {
+        "key": "elements",
+        "label": "Construction",
+        "type": "text",
+        "group": "Optics",
+        "showInCompare": false
+      },
+      {
+        "key": "minFocus",
+        "label": "Minimum focus",
+        "type": "number",
+        "group": "Optics",
+        "showInCompare": true,
+        "unit": "m"
+      },
+      {
+        "key": "stabilisation",
+        "label": "Optical stabilisation",
+        "type": "bool",
+        "group": "Optics",
+        "showInCompare": true
+      },
+      {
+        "key": "filterThread",
+        "label": "Filter thread",
+        "type": "number",
+        "group": "Build",
+        "showInCompare": true,
+        "unit": "mm"
+      },
+      {
+        "key": "weatherSealed",
+        "label": "Weather sealed",
+        "type": "bool",
+        "group": "Build",
+        "showInCompare": true
+      },
+      {
+        "key": "weight",
+        "label": "Weight",
+        "type": "number",
+        "group": "Build",
+        "showInCompare": true,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "tpl-lighting",
+    "fields": [
+      {
+        "key": "type",
+        "label": "Type",
+        "type": "select",
+        "group": "Output",
+        "showInCompare": true,
+        "options": [
+          "Flash",
+          "LED"
+        ]
+      },
+      {
+        "key": "power",
+        "label": "Output",
+        "type": "text",
+        "group": "Output",
+        "showInCompare": true
+      },
+      {
+        "key": "colourTemp",
+        "label": "Colour temperature",
+        "type": "text",
+        "group": "Output",
+        "showInCompare": true
+      },
+      {
+        "key": "battery",
+        "label": "Power",
+        "type": "text",
+        "group": "Build",
+        "showInCompare": true
+      },
+      {
+        "key": "mount",
+        "label": "Modifier mount",
+        "type": "text",
+        "group": "Build",
+        "showInCompare": true
+      },
+      {
+        "key": "weight",
+        "label": "Weight",
+        "type": "number",
+        "group": "Build",
+        "showInCompare": true,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "tpl-support",
+    "fields": [
+      {
+        "key": "type",
+        "label": "Type",
+        "type": "text",
+        "group": "General",
+        "showInCompare": true
+      },
+      {
+        "key": "maxHeight",
+        "label": "Max height",
+        "type": "number",
+        "group": "General",
+        "showInCompare": true,
+        "unit": "cm"
+      },
+      {
+        "key": "minHeight",
+        "label": "Min height",
+        "type": "number",
+        "group": "General",
+        "showInCompare": true,
+        "unit": "cm"
+      },
+      {
+        "key": "maxLoad",
+        "label": "Max load",
+        "type": "number",
+        "group": "General",
+        "showInCompare": true,
+        "unit": "kg"
+      },
+      {
+        "key": "material",
+        "label": "Material",
+        "type": "text",
+        "group": "Build",
+        "showInCompare": true
+      },
+      {
+        "key": "weight",
+        "label": "Weight",
+        "type": "number",
+        "group": "Build",
+        "showInCompare": true,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "tpl-audio",
+    "fields": [
+      {
+        "key": "type",
+        "label": "Type",
+        "type": "text",
+        "group": "General",
+        "showInCompare": true
+      },
+      {
+        "key": "pickup",
+        "label": "Pickup pattern",
+        "type": "text",
+        "group": "General",
+        "showInCompare": true
+      },
+      {
+        "key": "range",
+        "label": "Range",
+        "type": "text",
+        "group": "General",
+        "showInCompare": true
+      },
+      {
+        "key": "recording",
+        "label": "Onboard recording",
+        "type": "text",
+        "group": "General",
+        "showInCompare": true
+      },
+      {
+        "key": "battery",
+        "label": "Battery life",
+        "type": "text",
+        "group": "Build",
+        "showInCompare": true
+      },
+      {
+        "key": "weight",
+        "label": "Weight",
+        "type": "number",
+        "group": "Build",
+        "showInCompare": true,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "tpl-storage",
+    "fields": [
+      {
+        "key": "type",
+        "label": "Type",
+        "type": "text",
+        "group": "General",
+        "showInCompare": true
+      },
+      {
+        "key": "capacity",
+        "label": "Capacity",
+        "type": "text",
+        "group": "General",
+        "showInCompare": true
+      },
+      {
+        "key": "speed",
+        "label": "Speed",
+        "type": "text",
+        "group": "General",
+        "showInCompare": true
+      },
+      {
+        "key": "compatibility",
+        "label": "Works with",
+        "type": "text",
+        "group": "General",
+        "showInCompare": false
+      }
+    ]
+  },
+  {
+    "id": "tpl-bag",
+    "fields": [
+      {
+        "key": "capacity",
+        "label": "Capacity",
+        "type": "number",
+        "group": "General",
+        "showInCompare": true,
+        "unit": "L"
+      },
+      {
+        "key": "fits",
+        "label": "Fits",
+        "type": "text",
+        "group": "General",
+        "showInCompare": true
+      },
+      {
+        "key": "laptop",
+        "label": "Laptop sleeve",
+        "type": "text",
+        "group": "General",
+        "showInCompare": true
+      },
+      {
+        "key": "weatherproof",
+        "label": "Weather resistant",
+        "type": "bool",
+        "group": "Build",
+        "showInCompare": true
+      },
+      {
+        "key": "weight",
+        "label": "Weight",
+        "type": "number",
+        "group": "Build",
+        "showInCompare": true,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "tpl-aerial",
+    "fields": [
+      {
+        "key": "type",
+        "label": "Type",
+        "type": "text",
+        "group": "General",
+        "showInCompare": true
+      },
+      {
+        "key": "camera",
+        "label": "Camera / payload",
+        "type": "text",
+        "group": "General",
+        "showInCompare": true
+      },
+      {
+        "key": "runtime",
+        "label": "Flight / run time",
+        "type": "text",
+        "group": "General",
+        "showInCompare": true
+      },
+      {
+        "key": "range",
+        "label": "Range / transmission",
+        "type": "text",
+        "group": "General",
+        "showInCompare": true
+      },
+      {
+        "key": "weight",
+        "label": "Weight",
+        "type": "number",
+        "group": "Build",
+        "showInCompare": true,
+        "unit": "g"
+      }
+    ]
+  }
+]

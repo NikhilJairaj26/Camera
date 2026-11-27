@@ -1,0 +1,32 @@
+[
+  {
+    "id": "sony-e",
+    "name": "Sony E",
+    "brandIds": [
+      "sony",
+      "sigma",
+      "tamron"
+    ]
+  },
+  {
+    "id": "canon-rf",
+    "name": "Canon RF",
+    "brandIds": [
+      "canon"
+    ]
+  },
+  {
+    "id": "nikon-z",
+    "name": "Nikon Z",
+    "brandIds": [
+      "nikon"
+    ]
+  },
+  {
+    "id": "fuji-x",
+    "name": "Fujifilm X",
+    "brandIds": [
+      "fujifilm"
+    ]
+  }
+]
