@@ -128,6 +128,12 @@ html.lenis body {
   overscroll-behavior: contain;
 }
 
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

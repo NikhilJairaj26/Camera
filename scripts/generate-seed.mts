@@ -1192,6 +1192,59 @@ const kits: S.Kit[] = [
 }));
 
 const para = (text: string) => ({ type: "paragraph", content: [{ type: "text", text }] });
+const h2 = (text: string) => ({ type: "heading", attrs: { level: 2 }, content: [{ type: "text", text }] });
+const BODIES: (ReturnType<typeof para>)[][] = [
+  [
+    para("Sensor size changes two things you can see: how much light you collect at a given exposure, and how shallow the focus can go at a given framing. Everything else, from autofocus to colour, depends on the body, not the format."),
+    h2("Where full frame earns its price"),
+    para("Indoor weddings, concerts, temples at dusk. A full-frame sensor gives you about one stop cleaner files at the same shutter speed, which is the difference between ISO 6400 you can deliver and ISO 6400 you have to apologise for."),
+    para("If you love separating a subject from a busy background, full frame also gets you there with lenses that are easier to find and easier to afford."),
+    h2("Where APS-C is the smarter buy"),
+    para("Travel, street, daylight wildlife. APS-C bodies and lenses are smaller and lighter, and the crop factor gives a telephoto lens more reach for free. A Fujifilm X-T5 with a 33mm prime is a kit you will actually carry."),
+    para("Our rule at the counter: if most of your work happens after sunset, go full frame. If most of it happens on your feet, go APS-C and spend the difference on a better lens."),
+  ],
+  [
+    para("This is the kit our own shooters carry to Kerala weddings, chosen after a lot of twelve-hour days in hot halls and dark churches."),
+    h2("Two bodies, always"),
+    para("A card failure or a dead battery during the thali is not a story you want to tell. Two matched bodies also mean one stays on the 24-70 while the other carries the 85 for portraits, so you never change lenses during a ritual."),
+    h2("The lenses"),
+    para("The Sony FE 24-70mm F2.8 GM II covers the ceremony from wide family groups to tight detail. The FE 85mm F1.8 does portraits and candid faces from across the mandapam. That is enough; a third lens mostly stays in the bag."),
+    h2("Light"),
+    para("One Godox AD200 Pro II on a stand, bounced off a wall or ceiling, rescues every reception hall with mixed tube lights. Carry three batteries for the bodies and two for the flash."),
+  ],
+  [
+    para("We rented a Canon RF 100-500mm for three days in Thattekad before deciding whether to stock more of them. Here is what we learned."),
+    h2("It is hand-holdable"),
+    para("At 1.37 kg it balances well on an R5, and the stabiliser genuinely holds 1/125 at 500mm. We shot from a boat and from a forest trail without a monopod."),
+    h2("f/7.1 is fine in daylight, tight at dawn"),
+    para("Morning light under the canopy pushed us to ISO 3200 and above. The R5 handles it, but a smaller-sensor body would struggle. Plan your walks for when the sun clears the trees."),
+    para("Verdict: rent it for a trip first. If you come back with more keepers than you expected, our rent-to-own credit takes the rental off the purchase price within 30 days."),
+  ],
+  [
+    para("Kerala's monsoon does more damage to camera gear than drops do. Fungus inside a lens starts quietly and costs more to fix than most people expect."),
+    h2("Dry storage is not optional"),
+    para("Keep lenses in a dry cabinet at 40 to 50 percent humidity, or at the very least a sealed box with fresh silica gel. Recharge the silica in an oven when the indicator changes colour."),
+    h2("Use the gear"),
+    para("Light and air movement inside a lens discourage fungus. A lens that sits in a bag for the whole monsoon is the one we see on the service bench in October."),
+    para("If you see a faint web or haze when you shine a torch through a lens, bring it in. Early cleaning is cheap; late cleaning sometimes means replacing an element."),
+  ],
+  [
+    para("The Nikon Zf looks like a film camera, but the reason we kept reaching for it is not nostalgia."),
+    h2("Dials are faster"),
+    para("With shutter speed and ISO on dedicated dials, you can set exposure before the camera is even on. When light changes on a street corner, you turn a dial instead of opening a menu."),
+    h2("The monochrome mode"),
+    para("A dedicated switch for black and white makes you see in black and white. The files are clean, and the profile is good enough that several of our customers have stopped converting in post."),
+    para("Pair it with the Z 50mm f/1.8 S and you have a quiet, honest camera that still focuses like a modern Nikon."),
+  ],
+  [
+    para("Viewers forgive soft video. They do not forgive bad sound. If your films feel amateur, the microphone is usually the reason."),
+    h2("Start on the camera"),
+    para("A Rode VideoMic GO II costs under ten thousand rupees and replaces the built-in microphone with something that rejects most of the room. It needs no battery, so it never dies mid-take."),
+    h2("Go wireless for people"),
+    para("For interviews and vlogs, a two-transmitter kit like the DJI Mic 2 puts a microphone a hand's width from the speaker's mouth. The 32-bit float recording means you cannot clip, even if someone laughs into it."),
+    para("Spend on sound before you spend on another lens. You will hear the difference in the first edit."),
+  ],
+];
 const journal: S.JournalPost[] = [
   [
     "Full frame or APS-C: what you actually gain",
@@ -1231,7 +1284,7 @@ const journal: S.JournalPost[] = [
   cover: { id: `m-journal-${i + 1}`, url: "", alt: `Cover image for ${title}` },
   body: {
     type: "doc",
-    content: [para(excerpt as string), para("Full article copy to be written with the store team.")],
+    content: BODIES[i],
   },
   productIds: (slugs as string[]).map(pid),
   publishedAt: at((i * 11 + 3) * D),

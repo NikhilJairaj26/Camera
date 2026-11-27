@@ -3,10 +3,9 @@ import { expect, test } from "@playwright/test";
 test.describe("M1 foundation", () => {
   test("pages render without console errors", async ({ page }) => {
     const errors: string[] = [];
-    // shortcut: 404 prefetches of routes later milestones build are ignored; made strict again in M6
-    page.on("console", (m) => m.type() === "error" && !m.text().includes("404") && errors.push(m.text()));
+    page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
     page.on("pageerror", (e) => errors.push(e.message));
-    for (const path of ["/", "/styleguide"]) {
+    for (const path of ["/", "/styleguide", "/journal", "/about", "/shoot/wedding", "/brands/sony"]) {
       await page.goto(path);
       await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     }
@@ -74,4 +73,16 @@ test("mobile menu lists categories", async ({ page, isMobile }) => {
   await page.goto("/");
   await page.getByRole("button", { name: "Open menu" }).click();
   await expect(page.getByRole("banner").getByRole("link", { name: /Drones & Gimbals/ })).toBeVisible();
+});
+
+test("unknown routes show the out-of-focus 404", async ({ page }) => {
+  const res = await page.goto("/no-such-page");
+  expect(res?.status()).toBe(404);
+  await expect(page.getByRole("heading", { level: 1, name: "Out of focus." })).toBeVisible();
+});
+
+test("quote request from a product lands prefilled", async ({ page }) => {
+  await page.goto("/contact?topic=quote&product=sony-a7-iv");
+  await expect(page.getByRole("radio", { name: "Price quote" })).toBeChecked();
+  await expect(page.getByRole("textbox", { name: "Message" })).toHaveValue(/Sony A7 IV/);
 });

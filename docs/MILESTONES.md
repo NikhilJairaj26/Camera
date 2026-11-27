@@ -29,7 +29,7 @@ Rule: one milestone per Claude Code session. Each ends with: `npm run build` pas
 - [x] Cart drawer + page, Checkout (mock payment + confirmation), Account (mock login), Rentals, Used, Trade-in flow
 
 ## M6 Content
-- [ ] Journal list + article, About, Contact/Service, Shoot pages, Brands, Out-of-focus 404
+- [x] Journal list + article, About, Contact/Service, Shoot pages, Brands, Out-of-focus 404
 
 ## M7 Admin UI (mock-persisted)
 - [ ] `npx shadcn@latest init` with components alias `@/components/admin/ui` (scope shadcn styles to `/admin` so storefront stays custom)
@@ -53,3 +53,4 @@ Rule: one milestone per Claude Code session. Each ends with: `npm run build` pas
 - 2026-11-28 — M4 — Compare (paper, grouped rows, highlight differences, sticky header, share link), Kit Builder (mount-filtered lenses with adapter notes, PriceFlip total, motion layout stack, quote/cart/save), Mount Finder, Cmd/Ctrl+K Fuse search with recents.
 - 2026-11-28 — M5 — Cart drawer + page (coupon DEMO5, GST breakdown), checkout (RHF + zod, Indian states, PIN, pickup, mock Razorpay, confirmation), mock account (password demo), rentals + booking, used, trade-in estimate. Storefront submissions land in the admin store for the M7 inbox.
   Next: M6 content pages, M7 admin CMS, M8 polish + DEMO_SCRIPT.
+- 2026-11-28 — M6 — Journal (real article copy, typographic covers, Tiptap renderer), About with credits, Contact/quote/service form (prefilled from product/kit), shoot pages, brands, out-of-focus 404. Smoke test strict again (no 404s anywhere).

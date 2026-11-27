@@ -25,6 +25,7 @@ test("mount finder lists native and adapted lenses", async ({ page }) => {
 test("search opens with Ctrl+K and navigates", async ({ page, isMobile }) => {
   test.skip(isMobile, "keyboard shortcut is desktop");
   await page.goto("/styleguide");
+  await page.waitForLoadState("networkidle"); // shortcut listener attaches on hydration
   await page.keyboard.press("Control+k");
   const input = page.getByRole("searchbox", { name: /Search products/ });
   await input.fill("z6");
