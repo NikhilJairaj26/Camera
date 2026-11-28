@@ -46,6 +46,56 @@ Rule: one milestone per Claude Code session. Each ends with: `npm run build` pas
 - [x] Credits page for CC-BY assets
 - [x] Production deploy; write `DEMO_SCRIPT.md` (2-minute click path for the client meeting)
 
+---
+
+# Phase 2 — real backend
+
+Same rules as Phase 1 (one milestone per session, build + tests green, log entry, commit + push). The UI keeps talking to `src/lib/repo` only; `REPO=mock|db` picks the implementation, so the Phase 1 demo keeps working until the db is switched on. Accounts and env vars: `docs/SETUP_PHASE2.md`.
+
+## P2-M1 Database: Neon Postgres + Drizzle
+- [ ] Drizzle + `@neondatabase/serverless` (HTTP driver); `drizzle.config.ts`; `src/lib/db/schema.ts` with a table for every DATA_MODEL entity (relational keys and filters as columns, nested shapes as typed `jsonb`, statuses as enums, display order kept)
+- [ ] Generated SQL migrations in `drizzle/`, plus a trigger that writes `price_history` on every price insert/change (so no code path can skip it)
+- [ ] Seed script `npm run db:seed` loads `src/mock` (dates shifted to "now") into the db, idempotent
+- [ ] Shared repo core: mock and db implementations run the same query code over a loaded snapshot; db snapshot read inside `'use cache'` with `cacheTag`s ready for P2-M3
+- [ ] `PriceRepo.update` / `bulkUpdate` implemented on the db (stamps `verifiedAt`, source; history via trigger)
+- [ ] `REPO=mock|db` switch in `src/lib/repo/index.ts`; mock stays the default
+- [ ] Parity test on an in-memory Postgres (PGlite): migrations apply, seed loads, every read method returns the same data as the mock, a price change writes history
+- [ ] Run migrations + seed against Neon (needs `DATABASE_URL`), deploy a preview with `REPO=db`, smoke tests green
+
+## P2-M2 Admin auth
+- [ ] `users` with password hashes (argon2id) + `sessions` table; seed the owner from env (`ADMIN_EMAIL`, `ADMIN_PASSWORD`)
+- [ ] Login / logout server actions, HTTP-only secure session cookie, rotation on login, 30-day sliding expiry
+- [ ] `proxy.ts` (Next 16 middleware) guards `/admin/**`; role checks in every server action (owner, staff = no price edits, editor = journal only)
+- [ ] Replace the mock login and "View as" switch; users page creates/edits real users (owner only)
+- [ ] Tests: anonymous redirect, each role's allowed and forbidden actions
+
+## P2-M3 Admin writes to the db
+- [ ] Server actions for products, variants, taxonomy, spec templates, home builder, kits, journal, settings; zod-validated input, role-checked
+- [ ] `revalidateTag` per product / category / home / settings so the storefront updates without a redeploy
+- [ ] Prices grid writes through `PriceRepo` (stamps verified, history); bulk % and CSV import keep the diff preview (flag > 15% jumps) and apply in one statement
+- [ ] Price history sheet reads the db; "Mark all verified"
+- [ ] Remove the client-side admin store merge from the storefront (data now comes from the db); keep the Phase 1 demo mode behind `REPO=mock`
+
+## P2-M4 Media on Vercel Blob
+- [ ] Upload route (owner/staff) with signed client uploads; size and type limits
+- [ ] `sharp` processing: AVIF + WebP sizes, dimensions and blur placeholder stored on the `MediaRef`
+- [ ] 360 sets (ordered frames) and `.glb` (size cap 3 MB, Draco expected) as media types; ProductViewer reads the product's model
+- [ ] Media library: search, alt text editor (required), credits for CC assets, delete only when unused
+
+## P2-M5 Commerce
+- [ ] Cart persisted server-side per session; stock checked at checkout
+- [ ] Razorpay (test mode): create order server-side, Checkout.js, verify the signature server-side, webhook for `payment.captured`; idempotent order creation
+- [ ] Orders, quotes, rentals, trade-ins written to the db from the storefront forms; admin inbox reads and updates them
+- [ ] WhatsApp reply links in the inbox; email notifications left as a `TODO(owner)` hook (provider to be chosen)
+- [ ] Order confirmation page and account order history from the db
+
+## P2-M6 Hardening
+- [ ] Rate limits on login, forms and checkout (per IP + per session)
+- [ ] zod on every server action and route handler; consistent error results
+- [ ] Playwright e2e against `REPO=db` (seeded test database), including checkout in Razorpay test mode
+- [ ] Lighthouse budget re-checked with real data; DB query count per page reviewed
+- [ ] Backups / branch strategy on Neon documented; `noindex` lifted only when the client signs off
+
 ## Log
 <!-- YYYY-MM-DD — Mx — what was done / what's next (3 lines max) -->
 - 2026-11-28 — M2 — HeroSequence (procedural exploded-camera line drawing marked TEMP; auto-switches to Blender frames via src/mock/hero-manifest.json), ProductSchematic line drawings instead of photo placeholders, all 8 home sections driven by HomeSection data with live admin overrides.
