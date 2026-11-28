@@ -4,7 +4,8 @@ No AI-generated images, ever. Real photos and real renders only. Every third-par
 
 ## Folders
 ```
-public/renders/hero/        frame_0001.avif ... + .webp, /960/ mobile set, poster.avif
+public/renders/hero/        frame_0001.webp ..., /960/ mobile set, poster.webp, labels.json (built by `npm run frames`)
+blender/                    hero_camera.blend (source scene), render_gpu.py, export_labels.py, labels_<n>.json
 public/renders/categories/  one render per category for mega menu
 public/models/              *.glb (Draco), max 3 MB each
 public/images/products/     product photos (placeholder until client supplies)

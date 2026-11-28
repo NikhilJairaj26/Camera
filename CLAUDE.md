@@ -35,7 +35,8 @@ src/components/three       ProductViewer (R3F) — dynamic import, ssr:false
 src/lib/repo               Repository interfaces + mock implementation (Phase 2: db impl)
 src/lib/data               zod schemas + types
 src/mock                   seed JSON (products, brands, mounts, kits, journal, orders...)
-public/renders/hero        hero image sequence (frame_0001.avif ...)
+public/renders/hero        hero image sequence (frame_0001.webp ..., labels.json)
+blender/                   hero source scene + render/label scripts (see docs/RENDER_BRIEF.md)
 public/models              .glb files
 scripts/                   frame conversion, seed generation
 ```

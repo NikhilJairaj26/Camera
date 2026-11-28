@@ -4,7 +4,15 @@ import { ScrollTrigger, useGSAP } from "@/lib/gsap";
 import { prefersReducedMotion } from "@/lib/motion";
 import { useAdmin } from "@/lib/store/admin";
 
-export type HeroManifest = { frames: number; pattern: string; sizes: number[]; formats: string[] };
+export type HeroManifest = {
+  frames: number;
+  pattern: string;
+  sizes: number[];
+  formats: string[];
+  labels?: string;
+  poster?: string;
+  labelWindow?: [number, number, number, number];
+};
 export type HeroCopy = { eyebrow: string; headline: string; sub: string };
 
 const clamp = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
@@ -28,6 +36,30 @@ const PARTS: Part[] = [
 ];
 const LABELLED = PARTS.filter((p) => p.label);
 
+// Labels for the Blender render. Anchor keys match labels.json (exported from blender/hero_camera.blend).
+const RENDER_LABELS: { key: string; name: string; spec: string; up: boolean; mobile: boolean }[] = [
+  { key: "lens", name: "Optical block", spec: "Coated glass, machined barrel", up: true, mobile: true },
+  {
+    key: "elements",
+    name: "6 lens elements",
+    spec: "Low-dispersion, multi-coated",
+    up: false,
+    mobile: false,
+  },
+  { key: "aperture", name: "9-blade iris", spec: "Rounded blades, smooth bokeh", up: true, mobile: false },
+  {
+    key: "shutter",
+    name: "Focal-plane shutter",
+    spec: "Twin metal curtains, 1/4000 s",
+    up: true,
+    mobile: true,
+  },
+  { key: "sensor", name: "Image sensor", spec: "Full-frame, back-illuminated", up: false, mobile: true },
+  { key: "board", name: "Image processor", spec: "Main logic board", up: true, mobile: false },
+  { key: "top", name: "Top plate", spec: "Rangefinder, dials, release", up: false, mobile: false },
+  { key: "battery", name: "Power", spec: "Battery and card bay", up: false, mobile: false },
+];
+
 export function HeroSequence({ copy: base, manifest }: { copy: HeroCopy; manifest: HeroManifest | null }) {
   const root = useRef<HTMLElement>(null);
   const edited = useAdmin((s) => s.homeSections?.find((h) => h.type === "hero")?.config) as
@@ -40,6 +72,10 @@ export function HeroSequence({ copy: base, manifest }: { copy: HeroCopy; manifes
       const canvas = section.querySelector("canvas")!;
       const ctx = canvas.getContext("2d")!;
       const labels = [...section.querySelectorAll<HTMLElement>("[data-label]")];
+      const rlabels = [...section.querySelectorAll<HTMLElement>("[data-rlabel]")];
+      const LW = manifest?.labelWindow ?? [0.48, 0.56, 0.68, 0.74];
+      let anchors: Record<string, [number, number]>[] | null = null;
+      let rlabelW: number[] = [];
       const copyEl = section.querySelector<HTMLElement>("[data-copy]")!;
       const cue = section.querySelector<HTMLElement>("[data-cue]")!;
       const css = getComputedStyle(document.documentElement);
@@ -59,6 +95,7 @@ export function HeroSequence({ copy: base, manifest }: { copy: HeroCopy; manifes
         canvas.height = Math.round(H * dpr);
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
         labelW = labels.map((l) => l.offsetWidth); // measured on resize only, never per frame
+        rlabelW = rlabels.map((l) => l.offsetWidth);
         draw(last);
       };
 
@@ -80,10 +117,23 @@ export function HeroSequence({ copy: base, manifest }: { copy: HeroCopy; manifes
             })
             .catch(() => {});
         };
-        for (let i = 0; i < Math.min(20, manifest.frames); i++) load(i);
-        window.setTimeout(() => {
-          for (let i = 20; i < manifest.frames; i++) load(i);
-        }, 400);
+        if (prefersReducedMotion()) {
+          load(Math.round(((LW[1] + LW[2]) / 2) * (manifest.frames - 1)));
+        } else {
+          for (let i = 0; i < Math.min(20, manifest.frames); i++) load(i);
+          window.setTimeout(() => {
+            for (let i = 20; i < manifest.frames; i++) load(i);
+          }, 400);
+        }
+        if (manifest.labels) {
+          fetch(`/renders/hero/${manifest.labels}`)
+            .then((r) => r.json())
+            .then((j: { data: Record<string, [number, number]>[] }) => {
+              anchors = j.data;
+              draw(last);
+            })
+            .catch(() => {});
+        }
       }
       const drawFrame = (p: number) => {
         const n = Math.round(p * (frames.length - 1));
@@ -92,10 +142,62 @@ export function HeroSequence({ copy: base, manifest }: { copy: HeroCopy; manifes
         ctx.fillStyle = INK;
         ctx.fillRect(0, 0, W, H);
         if (!img) return;
-        const s = Math.max(W / img.naturalWidth, H / img.naturalHeight);
+        const portrait = W / H < 1;
+        let s = Math.max(W / img.naturalWidth, H / img.naturalHeight);
+        // zoom out while exploded so the whole spread fits; tighter when assembled
+        const out = ease(clamp((p - 0.2) / 0.25)) * (1 - ease(clamp((p - 0.72) / 0.13)));
+        if (portrait) {
+          s = (W / img.naturalWidth) * lerp(1.9, 1.05, out);
+        } else {
+          const contain = Math.min(W / img.naturalWidth, H / img.naturalHeight) * 1.02;
+          s = lerp(s, Math.min(s, contain), out);
+        }
         const w = img.naturalWidth * s;
         const h = img.naturalHeight * s;
-        ctx.drawImage(img, (W - w) / 2, (H - h) / 2, w, h);
+        // desktop: slide the assembled camera right while the headline is on screen
+        const shift = !portrait && W >= 1024 ? W * 0.14 * (1 - ease(clamp(p / 0.18))) : 0;
+        const x0 = (W - w) / 2 + shift;
+        const y0 = portrait ? H * 0.42 - h / 2 : (H - h) / 2;
+        ctx.drawImage(img, x0, y0, w, h);
+        drawRenderLabels(p, x0, y0, w, h);
+      };
+
+      // leader lines on canvas + HTML labels, tracking the 3D anchors exported from Blender
+      const drawRenderLabels = (p: number, x0: number, y0: number, w: number, h: number) => {
+        const [a, b, c, d] = LW;
+        const lv = p < a || p > d ? 0 : p < b ? (p - a) / (b - a) : p > c ? 1 - (p - c) / (d - c) : 1;
+        const mobile = W < 768;
+        const L = mobile ? 34 : 56;
+        rlabels.forEach((el, i) => {
+          const spec = RENDER_LABELS[i];
+          const pt =
+            anchors?.[Math.min(anchors.length - 1, Math.round(p * (anchors.length - 1)))]?.[spec.key];
+          if (!lv || !pt || (mobile && !spec.mobile)) {
+            el.style.opacity = "0";
+            return;
+          }
+          const ax = x0 + pt[0] * w;
+          const ay = y0 + pt[1] * h;
+          const ly = spec.up ? ay - L : ay + L;
+          ctx.save();
+          ctx.globalAlpha = lv;
+          ctx.strokeStyle = BONE;
+          ctx.fillStyle = INK;
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.arc(ax, ay, 3.5, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.globalAlpha = lv * 0.5;
+          ctx.beginPath();
+          ctx.moveTo(ax, spec.up ? ay - 5 : ay + 5);
+          ctx.lineTo(ax, ly);
+          ctx.stroke();
+          ctx.restore();
+          const lx = clamp(ax + 8, 12, W - (rlabelW[i] ?? 0) - 12);
+          el.style.opacity = String(lv);
+          el.style.transform = `translate(${lx}px, ${ly}px) translateY(${spec.up ? "-100%" : "0"})`;
+        });
       };
 
       // ---- procedural mode (TEMP until renders land) -----------------------------
@@ -267,7 +369,7 @@ export function HeroSequence({ copy: base, manifest }: { copy: HeroCopy; manifes
 
       const draw = (p: number) => {
         last = p;
-        if (manifest && frames[0]) drawFrame(p);
+        if (manifest && frames.some(Boolean)) drawFrame(p);
         else drawProcedural(p);
         copyEl.style.opacity = String(1 - clamp((p - 0.06) / 0.08));
         copyEl.style.transform = `translateY(${-clamp((p - 0.06) / 0.08) * 24}px)`;
@@ -280,6 +382,19 @@ export function HeroSequence({ copy: base, manifest }: { copy: HeroCopy; manifes
 
       if (prefersReducedMotion()) {
         // still poster: exploded view with labels, copy visible
+        if (manifest) {
+          const mid = (LW[1] + LW[2]) / 2;
+          last = mid;
+          const show = () => {
+            if (frames.some(Boolean)) {
+              drawFrame(mid);
+              copyEl.style.opacity = "1";
+              copyEl.style.transform = "none";
+            } else window.setTimeout(show, 120);
+          };
+          show();
+          return () => ro.disconnect();
+        }
         drawProcedural(0.5);
         copyEl.style.opacity = "1";
         return () => ro.disconnect();
@@ -301,15 +416,29 @@ export function HeroSequence({ copy: base, manifest }: { copy: HeroCopy; manifes
       <div className="sticky top-0 h-dvh overflow-hidden">
         <canvas aria-hidden className="absolute inset-0 size-full" />
         <div aria-hidden className="pointer-events-none absolute inset-0">
-          {LABELLED.map((p, i) => (
-            <span
-              key={p.key}
-              data-label
-              className={`absolute top-0 left-0 font-mono text-[0.6875rem] tracking-[0.08em] whitespace-nowrap text-bone uppercase opacity-0 ${[0, 2, 5].includes(i) ? "" : "hidden md:block"}`}
-            >
-              {p.label}
-            </span>
-          ))}
+          {manifest &&
+            RENDER_LABELS.map((l) => (
+              <span
+                key={l.key}
+                data-rlabel
+                className="absolute top-0 left-0 flex flex-col gap-0.5 bg-ink/80 px-2 py-1.5 whitespace-nowrap opacity-0"
+              >
+                <span className="font-mono text-[0.6875rem] tracking-[0.08em] text-bone uppercase">
+                  {l.name}
+                </span>
+                <span className="hidden text-xs text-steel md:block">{l.spec}</span>
+              </span>
+            ))}
+          {!manifest &&
+            LABELLED.map((p, i) => (
+              <span
+                key={p.key}
+                data-label
+                className={`absolute top-0 left-0 font-mono text-[0.6875rem] tracking-[0.08em] whitespace-nowrap text-bone uppercase opacity-0 ${[0, 2, 5].includes(i) ? "" : "hidden md:block"}`}
+              >
+                {p.label}
+              </span>
+            ))}
         </div>
 
         <div data-copy className="container-grid relative flex h-full flex-col justify-end pb-24 md:pb-28">

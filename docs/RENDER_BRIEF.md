@@ -1,30 +1,32 @@
-# Hero render brief (Blender) — for Nikhil, not Claude Code
+# Hero render (Blender) — how it is made and how to re-render
 
-Goal: a photoreal pre-rendered sequence of a generic mirrorless camera that rotates in, explodes into parts, reassembles, turns its lens to the viewer, opens the aperture and dollies through the glass.
+The hero is a real Blender render: the FED rangefinder (CC BY 4.0, Sketchfab, credited in `src/mock/credits.json`) with new materials and modelled internals: chassis plate, focal-plane shutter (two curtains of slats, fires at frame 118), sensor package with bond pads, main logic board and top board with components, gold flex cable that stretches with the explode, battery and card bay, 6 lathe-turned glass elements with spacers, and a 9-blade iris.
 
-## Model
-- Generic unbranded mirrorless body + standard zoom (Sketchfab CC0/CC-BY or BlenderKit). Remove/replace any logos with a plain engraved "APERTURE & CO." or nothing.
-- Needs separable parts: body shell, top plate, grip, sensor block, shutter unit, mount ring, lens barrel, 8–12 glass elements, aperture blades (model a 9-blade iris if absent: simple curved plates rotated around centre).
-- Name objects clearly (`body_shell`, `sensor`, `shutter`, `mount`, `lens_el_01`...). Export the same model as `.glb` for the product viewer too.
-
-## Scene
-- Cycles, 1920x1080, 24 fps, 200 frames (~8.3 s). Denoise on. Motion blur light.
-- Black seamless backdrop (#0B0B0C), one large key softbox top-left, two strip rims, subtle floor reflection. HDRI from Poly Haven ("studio_small_09" or similar) at low strength for reflections.
-- Materials: matte black polycarbonate with fine texture, anodised metal mount, coated glass with slight green/purple reflection.
-
-## Animation timeline (frames)
-| Frames | Action |
+## Files (`blender/`)
+| File | Purpose |
 | --- | --- |
-| 1–60 | Camera rotates in from 3/4 back view to 3/4 front, slow push-in |
-| 61–130 | Exploded view: parts separate along optical axis + top plate lifts; hold 20 frames (labels are HTML, not rendered) |
-| 131–160 | Reassemble while rotating so lens faces viewer |
-| 161–185 | Aperture blades open from f/16 to f/1.4 |
-| 186–200 | Camera dollies into the lens, frame goes to near-white (transition into site) |
+| `hero_camera.blend` | The scene. Groups are empties named `G_*` (lens_front, elem0..5, aperture, shutter, sensor, board, top, bottom, shell...). Camera `HeroCam` tracks `cam_target`. Label anchors are `anchor_*` empties parented to their groups |
+| `build_scene.py` | Rebuilds the .blend from the source FBX (reference; you normally edit the .blend directly) |
+| `render_gpu.py` | Final GPU render of all 200 frames to `blender/renders/raw/` (gitignored) |
+| `export_labels.py` | Writes per-frame label anchor positions (`labels_200.json`, `labels_100.json`) |
 
-## Export
-1. Render PNG sequence to `renders/raw/frame_####.png`.
-2. Convert (script provided in repo `scripts/convert-frames.mjs`, uses sharp): AVIF q50 + WebP q70 at 1920w and 960w, to `public/renders/hero/` and `public/renders/hero/960/`.
-3. Export `poster.avif` from frame 1 (< 150 KB).
-4. Target 60–90 KB per frame (1920w AVIF).
+## Timeline (200 frames, 24 fps)
+1–40 rotate in, assembled · 40–110 explode (staggered) · 110–140 hold, shutter fires 118–127 · 140–175 reassemble · 175–200 dive into the lens.
 
-Until this is ready, the site uses a TEMP placeholder sequence; swapping is just replacing files (frame count read from `public/renders/hero/manifest.json`).
+## Final render (on a PC with a GPU)
+```powershell
+cd D:\Projects\camera-store
+blender -b blender/hero_camera.blend -P blender/render_gpu.py -f 120   # test one frame first
+blender -b blender/hero_camera.blend -P blender/render_gpu.py          # all 200 frames
+npm run frames -- blender/renders/raw                                  # webp sets + labels + manifest
+```
+- For 1440p / Retina desktops: set 2560x1440 in `render_gpu.py` and run `npm run frames -- blender/renders/raw --width 2560`.
+- `--sat 0` gives pure black and white, `--sat 1` full colour (default 0.55, muted darkroom look).
+- `--step 2` uses every second frame (lighter page).
+
+## After changing camera moves or explode distances
+```powershell
+blender -b blender/hero_camera.blend -P blender/export_labels.py -- 1 labels_200.json
+blender -b blender/hero_camera.blend -P blender/export_labels.py -- 2 labels_100.json
+```
+Then re-render and re-run `npm run frames`. Label copy lives in `RENDER_LABELS` in `src/components/motion/HeroSequence.tsx`; label timing is `labelWindow` in `src/mock/hero-manifest.json`.

@@ -29,3 +29,4 @@ Append new decisions at the bottom: `YYYY-MM-DD — decision — reason`.
 - 2026-11-28 — shadcn tokens live under `.admin` in globals.css instead of a separate stylesheet — one Tailwind entry, storefront untouched.
 - 2026-11-28 — Storefront submissions (orders, quotes, rentals, trade-ins) write to the persisted admin store so the CMS inbox shows them during the demo.
 - 2026-11-28 — Admin "View as" role switch demonstrates permissions (staff: no price edits; editor: journal only) without real auth.
+- 2026-11-28 — Hero = real Blender render of the FED rangefinder (CC-BY, Sketchfab) with modelled internals (boards, shutter, sensor, 6 elements, 9-blade iris), not the procedural TEMP drawing. Labels follow 3D anchors exported per frame. Source scene in `blender/`; preview render committed, final 200-frame GPU render to replace it. — Matches the client reference (Fujifilm-style exploded view) without AI imagery.

@@ -71,7 +71,17 @@ export interface ContentRepo {
   listShotOn(): Promise<ShotOn[]>;
   listQA(categoryId: string): Promise<QA[]>;
   /** Hero image-sequence manifest, or null while the TEMP procedural sequence is used. */
-  getHeroManifest(): Promise<{ frames: number; pattern: string; sizes: number[]; formats: string[] } | null>;
+  getHeroManifest(): Promise<{
+    frames: number;
+    pattern: string;
+    sizes: number[];
+    formats: string[];
+    /** per-frame label anchor positions (exported from Blender), relative to /renders/hero/ */
+    labels?: string;
+    poster?: string;
+    /** label visibility as scroll progress: fade in a..b, hold b..c, fade out c..d */
+    labelWindow?: [number, number, number, number];
+  } | null>;
 }
 
 export interface CommerceRepo {
