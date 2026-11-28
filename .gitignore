@@ -50,3 +50,4 @@ next-env.d.ts
 /screenshots/
 /blender/renders/
 /blender/*.backup.blend
+/blender/*.blend1
