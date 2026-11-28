@@ -1586,6 +1586,12 @@ const credits: S.Credit[] = [
     url: "https://fonts.google.com/specimen/JetBrains+Mono",
     license: "OFL 1.1",
   },
+  {
+    asset: "Old Soviet camera FED (3D model, modified: new materials, internal parts, animation)",
+    author: "AlexKoval (sketchfab.com/AlexKoval)",
+    url: "https://sketchfab.com/3d-models/old-soviet-camera-fed-fc19231816724c5ab83c2d0a4f7a507f",
+    license: "CC BY 4.0",
+  },
 ];
 
 // ---------------------------------------------------------------- validate + write
