@@ -58,7 +58,7 @@ export interface PriceRepo {
   getPrice(variantId: string): Promise<Price | null>;
   history(variantId: string): Promise<PriceHistory[]>;
   update(variantId: string, patch: Partial<Omit<Price, "variantId">>): Promise<Price>;
-  bulkUpdate(rows: { variantId: string; price: number; mrp?: number }[]): Promise<Price[]>;
+  bulkUpdate(rows: { variantId: string; price: number; mrp?: number }[], source?: Price["source"]): Promise<Price[]>;
 }
 
 export interface ContentRepo {

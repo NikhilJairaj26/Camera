@@ -1,4 +1,6 @@
+import { dbRepo } from "./db";
 import { mockRepo } from "./mock";
 
 export type * from "./types";
-export const repo = mockRepo; // Phase 2: dbRepo
+// REPO=db reads Postgres (docs/SETUP_PHASE2.md); anything else keeps the Phase 1 seed data.
+export const repo = process.env.REPO === "db" ? dbRepo : mockRepo;

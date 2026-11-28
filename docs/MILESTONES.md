@@ -53,13 +53,13 @@ Rule: one milestone per Claude Code session. Each ends with: `npm run build` pas
 Same rules as Phase 1 (one milestone per session, build + tests green, log entry, commit + push). The UI keeps talking to `src/lib/repo` only; `REPO=mock|db` picks the implementation, so the Phase 1 demo keeps working until the db is switched on. Accounts and env vars: `docs/SETUP_PHASE2.md`.
 
 ## P2-M1 Database: Neon Postgres + Drizzle
-- [ ] Drizzle + `@neondatabase/serverless` (HTTP driver); `drizzle.config.ts`; `src/lib/db/schema.ts` with a table for every DATA_MODEL entity (relational keys and filters as columns, nested shapes as typed `jsonb`, statuses as enums, display order kept)
-- [ ] Generated SQL migrations in `drizzle/`, plus a trigger that writes `price_history` on every price insert/change (so no code path can skip it)
-- [ ] Seed script `npm run db:seed` loads `src/mock` (dates shifted to "now") into the db, idempotent
-- [ ] Shared repo core: mock and db implementations run the same query code over a loaded snapshot; db snapshot read inside `'use cache'` with `cacheTag`s ready for P2-M3
-- [ ] `PriceRepo.update` / `bulkUpdate` implemented on the db (stamps `verifiedAt`, source; history via trigger)
-- [ ] `REPO=mock|db` switch in `src/lib/repo/index.ts`; mock stays the default
-- [ ] Parity test on an in-memory Postgres (PGlite): migrations apply, seed loads, every read method returns the same data as the mock, a price change writes history
+- [x] Drizzle + `@neondatabase/serverless` (HTTP driver); `drizzle.config.ts`; `src/lib/db/schema.ts` with a table for every DATA_MODEL entity (relational keys and filters as columns, nested shapes as typed `jsonb`, statuses as enums, display order kept)
+- [x] Generated SQL migrations in `drizzle/`, plus a trigger that writes `price_history` on every price insert/change (so no code path can skip it)
+- [x] Seed script `npm run db:seed` loads `src/mock` (dates shifted to "now") into the db, idempotent
+- [x] Shared repo core: mock and db implementations run the same query code over a loaded snapshot; db snapshot read inside `'use cache'` with `cacheTag`s ready for P2-M3
+- [x] `PriceRepo.update` / `bulkUpdate` implemented on the db (stamps `verifiedAt`, source; history via trigger)
+- [x] `REPO=mock|db` switch in `src/lib/repo/index.ts`; mock stays the default
+- [x] Parity test on an in-memory Postgres (PGlite): migrations apply, seed loads, every read method returns the same data as the mock, a price change writes history
 - [ ] Run migrations + seed against Neon (needs `DATABASE_URL`), deploy a preview with `REPO=db`, smoke tests green
 
 ## P2-M2 Admin auth
