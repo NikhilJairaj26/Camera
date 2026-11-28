@@ -37,7 +37,8 @@ const PARTS: Part[] = [
 const LABELLED = PARTS.filter((p) => p.label);
 
 // Labels for the Blender render. Anchor keys match labels.json (exported from blender/hero_camera.blend).
-const RENDER_LABELS: { key: string; name: string; spec: string; up: boolean; mobile: boolean }[] = [
+// lift: leader length multiplier, to keep neighbouring label boxes apart
+const RENDER_LABELS: { key: string; name: string; spec: string; up: boolean; mobile: boolean; lift?: number }[] = [
   { key: "lens", name: "Optical block", spec: "Coated glass, machined barrel", up: true, mobile: true },
   {
     key: "elements",
@@ -55,7 +56,7 @@ const RENDER_LABELS: { key: string; name: string; spec: string; up: boolean; mob
     mobile: true,
   },
   { key: "sensor", name: "Image sensor", spec: "Full-frame, back-illuminated", up: false, mobile: true },
-  { key: "board", name: "Image processor", spec: "Main logic board", up: true, mobile: false },
+  { key: "board", name: "Image processor", spec: "Main logic board", up: true, mobile: false, lift: 2 },
   { key: "top", name: "Top plate", spec: "Rangefinder, dials, release", up: false, mobile: false },
   { key: "battery", name: "Power", spec: "Battery and card bay", up: false, mobile: false },
 ];
@@ -178,7 +179,7 @@ export function HeroSequence({ copy: base, manifest }: { copy: HeroCopy; manifes
           }
           const ax = x0 + pt[0] * w;
           const ay = y0 + pt[1] * h;
-          const ly = spec.up ? ay - L : ay + L;
+          const ly = spec.up ? ay - L * (spec.lift ?? 1) : ay + L * (spec.lift ?? 1);
           ctx.save();
           ctx.globalAlpha = lv;
           ctx.strokeStyle = BONE;

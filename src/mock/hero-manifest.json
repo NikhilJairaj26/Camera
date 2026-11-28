@@ -2,7 +2,7 @@
   "frames": 100,
   "pattern": "frame_{n4}",
   "sizes": [
-    1920,
+    2560,
     960
   ],
   "formats": [
