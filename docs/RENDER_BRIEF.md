@@ -2,6 +2,9 @@
 
 The hero is a real Blender render: the FED rangefinder (CC BY 4.0, Sketchfab, credited in `src/mock/credits.json`) with new materials and modelled internals: chassis plate, focal-plane shutter (two curtains of slats, fires at frame 118), sensor package with bond pads, main logic board and top board with components, gold flex cable that stretches with the explode, battery and card bay, 6 lathe-turned glass elements with spacers, and a 9-blade iris.
 
+Iris: blades (`iris_blade0..8`) pivot on pins at r=0.355 inside `aperture_ring` and only swing inward; verified to stay within r=0.37 at every frame (barrel outer radius 0.425), open hole 0.27, stopped down 0.155. Don't increase the stop-down angle past about -20 degrees or the blade ends show at the rim.
+Shutter: 5+5 slats (`curtain1_slat*`, `curtain2_slat*`) fold into stacks inside `shutter_housing` (scaled taller); curtain 1 drops at frame 118, curtain 2 unfolds over the window by 128, both reset by 148.
+
 ## Files (`blender/`)
 | File | Purpose |
 | --- | --- |
