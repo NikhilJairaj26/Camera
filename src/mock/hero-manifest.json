@@ -1,9 +1,19 @@
 {
   "frames": 100,
   "pattern": "frame_{n4}",
-  "sizes": [1280, 960],
-  "formats": ["webp"],
+  "sizes": [
+    1920,
+    960
+  ],
+  "formats": [
+    "webp"
+  ],
   "labels": "labels.json",
   "poster": "poster.webp",
-  "labelWindow": [0.48, 0.56, 0.68, 0.74]
+  "labelWindow": [
+    0.48,
+    0.56,
+    0.68,
+    0.74
+  ]
 }
